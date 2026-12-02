@@ -798,5 +798,684 @@ Producto de la sesión:
 
 \end_layout
 
+\begin_layout Subsubsection*
+Notas para el docente
+\end_layout
+
+\begin_layout Standard
+Se retoma la pregunta con la que terminó la sesión 3.
+ ¿Esperaríamos las mismas frecuencias en cualquier recorrido?
+ Las parejas comparan una recta con un circuito rectangular de rectas largas y cuatro curvas suavizadas.
+ Esbozan cómo serían las barras de A,
+ D e I en cada caso y justifican qué orden predominaría.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1,
+ y CE7,
+ criterio 7.1.
+ E.1,
+ interpretación de gráficos estadísticos.
+ Se recupera el diagrama de barras del coche.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Si el receptor sabe que el coche va a recorrer una recta,
+ puede anticipar que todas las órdenes de movimiento serán A.
+ Recibir la siguiente A no añade información sobre qué orden toca.
+ En el circuito rectangular,
+ recorrido en el sentido de las agujas del reloj,
+ cabe esperar sobre todo A,
+ después D para tomar las curvas y,
+ ocasionalmente,
+ I para iniciar un adelantamiento.
+ Se espera que el alumnado reconozca en este segundo caso un reparto parecido al del registro de la sesión 3.
+ Se proyecta su diagrama para comparar los esbozos con los datos.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Dos esbozos y una explicación de por qué cambiaría el reparto de órdenes.
+\end_layout
+
+
+\begin_layout Standard
+Se pide que imaginen un trazado muy irregular.
+ ¿Qué tendría que ocurrir para que las tres órdenes fueran igual de probables?
+ Un recorrido puede ser sinuoso y acumular más giros en un sentido.
+ Para construir un caso equiprobable,
+ se invierte el procedimiento.
+ Primero se eligen las órdenes y,
+ a partir de ellas,
+ se imagina qué trayectoria dibujaría el coche.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ E.2,
+ probabilidad y toma de decisiones.
+ Se razona sobre un mando con elecciones equiprobables.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se considera un mando que elige A,
+ D o I al azar,
+ con la misma probabilidad en cada paso.
+ Las parejas pueden imaginar que sacan una de tres tarjetas y la devuelven antes de la siguiente elección.
+ Basta esbozar en la pizarra el efecto de unas pocas órdenes.
+ La trayectoria puede cruzarse o quedar abierta.
+\end_layout
+
+
+\begin_layout Standard
+Se pregunta qué orden elegirían para darle el código más corto.
+ Si se mantiene un código de un bit y dos de dos bits,
+ el coste medio es el mismo se reserve el código corto para A,
+ D o I,
+ porque las tres órdenes son igual de probables.
+ En el registro de la sesión 3,
+ en cambio,
+ A era la orden más frecuente y asignarle el código más corto reducía más el coste.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Una justificación de cuándo importa qué orden recibe el código más corto.
+\end_layout
+
+
+\begin_layout Standard
+Se recuerda que el primer bit del código del coche separaba ocho avances rectos de ocho giros.
+ Se plantea ahora un experimento mental para encontrar la manera más eficiente de comunicar cuál de cuatro tarjetas numeradas del 1 al 4 se ha elegido al azar.
+ El receptor puede hacer preguntas de sí o no y cada respuesta se transmite con un dígito binario,
+ 0 o 1.
+ Se busca garantizar que pueda identificar cualquier tarjeta con el menor número de respuestas posible.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1,
+ y CE7,
+ criterio 7.1.
+ E.2,
+ recuento y diagramas.
+ Las tarjetas se usan como experimento mental.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Las parejas proponen una primera pregunta y comprueban qué opciones quedarían con cada respuesta.
+ Una posibilidad es 
+\begin_inset Quotes fld
+\end_inset
+
+¿La tarjeta es la 1 o la 2?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Si la respuesta es sí,
+ quedan la 1 y la 2.
+ Si es no,
+ quedan la 3 y la 4.
+ En cualquiera de los dos casos,
+ una segunda pregunta identifica la tarjeta.
+\end_layout
+
+
+\begin_layout Standard
+Se explica por qué la estrategia es óptima para ese objetivo.
+ Una sola respuesta ofrece dos resultados posibles.
+ Con dos respuestas podemos distinguir cuatro secuencias,
+ 00,
+ 01,
+ 10 y 11.
+ Repartir las candidatas en dos grupos de dos permite aprovechar las cuatro secuencias.
+ Si la primera pregunta separara una tarjeta de las otras tres,
+ todavía quedaría una rama con tres candidatas que una sola respuesta no podría distinguir.
+\end_layout
+
+
+\begin_layout Standard
+Se recoge el patrón en una tabla.
+ Cada fila parte de un conjunto inicial distinto de tarjetas equiprobables.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Preguntas necesarias
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Tarjetas que podemos distinguir
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probabilidad de cada tarjeta
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $1$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\nicefrac{1}{4}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se pregunta cómo escribir la última columna usando potencias de 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+.
+ El docente relaciona las respuestas con la expresión
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+p=\left(\frac{1}{2}\right)^{n},
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+donde 
+\begin_inset Formula $n$
+\end_inset
+
+ indica cuántas veces se dividen por igual las posibilidades y 
+\begin_inset Formula $p$
+\end_inset
+
+ es la probabilidad inicial de la tarjeta elegida.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Un código para las cuatro tarjetas y una explicación de por qué dos respuestas son suficientes y una sola no basta.
+\end_layout
+
+
+\begin_layout Standard
+Se dibuja una barra de altura 1,
+ que representa la certeza total,
+ y se recuperan las tres barras del coche.
+ Ahora se procede al revés que en el juego.
+ Se conoce la altura de cada barra y se busca el exponente que permite llegar a ella.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1.
+ A.2,
+ relación entre potencias y logaritmos.
+ Se acota y comprueba el exponente.
+ Se usan las barras de probabilidad y,
+ si hace falta,
+ la calculadora.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Para A,
+ con probabilidad 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+,
+ basta una reducción a la mitad.
+ Para el giro a la izquierda,
+ con probabilidad 
+\begin_inset Formula $\nicefrac{1}{8}$
+\end_inset
+
+,
+ hacen falta tres.
+ Se deja D para el final.
+ Su barra mide 
+\begin_inset Formula $\nicefrac{3}{8}$
+\end_inset
+
+ y queda entre las de 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+ y 
+\begin_inset Formula $\nicefrac{1}{4}$
+\end_inset
+
+,
+ así que el exponente está entre 1 y 2.
+ Se recuerda que el logaritmo recupera ese exponente.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+p=\left(\frac{1}{2}\right)^{n}\qquad\Longrightarrow\qquad n=\log_{1/2}p.
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Para D resulta 
+\begin_inset Formula $n\approx1{,}415$
+\end_inset
+
+.
+ Si la calculadora no admite esa base directamente,
+ el docente puede facilitar el valor después de que las parejas lo hayan acotado.
+ Cada pareja comprueba con apoyo que la potencia con el exponente aproximado devuelve un valor cercano a la probabilidad de partida.
+ El decimal indica dónde queda la barra en la escala de las potencias de 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+.
+ En el juego,
+ cada pregunta se hacía entera.
+\end_layout
+
+
+\begin_layout Standard
+Una vez obtenidos los valores,
+ se llama 
+\begin_inset Formula $I(p)$
+\end_inset
+
+ a la información que aporta enterarnos de que ha ocurrido un resultado cuya probabilidad era 
+\begin_inset Formula $p$
+\end_inset
+
+.
+ La palabra 
+\begin_inset Quotes fld
+\end_inset
+
+bit
+\begin_inset Quotes frd
+\end_inset
+
+ viene de 
+\begin_inset Quotes fld
+\end_inset
+
+binary digit
+\begin_inset Quotes frd
+\end_inset
+
+,
+ dígito binario.
+ Como símbolo,
+ un bit es un 0 o un 1.
+ Como unidad de información,
+ un bit es lo que averiguamos cuando una respuesta resuelve una elección entre dos posibilidades igual de probables.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Shannon1948"
+
+\end_inset
+
+,
+ introducción.
+ Shannon atribuye el término a J.
+ W.
+ Tukey.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se vuelve al ejemplo de la recta.
+ Si ya sabemos que la siguiente orden será A,
+ entonces 
+\begin_inset Formula $p(\mathrm{A})=1$
+\end_inset
+
+ y 
+\begin_inset Formula $I(p(\mathrm{A}))=I(1)=0$
+\end_inset
+
+ bits.
+ En el registro de la sesión 3,
+ A tenía probabilidad 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+,
+ de modo que 
+\begin_inset Formula $I(p(\mathrm{A}))=I(\nicefrac{1}{2})=1$
+\end_inset
+
+ bit.
+ La orden es la misma.
+ Lo que cambia es cuánto podíamos anticiparla.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Referencia visual para las barras y las áreas.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "3Blue1Brown"
+
+\end_inset
+
+,
+ 14:47–16:57 y 26:28–26:53.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Los tres valores de información y una justificación visual de por qué el de D cae entre 1 y 2.
+\end_layout
+
+
+\begin_layout Standard
+Se plantea la pregunta 
+\begin_inset Quotes fld
+\end_inset
+
+Si elegimos al azar una de las dieciséis posiciones del registro,
+ ¿cuánta información aporta por término medio conocer la orden que hay en ella?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Se dibuja una tira de dieciséis casillas.
+ Ocho corresponden a A,
+ seis a D y dos al giro a la izquierda.
+ Las dieciséis posiciones cuentan por igual,
+ de modo que cada tipo de orden pesa en la media según cuántas casillas ocupa.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1,
+ y CE7,
+ criterio 7.1.
+ A.2,
+ operaciones,
+ y E.1,
+ análisis gráfico.
+ Se interpreta la media mediante áreas.
+ La entropía es una aplicación contextualizada.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se toma la longitud total de la tira como una unidad.
+ Sobre cada tramo se dibuja un rectángulo cuya altura es la información asociada a esa orden.
+ El área de cada rectángulo,
+ anchura 
+\begin_inset Formula $p$
+\end_inset
+
+ por altura 
+\begin_inset Formula $I(p)$
+\end_inset
+
+,
+ representa su contribución al promedio.
+ Se pide comparar las áreas de A y del giro a la izquierda.
+ El giro tiene más altura,
+ pero A tiene suficiente anchura para contribuir más a la media.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+H\approx\underbrace{\frac{8}{16}\cdot1}_{\text{avance recto}}+\underbrace{\frac{6}{16}\cdot1{,}415}_{\text{giro a la derecha}}+\underbrace{\frac{2}{16}\cdot3}_{\text{giro a la izquierda}}\approx1{,}406\ \text{bits por orden}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se llama entropía a esta información media.
+ Para cualquier reparto,
+ se multiplica la información de cada posibilidad por su probabilidad y se suman los productos,
+ 
+\begin_inset Formula $H=\sum p\,I(p)$
+\end_inset
+
+.
+\end_layout
+
+
+\begin_layout Standard
+Cada estudiante compara el resultado con los 
+\begin_inset Formula $\nicefrac{24}{16}=1{,}5$
+\end_inset
+
+ bits por orden que ocupa,
+ en promedio,
+ el código de longitud variable de la sesión 3.
+ Las dos medias usan los mismos pesos.
+ Una promedia la información asociada a las órdenes y la otra,
+ las longitudes concretas de los códigos.
+ En la orden de giro a la izquierda,
+ la información asociada a recibirla es de 3 bits,
+ mientras que su código 11 ocupa 2.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Representación de la media con áreas,
+ cálculo de 
+\begin_inset Formula $H$
+\end_inset
+
+ y una frase que la distinga del coste medio del código.
+\end_layout
+
+
 \end_body
 \end_document

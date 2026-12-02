@@ -1922,5 +1922,498 @@ PRODUCTO DE LA SESIÓN:
 
 \end_layout
 
+\begin_layout Subsubsection*
+Notas para el docente
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-1.-estimar-y-observar-las-palabras-muxe1s-frecuentes-5-minutos-individual-y-gran-grupo-predicciuxf3n-y-contraste-visual"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se proyecta un pasaje breve del fragmento A.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Las primeras 66 palabras.
+ En ese pasaje,
+ «de» aparece 7 veces,
+ «los» 4,
+ y «que» e «y» 2 veces cada una.
+\end_layout
+
+\end_inset
+
+ Se deja tiempo para ojearlo y proponer qué palabras parecen repetirse más sin ponerse a contarlas;
+ se busca trabajar la capacidad de estimación.
+ Se pregunta también si creen que serán las palabras que mejor expresan el tema del texto.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+E.3,
+ etapas del diseño de estudios estadísticos.
+ La predicción inicial con el texto A ayuda a detectar qué necesita repasar el grupo.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se anotan las propuestas para contrastarlas después.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Predicciones iniciales sobre las palabras del texto.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-2.-del-criterio-de-coloreado-al-criterio-de-recuento-5-minutos-parejas-y-gran-grupo-discusiuxf3n-de-casos"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Para facilitar el conteo de las palabras que parecen repetirse más,
+ se sugiere marcar las palabras propuestas con colores distintos.
+\end_layout
+
+
+\begin_layout Standard
+Se anticipan decisiones concretas del coloreado:
+ si queremos marcar 
+\begin_inset Quotes fld
+\end_inset
+
+que
+\begin_inset Quotes frd
+\end_inset
+
+,
+ ¿marcamos también 
+\begin_inset Quotes fld
+\end_inset
+
+Que
+\begin_inset Quotes frd
+\end_inset
+
+?,
+ ¿y 
+\begin_inset Quotes fld
+\end_inset
+
+qué
+\begin_inset Quotes frd
+\end_inset
+
+?
+ Si aparece 
+\begin_inset Quotes fld
+\end_inset
+
+caballero
+\begin_inset Quotes frd
+\end_inset
+
+,
+ ¿incluimos 
+\begin_inset Quotes fld
+\end_inset
+
+caballeros
+\begin_inset Quotes frd
+\end_inset
+
+?
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ E.3,
+ diseño de estudios estadísticos.
+ Se comprueba cómo los criterios de equivalencia determinan qué se cuenta.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Las parejas justifican sus propuestas.
+ Después se acuerda el protocolo común que se utilizará:
+ pasar a minúsculas,
+ conservar las tildes y la ñ,
+ y mantener separadas las formas flexionadas como 
+\begin_inset Quotes fld
+\end_inset
+
+caballero
+\begin_inset Quotes frd
+\end_inset
+
+ y 
+\begin_inset Quotes fld
+\end_inset
+
+caballeros
+\begin_inset Quotes frd
+\end_inset
+
+.
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+El contador/coloreador tomará cada secuencia de letras como una palabra e incluye formas como «de» e «y».
+ La puntuación y los números separan palabras.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Protocolo breve y ejemplos de su aplicación.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-3.-explorar-y-organizar-el-recuento-25-minutos-equipos-y-puesta-en-comuxfan-tratamiento-de-datos"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+El docente elige algunas de las palabras propuestas en la actividad 1 y colorea en directo sus apariciones siguiendo el criterio de recuento acordado para que el alumnado las cuente.
+ El alumnado compara su impresión inicial con lo que revela el color.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE7,
+ criterio 7.1.
+ E.1,
+ interpretación de tablas y representaciones.
+ Se usan el texto A para proyección y el contador de palabras.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se plantea entonces una necesidad:
+ 
+\begin_inset Quotes fld
+\end_inset
+
+El color nos ayuda a localizar repeticiones,
+ pero ¿cómo comparar con precisión todas las palabras en textos largos?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Se señala que el color no proporciona por sí solo un recuento y se vuelve poco manejable cuando queremos comparar centenares de palabras.
+\end_layout
+
+
+\begin_layout Standard
+Los equipos pegan el texto A en el contador de palabras.
+ Este devuelve una tabla con 
+\series bold
+una fila por forma distinta y su recuento
+\series default
+,
+ inicialmente ordenada según su primera aparición en el texto.
+ Se comprueba con los ejemplos anteriores cómo aplica el contador el criterio acordado.
+\end_layout
+
+
+\begin_layout Standard
+Se pide localizar las palabras más frecuentes.
+ Se deja que el alumnado proponga cómo facilitar esa búsqueda;
+ si no aparece la idea,
+ el docente pregunta si cambiar el orden de las filas ayudaría.
+ Se ordena la tabla completa por frecuencia descendente y se copian los recuentos en la hoja de cálculo.
+\end_layout
+
+
+\begin_layout Standard
+Después se pregunta:
+\end_layout
+
+
+\begin_layout Quote
+¿Qué otras cantidades podemos obtener de esta tabla sin volver al texto?
+ 
+\end_layout
+
+
+\begin_layout Standard
+Se busca que la clase llegue a dos procedimientos:
+\end_layout
+
+
+\begin_layout Itemize
+Sumar los recuentos permite obtener el número total de apariciones.
+ 
+\end_layout
+
+
+\begin_layout Itemize
+Contar las filas de datos permite obtener el número de formas distintas.
+ 
+\end_layout
+
+
+\begin_layout Standard
+Se comprueban así los resultados 
+\series bold
+800 y 382
+\series default
+,
+ sin anunciarlos como punto de partida.
+ Se llama 
+\begin_inset Formula $N$
+\end_inset
+
+ al total de apariciones y 
+\begin_inset Formula $V$
+\end_inset
+
+ al número de formas distintas.
+ Las ayudas se ofrecen si hacen falta.
+\end_layout
+
+
+\begin_layout Standard
+Finalmente,
+ se pregunta qué proporción del texto corresponde a cada palabra.
+ El alumnado propone dividir su recuento entre el total y completa las frecuencias relativas con la hoja de cálculo.
+ Si una palabra aparece 
+\begin_inset Formula $n$
+\end_inset
+
+ veces,
+ su frecuencia relativa es 
+\begin_inset Formula $\nicefrac{n}{N}$
+\end_inset
+
+.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Tabla ordenada,
+ totales deducidos y frecuencias relativas interpretadas.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-4.-del-ranking-a-la-representaciuxf3n-gruxe1fica-20-minutos-equipos-y-gran-grupo-exploraciuxf3n-gruxe1fica"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+La tabla ordenada permite hablar de un ranking:
+ primera palabra más frecuente,
+ segunda,
+ tercera\SpecialChar ldots
+ Se introduce el 
+\series bold
+rango
+\series default
+ como número de posición en esa clasificación.
+ En el contador,
+ si se elige 
+\begin_inset Quotes fld
+\end_inset
+
+Mayor frecuencia primero
+\begin_inset Quotes frd
+\end_inset
+
+,
+ las palabras que tienen el mismo recuento se ordenan alfabéticamente.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE7,
+ criterio 7.1,
+ y CE3,
+ criterio 3.1.
+ E.1,
+ gráficos estadísticos,
+ y D.1,
+ patrones.
+ Gráfica de respaldo del texto A.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Antes de indicar cómo dibujar,
+ se pregunta:
+\end_layout
+
+
+\begin_layout Quote
+¿Veis algún patrón en la tabla?
+ Cuando tenemos tantos datos,
+ ¿qué representación podría ayudarnos a verlo?
+ 
+\end_layout
+
+
+\begin_layout Standard
+Se construye una gráfica de dispersión con el rango en horizontal y el recuento en vertical.
+ Se representan 
+\series bold
+las 382 formas
+\series default
+.
+ Después se puede ampliar una zona para leerla mejor,
+ conservando la visión completa.
+\end_layout
+
+
+\begin_layout Standard
+Se pregunta:
+ 
+\begin_inset Quotes fld
+\end_inset
+
+Al ordenar los recuentos de mayor a menor,
+ ¿qué sabemos ya sobre la gráfica?
+ ¿Qué necesitamos mirar para saber cómo baja?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Se pide al alumnado que recupere lo que sabe sobre lectura de gráficas para describir el descenso.
+ Después se ponen en común.
+ Se espera que el alumnado recupere los siguientes criterios;
+ no se les proporciona directamente esta lista:
+\end_layout
+
+
+\begin_layout Itemize
+Qué valores pueden tomar las variables y qué significan.
+ 
+\end_layout
+
+
+\begin_layout Itemize
+Signo de los valores.
+ 
+\end_layout
+
+
+\begin_layout Itemize
+Crecimiento,
+ decrecimiento y tramos constantes por empates.
+ 
+\end_layout
+
+
+\begin_layout Itemize
+Dónde se encuentran los valores máximos y mínimos.
+ 
+\end_layout
+
+
+\begin_layout Itemize
+Si el descenso mantiene aproximadamente el mismo ritmo o se va suavizando.
+ Para comprobarlo se pueden comparar dos tramos de igual longitud,
+ uno al principio y otro más adelante.
+ 
+\end_layout
+
+
+\begin_layout Standard
+La continuidad o las asíntotas podrían discutirse después para las 
+\series bold
+funciones candidatas
+\series default
+;
+ no se atribuyen directamente a esta nube finita de puntos.
+\end_layout
+
+
+\begin_layout Standard
+Cada equipo anota qué funciones conocidas podrían parecerse a la forma observada.
+ Esas propuestas se conservarán para la siguiente sesión.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Gráfica,
+ comparación de dos tramos y primeras propuestas de funciones.
+\end_layout
+
+
 \end_body
 \end_document

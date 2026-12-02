@@ -1754,5 +1754,536 @@ Producto de la sesión:
  gráfico de probabilidades e hipótesis para otro circuito.
 \end_layout
 
+\begin_layout Subsubsection*
+Notas para el docente
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-1.-quuxe9-instrucciones-necesita-el-coche-15-minutos-gran-grupo-y-parejas-modelizaciuxf3n-mediante-discusiuxf3n-dirigida"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se recupera el proyecto de Tecnología anunciado en la primera sesión.
+ En los textos hemos visto que algunas palabras aparecen mucho más que otras.
+ Ahora queremos saber si aprovechar las diferencias de frecuencia permite acortar el mensaje que recibe el coche.
+ Se pregunta qué instrucciones tendría que recibir para recorrer un circuito.
+ El docente recoge las propuestas y pide concretarlas:
+ ¿basta con avanzar?,
+ ¿cómo tomaría una curva?,
+ ¿cómo cambiaría de trayectoria para adelantar?
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE6,
+ criterio 6.2.
+ D.2,
+ modelización de una situación vinculada a Tecnología.
+ Se utiliza una secuencia de 16 órdenes preparada para la actividad.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+La discusión conduce a acordar un primer modelo con tres órdenes:
+ 
+\series bold
+avanzar recto,
+ avanzar girando a la derecha y avanzar girando a la izquierda
+\series default
+.
+ Cada orden se ejecuta durante el mismo intervalo.
+ La elección de letras viene después:
+ se adoptan A,
+ D e I para registrar las acciones.
+\end_layout
+
+
+\begin_layout Standard
+Para simplificar,
+ en este ejemplo solo se estudian tres órdenes de movimiento:
+ avanzar recto,
+ avanzar girando a la derecha y avanzar girando a la izquierda.
+ Es un modelo simplificado (
+\emph on
+toy model
+\emph default
+).
+ Un mando real también tendría que permitir frenar,
+ detener el coche o hacerlo retroceder,
+ por ejemplo,
+ si choca con un obstáculo.
+\end_layout
+
+
+\begin_layout Standard
+Se presenta entonces:
+\end_layout
+
+
+\begin_layout Quote
+Para un circuito cerrado con tramos rectos y curvas hacia la derecha,
+ hemos preparado este registro de instrucciones.
+ Los giros a la izquierda representan cambios de trayectoria para adelantar:
+\begin_inset Newline newline
+\end_inset
+
+ 
+\series bold
+A A D A D A D I A D D A A I D A
+\series default
+.
+\begin_inset Newline newline
+\end_inset
+
+ ¿Observáis alguna regularidad,
+ patrón o tendencia?
+ 
+\end_layout
+
+
+\begin_layout Standard
+Se dejan aparecer observaciones antes de pedir cálculos.
+ Las parejas comprueban sus impresiones contando y organizan las frecuencias.
+ Conviene distinguir que 
+\series bold
+la mitad de las órdenes son avances rectos
+\series default
+,
+ mientras que 
+\series bold
+las dieciséis implican avanzar
+\series default
+,
+ incluyendo los giros.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Modelo de tres instrucciones,
+ registro interpretado y tabla de frecuencias.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-2.-cuxf3mo-comunicar-esas-instrucciones-10-minutos-parejas-gran-grupo-y-equipos-ensayo-puesta-en-comuxfan-y-comprobaciuxf3n"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+El docente plantea que las órdenes deben enviarse utilizando únicamente ceros y unos.
+ Las parejas disponen de dos minutos para proponer un código y probarlo con un mensaje breve.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE4,
+ criterio 4.2.
+ D.6,
+ interpretación y creación de algoritmos.
+ Se explica y comprueba el procedimiento para leer los códigos.
+ Adaptación de 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "3Blue1Brown"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Después se recogen sus propuestas en la pizarra.
+ Se pregunta cómo podría leerlas el receptor:
+ ¿necesita separadores?,
+ ¿puede confundir dónde termina una orden?,
+ ¿todas las órdenes ocupan lo mismo?
+\end_layout
+
+
+\begin_layout Standard
+Si nadie propone códigos de distinta longitud,
+ el docente introduce uno para discutirlo junto a una propuesta de longitud fija:
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Orden
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Código fijo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Código variable
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+A
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+00
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+D
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+10
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+10
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+I
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+01
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+11
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+No se anuncia todavía cuál resulta más conveniente.
+ Los equipos representan la misma secuencia,
+ por ejemplo A D I A,
+ con los dos códigos.
+ Leen después cada mensaje en bits y comprueban si recuperan las mismas órdenes,
+ en el mismo orden y sin ambigüedad.
+\end_layout
+
+
+\begin_layout Standard
+Cada pareja intercambia con otra su mensaje en bits (cadena binaria) y explica cómo ha reconocido dónde termina el código de cada orden.
+ Tras el intercambio,
+ una pareja explica el procedimiento en la puesta en común.
+ Se contrasta su explicación con la regla de lectura del código variable.
+ Al leer el primer bit,
+ 0 identifica A y 1 indica que viene un giro.
+ En el registro hay ocho A y ocho giros.
+ Si ya se sabe que la orden es un giro,
+ quedan seis D frente a dos giros a la izquierda.
+ El segundo bit distingue esas dos órdenes,
+ aunque una sea más esperable que la otra.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Propuestas de códigos,
+ reconstrucción del mensaje y explicación breve del procedimiento utilizado para leerlo sin separadores.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-3.-comparar-los-mensajes-obtenidos-10-minutos-individual-y-parejas-cuxe1lculo-y-argumentaciuxf3n"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se pregunta cómo comparar ambos códigos para el registro del circuito.
+ El alumnado decide si escribe todo el mensaje o aprovecha las frecuencias que ya ha calculado.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE1,
+ criterio 1.2.
+ A.2,
+ operaciones en situaciones contextualizadas.
+ Se comparan longitudes medias y se justifican los ahorros.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+El código fijo necesita 
+\begin_inset Formula $16\cdot2=32$
+\end_inset
+
+ bits:
+ hay dieciséis órdenes y cada una se representa con dos bits.
+ El variable necesita:
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+8\cdot1+6\cdot2+2\cdot2=24\text{ bits}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Las ocho A ocupan un bit cada una;
+ las seis D y las dos I,
+ dos bits cada una.
+ Se suman los bits que aporta cada tipo de orden.
+\end_layout
+
+
+\begin_layout Standard
+Se calcula el ahorro del 25 % y la longitud media por orden:
+ 2 frente a 1,5 bits.
+ La discusión se centra en explicar cómo puede disminuir el total al reservar el código más corto para la orden más frecuente.
+\end_layout
+
+
+\begin_layout Standard
+Se concluye que,
+ si se mantienen las longitudes disponibles,
+ asignar el código más corto a la orden más frecuente reduce más el total,
+ porque ese ahorro se repite más veces en la secuencia.
+\end_layout
+
+
+\begin_layout Standard
+Si elegimos al azar una de las 16 posiciones de la secuencia,
+ todas las posiciones tienen la misma probabilidad.
+ Por la regla de Laplace,
+ para calcular la probabilidad de encontrar una orden dividimos el número de posiciones en las que aparece esa orden (casos favorables) entre las 16 posiciones de la secuencia (casos posibles).
+ El resultado coincide con su frecuencia relativa.
+ Por ejemplo,
+ A aparece en 8 posiciones.
+ Las parejas calculan las tres probabilidades:
+ 
+\begin_inset Formula 
+\[
+p(A)=8/16=1/2,\ p(D)=6/16=3/8,\ p(I)=2/16=1/8.
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se pide que lo representen gráficamente.
+ Si es necesario,
+ se recuerda cómo construir un diagrama de barras.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Comparación de costes y explicación apoyada en las frecuencias y/o probabilidades.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-5.-y-en-otro-circuito-5-minutos-gran-grupo-apertura-de-una-pregunta"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se recuerda que estas probabilidades se han calculado para un circuito concreto:
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ D.1,
+ pautas y regularidades.
+ Se formulan conjeturas para otros circuitos.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Quote
+¿Esperaríais un registro parecido en cualquier recorrido?
+ ¿Qué características del trazado podrían cambiarlo?
+ 
+\end_layout
+
+
+\begin_layout Standard
+Si hacen falta pistas,
+ se dibujan una recta y un recorrido con curvas hacia la izquierda,
+ sin proporcionar sus frecuencias.
+ Se pretende que el alumnado empiece a preguntarse por la longitud de las rectas,
+ la cantidad y el sentido de las curvas o las maniobras de adelantamiento.
+\end_layout
+
+
+\begin_layout Standard
+La cuestión queda abierta para quien quiera seguir pensando:
+ 
+\series bold
+¿seguiría conveniendo el mismo código en otro recorrido?
+
+\series default
+ No se exige resolver otro caso durante esos cinco minutos.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Hipótesis o pregunta sobre la relación entre circuito,
+ frecuencias y código.
+\end_layout
+
+
 \end_body
 \end_document

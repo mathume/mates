@@ -1123,5 +1123,916 @@ Producto:
  comparación de errores y reflexión individual.
 \end_layout
 
+\begin_layout Subsubsection*
+Notas para el docente
+\end_layout
+
+\begin_layout Standard
+Se representa gráficamente la relación 
+\begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
+\end_inset
+
+ obtenida en la sesión 4 y se marcan las tres órdenes del coche.
+ Las parejas explican qué pasa con la probabilidad cuando la información aumenta un bit.
+ El eje horizontal mide información en bits.
+ Al volver a la gráfica del texto,
+ el eje horizontal indicará el rango de cada palabra.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1,
+ y CE6,
+ criterio 6.2.
+ D.1,
+ patrones,
+ y E.1,
+ lectura de representaciones.
+ Se utilizan la gráfica exponencial y la tabla de palabras del texto A.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+\align center
+\begin_inset Graphics
+	filename Graficas_actividad_5_1.pdf
+	width 94text%
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Cada punto de la gráfica del texto representa una forma distinta.
+ Se han dibujado los quince primeros rangos,
+ con frecuencias relativas calculadas sobre las 800 palabras del fragmento.
+\end_layout
+
+
+\begin_layout Standard
+Se recupera la decisión de asignar el código más corto a la orden más frecuente.
+ Las parejas consultan la tabla del texto A para identificar las palabras de los primeros rangos y de algunos rangos más alejados y comparar sus longitudes.
+ ¿Dónde abundan las palabras cortas?
+ ¿Dónde empiezan a aparecer más palabras largas?
+ Se ponen en común ejemplos de la tendencia y casos que muestran sus límites.
+ 
+\begin_inset Quotes fld
+\end_inset
+
+De
+\begin_inset Quotes frd
+\end_inset
+
+ y 
+\begin_inset Quotes fld
+\end_inset
+
+el
+\begin_inset Quotes frd
+\end_inset
+
+,
+ por ejemplo,
+ tienen dos letras y aparecen 61 y 18 veces,
+ respectivamente.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Una lectura de las mitades en la gráfica del coche y una observación sobre longitud y frecuencia apoyada en ejemplos del texto.
+\end_layout
+
+
+\begin_layout Standard
+Se pregunta qué gráfica obtendríamos si la longitud determinara la frecuencia en un vocabulario ficticio.
+ Se usan los signos 0 y 1 para escribir todas las palabras de una,
+ dos o tres posiciones,
+ separadas por espacios.
+ Las parejas escriben las palabras de una y dos posiciones y explican cómo obtener las ocho de tres añadiendo un signo al final de cada palabra de dos posiciones.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ D.1,
+ pautas y regularidades,
+ y E.2,
+ recuento.
+ Se construye un vocabulario ficticio a partir de sus reglas.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se propone una hipótesis para el modelo.
+ Cada posición adicional aumenta en un bit la información de la palabra.
+ En la escala de mitades de la sesión anterior,
+ añadir un bit equivale a reducir la probabilidad a la mitad.
+ Se representa esta regla con un texto ficticio de 24 apariciones en el que cada palabra de una posición aparece cuatro veces,
+ cada palabra de dos aparece dos veces y cada palabra de tres aparece una vez.
+\end_layout
+
+
+\begin_layout Standard
+Antes de completar la tabla,
+ se pregunta qué grupo aportará más apariciones al texto.
+ Cada palabra larga aparece menos veces,
+ pero hay más palabras largas distintas.
+ La tabla permite comprobar cómo se compensan ambos efectos.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="4">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Posiciones
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Palabras distintas
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recuento por palabra
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recuento del grupo
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Tabla del vocabulario y explicación de por qué los tres grupos aportan el mismo número de apariciones.
+\end_layout
+
+
+\begin_layout Standard
+Se ordenan las catorce palabras por frecuencia y se representan los pares rango–recuento.
+ Aparecen dos puntos de altura 4,
+ cuatro de altura 2 y ocho de altura 1.
+ Se marcan los finales de los escalones,
+ 
+\begin_inset Formula $(2,4)$
+\end_inset
+
+,
+ 
+\begin_inset Formula $(6,2)$
+\end_inset
+
+ y 
+\begin_inset Formula $(14,1)$
+\end_inset
+
+.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1,
+ y CE7,
+ criterio 7.1.
+ D.2 y D.5,
+ deducción y representación de modelos.
+ Se comprueba dónde vale la igualdad.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se observa que los recuentos se reducen a la mitad,
+ como en el modelo 
+\begin_inset Formula $\nicefrac{C}{r}$
+\end_inset
+
+ cuando se duplica el rango.
+ Aquí los rangos van de 2 a 6 y de 6 a 14.
+ Se pregunta qué operación permite pasar de un rango final al siguiente.
+\end_layout
+
+
+\begin_layout Standard
+Las parejas recuperan de dónde salen esos números.
+ Hasta dos posiciones hay 
+\begin_inset Formula $2+4=6$
+\end_inset
+
+ palabras.
+ Al duplicar ese total se obtiene 
+\begin_inset Formula $4+8=12$
+\end_inset
+
+,
+ que cuenta las palabras de dos y tres posiciones.
+ Para llegar a las 14 palabras de hasta tres posiciones todavía hay que incluir las dos palabras de una posición.
+ Por eso,
+ cada rango final es el doble del anterior más 2.
+\end_layout
+
+
+\begin_layout Standard
+Se busca una manera de escribir esa relación como una duplicación exacta.
+ Al sumar 2 a los tres rangos se obtienen 4,
+ 8 y 16.
+ Se comprueba por qué funciona.
+ Si el siguiente rango es 
+\begin_inset Formula $2r+2$
+\end_inset
+
+,
+ al sumarle 2 se obtiene 
+\begin_inset Formula $2r+4=2(r+2)$
+\end_inset
+
+.
+ Por tanto,
+ al duplicarse el rango desplazado 
+\begin_inset Formula $r+2$
+\end_inset
+
+,
+ el recuento por palabra se reduce a la mitad.
+ Los productos 
+\begin_inset Formula $4\cdot4$
+\end_inset
+
+,
+ 
+\begin_inset Formula $8\cdot2$
+\end_inset
+
+ y 
+\begin_inset Formula $16\cdot1$
+\end_inset
+
+ valen 16.
+ Así se obtiene la relación para los finales de los escalones.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\text{Recuento}=\frac{16}{r+2}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Las parejas prueban la fórmula en otro punto.
+ En el rango 1,
+ por ejemplo,
+ el recuento es 4 y la fórmula da 
+\begin_inset Formula $\nicefrac{16}{3}\approx5{,}33$
+\end_inset
+
+.
+ Se pide señalar en el dibujo dónde vale la igualdad y cómo se leen los demás puntos.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Gráfica del vocabulario,
+ explicación del origen del 2,
+ deducción de la fórmula y comprobación en un rango intermedio.
+\end_layout
+
+
+\begin_layout Standard
+Se recupera la gráfica rango–frecuencia del fragmento A,
+ junto con el modelo 
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
+\end_inset
+
+,
+ y se prueba la forma 
+\begin_inset Formula $\nicefrac{C}{(r+2)}$
+\end_inset
+
+.
+ Para comparar las dos funciones se usan los mismos cinco rangos para ajustar 
+\begin_inset Formula $C$
+\end_inset
+
+.
+ Esta vez se promedian los productos de cada recuento por 
+\begin_inset Formula $r+2$
+\end_inset
+
+ y sale 
+\begin_inset Formula $C=159{,}2$
+\end_inset
+
+.
+ Después se comprueban dos rangos que quedaron fuera del ajuste.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1,
+ y CE8,
+ criterio 8.1.
+ A.1,
+ análisis de errores,
+ y D.2,
+ conclusiones a partir de un modelo.
+ Se conserva la conclusión individual.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="4">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Rango
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recuento observado
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\nicefrac{159{,}2}{(r+2)}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+18
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+14,60
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+19,90
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+20
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4,38
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+7,24
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Las parejas calculan los errores y explican en qué rango mejora la aproximación y en cuál empeora.
+ Al terminar se presenta la ley de Zipf para la regularidad que exploraron con 
+\begin_inset Formula $\nicefrac{C}{r}$
+\end_inset
+
+ y se muestra la forma más general de Zipf–Mandelbrot.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Nota docente.
+ En uno de los criterios de 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Mandelbrot1953"
+
+\end_inset
+
+,
+ pp.
+ 492–496,
+ se minimiza el coste medio manteniendo fija la información media.
+ Así se obtiene una probabilidad que decrece exponencialmente con el coste de la palabra.
+ Al aproximar dicho coste por una función logarítmica del rango desplazado,
+ se obtiene una potencia inversa.
+ En el modelo del aula se parte de una hipótesis explícita sobre la caída al aumentar la longitud.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+f(r)=\frac{C}{(r+\beta)^{\gamma}}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Parámetro
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Qué cambia
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Valor en el vocabulario ficticio
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $C$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Escala vertical de la gráfica
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $16$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\beta$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Desplazamiento del rango
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $2$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\gamma$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Ritmo de descenso de la función
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $1$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+El modelo 
+\begin_inset Formula $\nicefrac{C}{r}$
+\end_inset
+
+ corresponde a 
+\begin_inset Formula $\beta=0$
+\end_inset
+
+ y 
+\begin_inset Formula $\gamma=1$
+\end_inset
+
+.
+ Si el rango desplazado 
+\begin_inset Formula $r+\beta$
+\end_inset
+
+ se duplica,
+ el valor de la función se divide por 
+\begin_inset Formula $2^{\gamma}$
+\end_inset
+
+.
+\end_layout
+
+
+\begin_layout Standard
+Se puede preguntar qué exponente haría falta si,
+ con el mismo vocabulario,
+ cada posición adicional redujera el recuento a la cuarta parte.
+ Cuando el rango desplazado se duplica,
+ dividir el recuento por 4 corresponde a 
+\begin_inset Formula $\gamma=2$
+\end_inset
+
+,
+ porque 
+\begin_inset Formula $2^{2}=4$
+\end_inset
+
+.
+ El desplazamiento sigue siendo 2 porque se cuentan las mismas palabras.
+\end_layout
+
+
+\begin_layout Standard
+Como cierre del portafolio,
+ cada estudiante escribe qué regla se impuso en el vocabulario,
+ qué relación se dedujo de ella y qué ocurrió al probar una función de esa forma con el texto real.
+ Después elige un dato,
+ una gráfica o un cálculo del portafolio y explica qué idea sobre las frecuencias,
+ el modelo o la codificación le ayudó a confirmar o revisar.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Comparación de errores y reflexión individual que distinga hipótesis,
+ deducción y contraste y justifique,
+ con un dato,
+ una gráfica o un cálculo de su portafolio,
+ una idea confirmada o revisada.
+\end_layout
+
+
 \end_body
 \end_document

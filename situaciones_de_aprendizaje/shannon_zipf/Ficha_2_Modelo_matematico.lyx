@@ -1205,5 +1205,571 @@ Un modelo matemático puede ser útil aunque no reproduzca exactamente todos los
  Debemos explicar cómo se ha construido y comprobar sus limitaciones.
 \end_layout
 
+\begin_layout Subsubsection*
+Notas para el docente
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-1.-recordar-y-poner-en-comuxfan-las-funciones-propuestas-10-minutos-individual-equipos-y-gran-grupo-recuperaciuxf3n-y-comparaciuxf3n"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+La sesión comienza recuperando la gráfica y las notas anteriores.
+ Cada estudiante recuerda qué funciones propuso su equipo y por qué;
+ después se ponen en común.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE1,
+ criterio 1.2.
+ D.5,
+ comparación de relaciones lineales y no lineales.
+ Se comparan las funciones candidatas.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+El docente representa dos o tres candidatas en el proyector.
+ Este sería el repertorio previsto,
+ ajustándolo a lo que el grupo haya trabajado:
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top" width="3.7cm">
+<column alignment="left" valignment="top" width="4.15cm">
+<column alignment="left" valignment="top" width="7cm">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Familia
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Ejemplo para explorar
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Cuestión que permite discutir
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Afín
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $y=10-x$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Desciende a ritmo constante y termina tomando valores negativos.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Proporcionalidad inversa
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $y=\nicefrac{1}{x}$
+\end_inset
+
+,
+ con 
+\begin_inset Formula $x>0$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Desciende y se va aplanando,
+ manteniéndose positiva.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Exponencial decreciente
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $y=(\nicefrac{1}{2})^{x}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+También desciende y se aplana.
+ El parecido visual admite varios modelos.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Cuadrática,
+ en un intervalo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $y=(x-10)^{2}$
+\end_inset
+
+,
+ entre 1 y 10
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Una función puede ser decreciente en un tramo y dejar de serlo después.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+No se da por supuesto que este grupo haya trabajado todas.
+ Como ampliación opcional podría mostrarse 
+\begin_inset Formula $\nicefrac{1}{x^{2}}$
+\end_inset
+
+,
+ comparándola con 
+\begin_inset Formula $\nicefrac{1}{x}$
+\end_inset
+
+,
+ sin añadir una tarea obligatoria.
+\end_layout
+
+
+\begin_layout Standard
+Aquí se comparan 
+\series bold
+formas y propiedades
+\series default
+,
+ sin ajustar todavía parámetros.
+ Se acuerda explorar primero la proporcionalidad inversa porque ofrece una relación sencilla que podemos comprobar;
+ no porque la apariencia haya demostrado que sea la única posibilidad.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Comparación de candidatas y elección provisional justificada.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-2.-adaptar-la-funciuxf3n-a-esta-muestra-15-minutos-parejas-y-equipo-construcciuxf3n-del-modelo"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Al comparar 
+\begin_inset Formula $\nicefrac{1}{r}$
+\end_inset
+
+ con los recuentos aparece el problema de escala:
+ en el rango 2,
+ la función vale 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+,
+ mientras que el recuento observado es 40.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ A.4,
+ proporcionalidad inversa,
+ y D.2,
+ modelo matemático.
+ Se distingue ajustar un parámetro de imponer una igualdad exacta.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se pregunta:
+ 
+\begin_inset Quotes fld
+\end_inset
+
+¿Por cuánto tendríamos que multiplicar 
+\begin_inset Formula $\nicefrac{1}{r}$
+\end_inset
+
+ para que pasase por ese dato?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Para esa fila,
+ por 80.
+ Así aparece,
+ con una función concreta,
+ el modelo:
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+n(r)=\frac{C}{r}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Las parejas prueban con otras filas.
+ Descubren que cada una pediría una constante diferente:
+ los datos no cumplen una proporcionalidad inversa exacta.
+\end_layout
+
+
+\begin_layout Standard
+Se propone buscar un valor común que permita una aproximación.
+ Tras escuchar alternativas,
+ se adopta una regla transparente:
+ calcular la media de los productos 
+\begin_inset Formula $r\cdot n(r)$
+\end_inset
+
+ de los cinco primeros rangos:
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+61,\ 80,\ 108,\ 84,\ 105\quad\Rightarrow\quad C=87{,}6.
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se aclara que es una elección de ajuste sencilla,
+ no una constante que haya aparecido por una ley ni necesariamente el mejor ajuste posible.
+\end_layout
+
+
+\begin_layout Standard
+Se recalca que hemos obtenido una constante 
+\series bold
+para esta muestra y mediante este procedimiento
+\series default
+.
+ Se invita a anticipar qué ocurrirá al probar ese mismo modelo con otro texto.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Construcción de la constante,
+ modelo provisional y conjetura sobre otro texto.
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-3.-predecir-comparar-y-medir-el-error-20-minutos-parejas-y-equipo-cuxe1lculo-y-contraste"
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se elige un rango y se calcula la predicción.
+ Inmediatamente se compara con el recuento observado.
+ Por ejemplo,
+ para el rango 6:
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1.
+ A.1,
+ estimación y error.
+ Se comprueban predicciones en rangos ajenos al ajuste inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\widehat{n}(6)=87{,}6/6=14{,}6,\qquad n(6)=18.
+\]
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Se plantea:
+ 
+\begin_inset Quotes fld
+\end_inset
+
+¿Cuánto se ha separado la predicción del dato?
+ ¿Es una diferencia grande?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ La primera pregunta lleva al error absoluto,
+ 
+\series bold
+3,4 apariciones
+\series default
+.
+ La segunda motiva relacionarlo con el observado:
+ aproximadamente 
+\series bold
+18,9 %
+\series default
+.
+\end_layout
+
+
+\begin_layout Standard
+Las parejas usan la tabla de recuentos del texto A obtenida en la sesión 1.
+ Para otros dos rangos,
+ anotan el recuento observado,
+ la predicción y el error.
+ Una fila se comprueba manualmente y las restantes pueden automatizarse.
+ El equipo selecciona una aproximación próxima y una desviación mayor y explica qué muestran sobre el modelo.
+\end_layout
+
+
+\begin_layout Standard
+Las parejas explican también qué predice el modelo al duplicar el rango:
+ la frecuencia estimada se reduce a la mitad.
+ Esta relación permite precisar qué se está comprobando;
+ ya no basta con que la gráfica simplemente descienda.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Tabla de predicciones y errores,
+ con interpretación de sus resultados.
+\end_layout
+
+
+\begin_layout Standard
+El docente ofrece una selección breve de textos en formato digital.
+ Los equipos pueden escoger de esa selección o aportar otro texto que puedan copiar en el momento.
+ Un equipo contrasta el modelo con el segundo fragmento del Quijote.
+ Los equipos generan sus recuentos con el mismo programa de la sesión 1 y los ordenan por frecuencia.
+ En la hoja de contraste usan los rangos 1 a 5 para el ajuste y reservan el 6 y el 10 para comprobarlo.
+ En los rangos 6 y 10 comparan los datos observados con las predicciones del modelo de A,
+ manteniendo tanto la fórmula como el valor de 
+\begin_inset Formula $C$
+\end_inset
+
+.
+ Después conservan la forma de la función,
+ recalculan 
+\begin_inset Formula $C$
+\end_inset
+
+ con los cinco primeros rangos del nuevo texto y vuelven a comprobar los errores en los rangos 6 y 10.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1,
+ y CE6,
+ criterio 6.2.
+ D.2,
+ conclusiones a partir de un modelo,
+ y E.3,
+ alcance de las conclusiones según la muestra.
+ Se usan el contador de palabras y la hoja de contraste.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+
+\begin_layout Standard
+Si las muestras tienen tamaños distintos,
+ se comparan frecuencias relativas.
+ Para comparar textos de distinta longitud,
+ se divide el recuento previsto por el total de palabras del texto usado para ajustar el modelo.
+ El recuento observado se divide por el total del texto que se está comprobando.
+ En la puesta en común se pregunta si los errores aumentan o disminuyen al recalcular la constante.
+ Los resultados describen los fragmentos elegidos.
+ Para sostener una conclusión sobre un género harían falta más muestras.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Dos comprobaciones y una conclusión breve sobre el alcance del modelo.
+\end_layout
+
+
 \end_body
 \end_document
