@@ -95,10 +95,6 @@
 
 \begin_body
 
-\begin_layout Title
-FICHA 3 · ¿CÓMO PODEMOS ENVIAR ÓRDENES CON MENOS BITS?
-\end_layout
-
 \begin_layout Standard
 Matemáticas B · 4.º ESO  |  Sesión 3 · 55 minutos
 \end_layout
@@ -126,7 +122,7 @@ RETO:
 
 \end_layout
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 ACTIVIDAD 1.
  ¿Qué instrucciones necesita el coche?
  · 15 minutos
@@ -376,7 +372,7 @@ TOTAL
 
 \end_layout
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 ACTIVIDAD 2.
  ¿Cómo comunicar esas instrucciones?
  · 20 minutos
@@ -625,7 +621,7 @@ Código fijo:
 
 \end_layout
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 ACTIVIDAD 3.
  ¿Cuál de los dos mensajes ocupa menos?
  · 15 minutos
@@ -1683,7 +1679,7 @@ Escribid debajo de la gráfica qué orden es más probable y cómo influye en el
 
 \end_layout
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 ACTIVIDAD 4.
  ¿Y en otro circuito?
  · 5 minutos
@@ -1728,7 +1724,7 @@ Imaginad ahora un circuito con muchas curvas a la izquierda y pocos tramos recto
 
 \end_layout
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 NUESTRA CONCLUSIÓN
 \end_layout
 

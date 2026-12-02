@@ -95,7 +95,7 @@
 
 \begin_body
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 ¿PODEMOS ENCONTRAR UNA REGLA MATEMÁTICA?
 \end_layout
 
@@ -122,7 +122,7 @@ Equipo:
  _______________________
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 NUESTRO RETO
 \end_layout
 
@@ -131,7 +131,7 @@ En la sesión anterior observamos cómo se distribuyen las frecuencias de las pa
  ¿Podemos encontrar una función que describa aproximadamente esa distribución y comprobar si funciona?
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 1.
  Recordamos y comparamos funciones · 10 MIN
 \end_layout
@@ -352,7 +352,7 @@ ________________________________________________________
 ________________________________________________________
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 2.
  Adaptamos la función a nuestros datos · 15 MIN
 \end_layout
@@ -608,11 +608,11 @@ ________________________________________________________
 ________________________________________________________
 \end_layout
 
-\begin_layout Subsection*
+\begin_layout Paragraph
 FICHA 2 · Construimos y comprobamos un modelo
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 3.
  Predecimos y medimos el error · 20 MIN
 \end_layout
@@ -621,7 +621,7 @@ FICHA 2 · Construimos y comprobamos un modelo
 Utilizad el modelo obtenido con C = 87,6:
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 n̂(r) = 87,6/r
 \end_layout
 
@@ -906,7 +906,7 @@ ________________________________________________________
 ________________________________________________________
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 4.
  ¿Funciona con otro texto?
  · 10 MIN
@@ -1093,11 +1093,11 @@ ________________________________________________________
 ________________________________________________________
 \end_layout
 
-\begin_layout Subsection*
+\begin_layout Paragraph
 FICHA 2 · Resultados y conclusiones
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 Nuestra investigación:
  ¿qué hemos descubierto?
 \end_layout
@@ -1184,7 +1184,7 @@ ________________________________________________________
 ________________________________________________________________________________
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 Productos que conservaremos en nuestro portafolio
 \end_layout
 
@@ -1196,7 +1196,7 @@ Comparación justificada de funciones candidatas;
  conclusiones sobre el alcance del modelo.
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 RECUERDA
 \end_layout
 

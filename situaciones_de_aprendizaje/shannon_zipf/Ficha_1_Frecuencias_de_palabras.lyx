@@ -95,10 +95,6 @@
 
 \begin_body
 
-\begin_layout Title
-¿QUÉ ESCONDEN LAS PALABRAS?
-\end_layout
-
 \begin_layout Standard
 \align center
 
@@ -264,7 +260,7 @@ Fecha:
 
 \end_layout
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 1.
  Antes de contar,
  ¿qué pensamos?
@@ -285,7 +281,7 @@ Observa el fragmento del comienzo de Don Quijote de la Mancha que proyectará el
  intenta anticipar cuáles se repiten más.
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 1.
  ¿Qué tres palabras crees que aparecerán más veces?
 \end_layout
@@ -328,7 +324,7 @@ Observa el fragmento del comienzo de Don Quijote de la Mancha que proyectará el
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 3.
  ¿Esperas encontrar muchas palabras que aparezcan una sola vez?
 \end_layout
@@ -340,7 +336,7 @@ Observa el fragmento del comienzo de Don Quijote de la Mancha que proyectará el
 
 \end_layout
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 2.
  ¿Qué consideramos la misma palabra?
      5 MIN
@@ -485,7 +481,7 @@ Sí / No:
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 4.
  ¿Qué criterio utilizarías para decidir cuándo dos formas cuentan como la misma palabra?
 \end_layout
@@ -545,7 +541,7 @@ Pasamos todas las palabras a minúsculas,
  como «caballero» y «caballeros».
 \end_layout
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 3.
  De las palabras a los datos     25 MIN
 \end_layout
@@ -590,7 +586,7 @@ El profesor seleccionará algunas palabras propuestas al inicio y coloreará sus
  Contadlas siguiendo el protocolo acordado.
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 1.
  ¿Coinciden los resultados con vuestras predicciones?
 \end_layout
@@ -660,7 +656,7 @@ Introducid el texto A completo en el contador.
  ordenad la tabla por frecuencia descendente y trasladad los datos a la hoja de cálculo.
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 3.
  ¿Cómo podríamos localizar más fácilmente las palabras que aparecen más veces?
 \end_layout
@@ -672,7 +668,7 @@ Introducid el texto A completo en el contador.
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 4.
  ¿Qué información podemos obtener de la tabla sin volver a contar el texto?
 \end_layout
@@ -726,13 +722,13 @@ V = __________________
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 5.
  Calculad la frecuencia relativa de algunas palabras.
  Si una palabra aparece n veces:
 \end_layout
 
-\begin_layout Subsection*
+\begin_layout Paragraph
 Frecuencia relativa:
    fr = n / N
 \end_layout
@@ -938,7 +934,7 @@ Frecuencia relativa
 
 \end_layout
 
-\begin_layout Section*
+\begin_layout Subsubsection*
 4.
  Del ranking a una gráfica     20 MIN
 \end_layout
@@ -1024,7 +1020,7 @@ Rango 1:
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 2.
  Construid una gráfica de dispersión en la hoja de cálculo:
 \end_layout
@@ -1802,7 +1798,7 @@ a) ¿Qué representan los dos ejes?
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 b) ¿Qué ocurre con las frecuencias al avanzar en el ranking?
 \end_layout
 
@@ -1813,7 +1809,7 @@ b) ¿Qué ocurre con las frecuencias al avanzar en el ranking?
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 c) ¿El descenso mantiene aproximadamente el mismo ritmo o parece suavizarse?
 \end_layout
 
@@ -1841,7 +1837,7 @@ d) Comparad dos tramos de igual longitud:
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 4.
  ¿Alguna función conocida podría tener una forma parecida a la gráfica?
 \end_layout

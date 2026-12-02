@@ -93,8 +93,8 @@
 \topmargin 2cm
 \rightmargin 2cm
 \bottommargin 2cm
-\secnumdepth 2
-\tocdepth 2
+\secnumdepth 3
+\tocdepth 3
 \paragraph_separation indent
 \paragraph_indentation 12bp
 \is_math_indent 0
@@ -6178,9 +6178,13 @@ appendix
 Anexos
 \end_layout
 
+\begin_layout Subsection
+Anexo 1 · Ficha sesión 1: ¿Qué esconden las palabras?
+\end_layout
+
 \begin_layout Standard
 \begin_inset CommandInset include
-LatexCommand include
+LatexCommand input
 filename "Ficha_1_Frecuencias_de_palabras.lyx"
 literal "false"
 
@@ -6190,8 +6194,19 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+\begin_inset Newpage clearpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Anexo 2 · Ficha sesión 2: ¿Podemos encontrar una regla matemática?
+\end_layout
+
+\begin_layout Standard
 \begin_inset CommandInset include
-LatexCommand include
+LatexCommand input
 filename "Ficha_2_Modelo_matematico.lyx"
 literal "false"
 
@@ -6201,8 +6216,19 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+\begin_inset Newpage clearpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Anexo 3 · Ficha sesión 3: ¿Cómo enviar órdenes con menos bits?
+\end_layout
+
+\begin_layout Standard
 \begin_inset CommandInset include
-LatexCommand include
+LatexCommand input
 filename "Ficha_3_Codificacion_coche.lyx"
 literal "false"
 
@@ -6212,8 +6238,19 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+\begin_inset Newpage clearpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Anexo 4 · Ficha sesión 4: ¿Cuánta información aporta una orden?
+\end_layout
+
+\begin_layout Standard
 \begin_inset CommandInset include
-LatexCommand include
+LatexCommand input
 filename "Ficha_4_Information_ordenes.lyx"
 literal "false"
 
@@ -6223,8 +6260,19 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+\begin_inset Newpage clearpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Anexo 5 · Ficha sesión 5: De las longitudes a los rangos
+\end_layout
+
+\begin_layout Standard
 \begin_inset CommandInset include
-LatexCommand include
+LatexCommand input
 filename "Ficha_5_Longitudes_y_rangos.lyx"
 literal "false"
 
