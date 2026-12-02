@@ -1,5 +1,5 @@
-#LyX 2.6 created this file. For more info see https://www.lyx.org/
-\lyxformat 660
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
 \begin_document
 \begin_header
 \save_transient_properties true
@@ -35,7 +35,6 @@
 \use_hyperref false
 \papersize default
 \use_geometry false
-\use_package aligned-overset 0
 \use_package amsmath 1
 \use_package amssymb 1
 \use_package cancel 1
@@ -68,13 +67,12 @@
 \table_alt_row_colors_start 1
 \index Index
 \shortcut idx
-\color #ff008000
+\color #008000
 \end_index
 \secnumdepth 3
 \tocdepth 3
 \paragraph_separation indent
 \paragraph_indentation default
-\parfillskip "default" ""
 \is_math_indent 0
 \math_numbering_side default
 \quotes_style english
