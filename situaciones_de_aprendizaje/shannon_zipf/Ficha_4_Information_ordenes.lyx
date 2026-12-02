@@ -1,0 +1,808 @@
+#LyX 2.6 created this file. For more info see https://www.lyx.org/
+\lyxformat 660
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package aligned-overset 0
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #ff008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\parfillskip "default" ""
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+FICHA 4 · ¿CUÁNTA INFORMACIÓN APORTA UNA ORDEN?
+\end_layout
+
+\begin_layout Standard
+Matemáticas B · 4.º ESO  |  Sesión 4 · 55 minutos
+\end_layout
+
+\begin_layout Standard
+Nombre:
+ ____________________________________   Equipo:
+ __________________________
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+RETO:
+ ¿Una orden frecuente nos dice tanto como una orden inesperada?
+\series default
+
+\end_layout
+
+\begin_layout Section
+ACTIVIDAD 1.
+ ¿Y en otro circuito?
+ · 8 minutos
+\end_layout
+
+\begin_layout Standard
+Compara dos recorridos:
+ una recta y un circuito rectangular con tramos largos y cuatro curvas suaves.
+ Imagina qué órdenes enviaría el coche (A:
+ avanzar,
+ D:
+ girar a la derecha,
+ I:
+ girar a la izquierda).
+\end_layout
+
+\begin_layout Standard
+1.
+ ¿Qué orden predominaría en cada recorrido?
+ Justifica tu respuesta.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="4">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recorrido
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+A (barra)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+D (barra)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+I (barra)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recta
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Rectángulo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+2.
+ Dibuja en el espacio de tu cuaderno dos diagramas de barras y compara el segundo con el de la sesión 3.
+\end_layout
+
+\begin_layout Section
+ACTIVIDAD 2.
+ Un mando que elige al azar · 8 minutos
+\end_layout
+
+\begin_layout Standard
+Imagina un mando que elige A,
+ D o I con igual probabilidad en cada paso.
+ Tras cada elección,
+ las tres opciones siguen disponibles.
+\end_layout
+
+\begin_layout Standard
+1.
+ ¿Cuál sería la probabilidad de cada orden?
+  P(A) = ______  P(D) = ______  P(I) = ______
+\end_layout
+
+\begin_layout Standard
+2.
+ Si un código asigna 1 bit a una orden y 2 bits a cada una de las otras,
+ ¿importa cuál recibe el código más corto?
+ ¿Por qué?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Section
+ACTIVIDAD 3.
+ Cuatro tarjetas y preguntas de sí/no · 12 minutos
+\end_layout
+
+\begin_layout Standard
+Se elige al azar una tarjeta entre 1,
+ 2,
+ 3 y 4.
+ Cada respuesta sí/no se transmite como un bit.
+ Queremos identificar cualquier tarjeta con el menor número de respuestas posible.
+\end_layout
+
+\begin_layout Standard
+1.
+ Escribe una primera pregunta que divida las cuatro tarjetas en dos grupos iguales.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+2.
+ ¿Qué segunda pregunta harías según la primera respuesta?
+ Dibuja un pequeño árbol de decisiones.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+3.
+ ¿Por qué una sola pregunta no es suficiente?
+ ¿Por qué dos sí pueden bastar?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Preguntas necesarias
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Tarjetas distinguibles
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probabilidad de cada tarjeta
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1/2
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1/4
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+4.
+ Completa la regularidad:
+ p = (1/2)ⁿ.
+ ¿Qué representa n?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+[nueva
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Section
+ACTIVIDAD 4.
+ Medir la información de las órdenes · 12 minutos
+\end_layout
+
+\begin_layout Standard
+En la sesión 3 encontramos P(A)=1/2,
+ P(D)=3/8 y P(I)=1/8.
+ Queremos saber cuántas reducciones a la mitad corresponden a cada probabilidad.
+\end_layout
+
+\begin_layout Standard
+1.
+ Completa la tabla.
+ Recuerda que (1/2)ⁿ = p y que n = log₁/₂(p).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Orden
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probabilidad p
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Información I(p),
+ en bits
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+A
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1/2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+D
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3/8
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+I
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1/8
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+2.
+ Para D,
+ ¿por qué el valor de n está entre 1 y 2?
+ Razona usando 1/2,
+ 3/8 y 1/4.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+3.
+ Si sabes con certeza que el coche seguirá recto,
+ P(A)=1.
+ ¿Cuánta información aporta recibir A?
+ ¿Por qué?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Section
+ACTIVIDAD 5.
+ Información media de una orden · 15 minutos
+\end_layout
+
+\begin_layout Standard
+En nuestro registro había 16 órdenes:
+ 8 A,
+ 6 D y 2 I.
+ Cada orden tiene una probabilidad y una cantidad de información.
+\end_layout
+
+\begin_layout Standard
+1.
+ Imagina una tira de 16 casillas.
+ Divide la tira en tres partes (8,
+ 6 y 2 casillas).
+ Sobre cada parte dibuja un rectángulo de altura I(p).
+ ¿Qué representa su área?
+\end_layout
+
+\begin_layout Standard
+Espacio para la representación:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="1">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+2.
+ Calcula la información media o entropía (H):
+\end_layout
+
+\begin_layout Standard
+H = (8/16) · I(A) + (6/16) · I(D) + (2/16) · I(I) = __________ bits/orden
+\end_layout
+
+\begin_layout Standard
+3.
+ El código variable de la sesión 3 necesitaba 24 bits para 16 órdenes:
+ 24/16 = 1,5 bits por orden.
+ ¿Es lo mismo la información media H que la longitud media de ese código?
+ Explícalo.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Section
+CONCLUSIÓN DE LA INVESTIGACIÓN
+\end_layout
+
+\begin_layout Standard
+¿Por qué conocer una orden muy frecuente puede aportar menos información que conocer una orden poco probable?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto de la sesión:
+ esbozos de frecuencias,
+ árbol de decisiones,
+ tabla de información y cálculo razonado de H.
+\series default
+
+\end_layout
+
+\end_body
+\end_document

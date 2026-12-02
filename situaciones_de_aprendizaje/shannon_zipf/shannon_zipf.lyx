@@ -1,0 +1,6156 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\begin_preamble
+\usepackage{array,calc,xurl,graphicx,xcolor}
+\usepackage{csquotes}
+\usepackage{mathpazo,nicefrac}
+\usepackage{needspace}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{3em}
+\newcounter{none}
+\end_preamble
+\options dvipsnames,bibliography=totoc
+\use_default_options true
+\maintain_unincluded_children no
+\language spanish
+\language_package \usepackage[spanish,es-noindentfirst,es-ucroman]{babel}
+\inputencoding utf8
+\fontencoding default
+\font_roman "palatino" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family rmdefault
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks true
+\pdf_backref section
+\pdf_pdfusetitle false
+\pdf_quoted_options "urlcolor=Blue, citecolor=violet, filecolor=YellowGreen, anchorcolor=PineGreen, menucolor=Magenta, linkcolor=Red"
+\papersize a4
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package refstyle
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 2
+\tocdepth 2
+\paragraph_separation indent
+\paragraph_indentation 12bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style french
+\dynamic_quotes 1
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 1.32cm*
+\end_inset
+
+
+\size large
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+thispagestyle{empty}
+\end_layout
+
+\end_inset
+
+Universidad de Castilla-La Mancha
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 0.02cm
+\end_inset
+
+
+\size large
+Facultad de Educación de Ciudad Real
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 0.12cm
+\end_inset
+
+Máster Universitario en Profesor de Educación Secundaria Obligatoria y
+\begin_inset Newline newline
+\end_inset
+
+Bachillerato,
+ Formación Profesional y Enseñanza de Idiomas
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 4.17cm
+\end_inset
+
+
+\series bold
+\size largest
+¿Siguen las palabras una ley matemática?
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 0.06cm
+\end_inset
+
+
+\size larger
+\emph on
+Frecuencias,
+ modelos y comunicación
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 0.45cm
+\end_inset
+
+
+\size large
+Situación de aprendizaje para 4.º de ESO · Matemáticas B
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 4.23cm
+\end_inset
+
+
+\series bold
+Asignatura
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Diseño y Desarrollo Curricular de Matemáticas I.
+ Planificación
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 0.45cm
+\end_inset
+
+
+\series bold
+Profesor
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+José Luis González Fernández
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 0.45cm
+\end_inset
+
+
+\series bold
+Integrantes
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Nombre 1
+\begin_inset Newline newline
+\end_inset
+
+Nombre 2
+\begin_inset Newline newline
+\end_inset
+
+Nombre 3
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 0.85cm
+\end_inset
+
+Curso académico 2026–2027
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 0.05cm
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+today
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset VSpace 0.12cm
+\end_inset
+
+
+\size small
+borrador v22
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Título
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "tuxedtulo"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+¿Siguen las palabras una ley matemática?
+ Frecuencias,
+ modelos y comunicación.
+\end_layout
+
+\begin_layout Section
+Materia y curso
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "materia-y-curso"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Matemáticas B de 4.º de ESO
+\end_layout
+
+\begin_layout Section
+Objetivos
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "objetivos-dudoso-revisar"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Investigar cómo se repiten las palabras de un texto,
+ y qué puede predecir un modelo a partir de esas frecuencias (sesiones 1 y 2).
+ Estudiar cómo aprovechar el valor de las frecuencias de las órdenes enviadas a un coche teledirigido para transmitirlas de forma más eficiente,
+ y medir cuánta información aporta cada orden (sesiones 3 y 4).
+ Retomar los datos de las dos primeras sesiones para contrastarlos con un modelo inspirado en las ideas de las dos sesiones siguientes (sesión 5).
+ Al terminar,
+ el alumnado deberá ser capaz de:
+\end_layout
+
+\begin_layout Enumerate
+Proponer y justificar un criterio de recuento de palabras (actividad 1.2),
+ y ser capaz de aplicar un criterio común (actividad 1.3).
+\end_layout
+
+\begin_layout Enumerate
+Representar los recuentos de palabras según su rango,
+ explicar por qué no pueden aumentar al estar ordenados de mayor a menor,
+ y comparar cuánto disminuye el recuento en distintos tramos (actividad 1.4).
+ Comparar la forma observada con la de varias funciones decrecientes (actividad 2.1).
+\end_layout
+
+\begin_layout Enumerate
+Ajustar un modelo de proporcionalidad inversa a los recuentos de un texto (actividad 2.2),
+ calcular e interpretar sus errores (actividad 2.3),
+ y hacer lo mismo con un segundo texto (actividad 2.4).
+\end_layout
+
+\begin_layout Enumerate
+Comprobar que dos códigos binarios diferentes permiten recuperar las mismas órdenes en su orden original (actividad 3.2) y comparar cuántos bits requiere cada código en total y por orden (actividad 3.3).
+\end_layout
+
+\begin_layout Enumerate
+Relacionar las probabilidades con potencias de un medio (actividad 4.3),
+ interpretar la información de una orden a partir del exponente que corresponde a su probabilidad (actividad 4.4) y distinguir la información media de la longitud media del código (actividad 4.5).
+\end_layout
+
+\begin_layout Enumerate
+Deducir una fórmula a partir de las reglas de un vocabulario ficticio (actividades 5.2 y 5.3) y comprobar,
+ comparando los errores,
+ si el modelo inspirado en esa fórmula describe mejor los recuentos del texto que el modelo de la sesión 2 (actividad 5.4).
+\end_layout
+
+\begin_layout Subsection
+Vinculación con los objetivos de etapa
+\end_layout
+
+\begin_layout Enumerate
+
+\series bold
+(b):
+
+\series default
+ 
+\begin_inset Quotes fld
+\end_inset
+
+Desarrollar y consolidar hábitos de disciplina,
+ estudio y trabajo individual y en equipo […]
+\begin_inset Quotes frd
+\end_inset
+
+.
+ E.g.,
+ el alumnado reparte las tareas de recuento y acuerda cómo presentar e interpretar la gráfica (actividades 1.3 y 1.4).
+\end_layout
+
+\begin_layout Enumerate
+
+\series bold
+(e):
+
+\series default
+ 
+\begin_inset Quotes fld
+\end_inset
+
+Desarrollar destrezas básicas en la utilización de las fuentes de información para,
+ con sentido crítico,
+ adquirir nuevos conocimientos
+\begin_inset Quotes frd
+\end_inset
+
+.
+ E.g.,
+ el alumnado comprueba cómo las reglas de recuento cambian los datos obtenidos y valora hasta dónde puede extender sus conclusiones al comparar dos textos (actividades 1.2,
+ 1.3 y 2.4).
+\end_layout
+
+\begin_layout Enumerate
+
+\series bold
+(f):
+
+\series default
+ 
+\begin_inset Quotes fld
+\end_inset
+
+Concebir el conocimiento científico como un saber integrado,
+ que se estructura en distintas disciplinas […]
+\begin_inset Quotes frd
+\end_inset
+
+.
+ E.g.,
+ el alumnado usa el recuento para estudiar los textos de Lengua y las órdenes del coche de Tecnología (actividades 1.3 y 3.1).
+\end_layout
+
+\begin_layout Enumerate
+
+\series bold
+(g):
+
+\series default
+ 
+\begin_inset Quotes fld
+\end_inset
+
+[…] capacidad para aprender a aprender,
+ planificar,
+ tomar decisiones y asumir responsabilidades
+\begin_inset Quotes frd
+\end_inset
+
+.
+ E.g.,
+ cada estudiante justifica qué idea confirmó o revisó a partir de un dato,
+ una gráfica o un cálculo (actividad 5.4).
+\end_layout
+
+\begin_layout Enumerate
+
+\series bold
+(h):
+
+\series default
+ 
+\begin_inset Quotes fld
+\end_inset
+
+Comprender y expresarse en la lengua castellana con corrección,
+ tanto de forma oral,
+ como escrita […]
+\begin_inset Quotes frd
+\end_inset
+
+.
+ E.g.,
+ el alumnado explica cómo se lee el código y justifica por escrito una conclusión en el portafolio (actividades 3.2 y 5.4).
+\end_layout
+
+\begin_layout Standard
+Las citas proceden del artículo 7 del Decreto 82/2022,
+ de 12 de julio,
+ pp.
+ 24466–24467 del DOCM.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Normativa"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Contexto
+\end_layout
+
+\begin_layout Subsection
+Centro y grupo
+\end_layout
+
+\begin_layout Standard
+La propuesta se sitúa en un IES público ficticio de Ciudad Real,
+ con un grupo de 26 estudiantes de 4.º de ESO que cursa Matemáticas B.
+ El centro cuenta con proyector y puede facilitar un ordenador por equipo.
+ El grupo presenta distintos grados de soltura al interpretar gráficas y usar la hoja de cálculo.
+\end_layout
+
+\begin_layout Standard
+En el grupo hay una alumna con hipoacusia leve.
+ Cuando alguien se dirija al conjunto de la clase,
+ se procurará que hable de frente a ella.
+ En las puestas en común se respetarán los turnos de palabra y las instrucciones de las actividades se darán también por escrito.
+\end_layout
+
+\begin_layout Standard
+Un alumno se ha incorporado este curso desde otro país.
+ Aunque se comunica habitualmente en castellano,
+ cuando una instrucción le resulte poco familiar,
+ se aclarará con un ejemplo de lo que hay que hacer.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Decreto 85/2018 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Normativa"
+
+\end_inset
+
+,
+ de 20 de noviembre,
+ por el que se regula la inclusión educativa del alumnado en Castilla-La Mancha.
+ El anexo III del Decreto 82/2022 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Normativa"
+
+\end_inset
+
+ enmarca el diseño accesible de las situaciones de aprendizaje.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Conexión con Lengua y Tecnología
+\end_layout
+
+\begin_layout Standard
+En Lengua Castellana y Literatura se han leído y comparado textos de distintos géneros,
+ como poemas,
+ fragmentos de novela y noticias.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Decreto 82/2022 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Normativa"
+
+\end_inset
+
+,
+ anexo II,
+ Lengua Castellana y Literatura,
+ cursos tercero y cuarto,
+ pp.
+ 24622–24623 del DOCM.
+ B.2,
+ géneros discursivos de los medios de comunicación,
+ y C.2,
+ lectura guiada de obras y fragmentos literarios.
+\end_layout
+
+\end_inset
+
+ En las primeras sesiones de Matemáticas,
+ el alumnado investiga si esas diferencias de escritura también se aprecian al contar las palabras y comparar cómo se repiten.
+\end_layout
+
+\begin_layout Standard
+En Tecnología,
+ el grupo está construyendo un coche teledirigido con Arduino.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+El contexto del proyecto de Tecnología se inspira en experiencias publicadas por el IES Juan López Morillas 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IESJLM"
+
+\end_inset
+
+ y el IES Gregorio Prieto 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IESGP"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+ En Matemáticas se retoma el proyecto para investigar si conocer qué órdenes se repiten más permite enviarlas con menos bits.
+ Para hacer la comparación,
+ toda la clase trabaja con la misma secuencia de 16 órdenes,
+ preparada para la actividad.
+\end_layout
+
+\begin_layout Subsection
+Encaje en el curso
+\end_layout
+
+\begin_layout Standard
+La situación se integra en una unidad de programación sobre modelización e interpretación de datos,
+ después de haber trabajado la lectura de gráficas y las potencias.
+ La primera sesión sirve para comprobar qué conocimientos sobre frecuencias conviene recuperar con el grupo.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Competencias específicas/Criterios de evaluación/Saberes básicos
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "competencias-especuxedficascriterios-de-evaluaciuxf3nsaberes-buxe1sicos"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="9" columns="3">
+<features islongtable="true" lastFootEmpty="true" longtabularalignment="center">
+<column alignment="none" valignment="top" width="4.6cm">
+<column alignment="none" valignment="top" width="4.1cm">
+<column alignment="none" valignment="top" width="6.9cm">
+<row endhead="true">
+<cell alignment="none" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Competencia específica
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Criterios de evaluación
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Saberes básicos
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+CE1:
+
+\series default
+ Interpretar,
+ modelizar y resolver problemas de la vida cotidiana y propios de las matemáticas,
+ aplicando diferentes estrategias y formas de razonamiento,
+ para explorar distintas maneras de proceder y obtener posibles soluciones.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+1.2.
+
+\series default
+ Analizar y seleccionar diferentes herramientas y estrategias elaboradas en la resolución de un mismo problema,
+ valorando su eficiencia.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+A.
+ Sentido numérico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+2.
+ Sentido de las operaciones.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Operaciones con números reales en la resolución de situaciones contextualizadas.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Potencias,
+ raíces y logaritmos:
+ comprensión y utilización de sus relaciones para simplificar y resolver problemas.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+D.
+ Sentido algebraico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+2.
+ Modelo matemático.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Modelización y resolución de problemas de la vida cotidiana mediante representaciones matemáticas y lenguaje algebraico,
+ haciendo uso de distintos tipos de funciones.
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+CE2:
+
+\series default
+ Analizar las soluciones de un problema usando diferentes técnicas y herramientas,
+ evaluando las respuestas obtenidas,
+ para verificar su validez e idoneidad desde un punto de vista matemático y su repercusión global.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+2.1.
+
+\series default
+ Comprobar la corrección matemática de las soluciones de un problema.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+A.
+ Sentido numérico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+1.
+ Cantidad.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Realización de estimaciones en diversos contextos analizando y acotando el error cometido.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+D.
+ Sentido algebraico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+2.
+ Modelo matemático.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Estrategias de deducción y análisis de conclusiones razonables de una situación de la vida cotidiana a partir de un modelo.
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+CE3:
+
+\series default
+ Formular y comprobar conjeturas sencillas o plantear problemas de forma autónoma,
+ reconociendo el valor del razonamiento y la argumentación,
+ para generar nuevo conocimiento.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+3.1.
+
+\series default
+ Formular,
+ comprobar e investigar conjeturas de forma guiada.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+A.
+ Sentido numérico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+4.
+ Razonamiento proporcional.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Situaciones de proporcionalidad directa e inversa en diferentes contextos:
+ desarrollo y análisis de métodos para la resolución de problemas.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+D.
+ Sentido algebraico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+1.
+ Patrones.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Patrones,
+ pautas y regularidades:
+ observación,
+ generalización y término general en casos sencillos.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+E.
+ Sentido estocástico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+3.
+ Inferencia.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Diferentes etapas del diseño de estudios estadísticos.
+ 
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+E.
+ Sentido estocástico.
+ 2.
+ Incertidumbre.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Probabilidad:
+ cálculo aplicando la regla de Laplace y técnicas de recuento en experimentos simples y compuestos (mediante diagramas de árbol,
+ tablas…) y aplicación a la toma de decisiones fundamentadas.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+CE4:
+
+\series default
+ Utilizar los principios del pensamiento computacional organizando datos,
+ descomponiendo en partes,
+ reconociendo patrones,
+ interpretando,
+ modificando y creando algoritmos,
+ para modelizar situaciones y resolver problemas de forma eficaz.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+4.2.
+
+\series default
+ Modelizar situaciones y resolver problemas de forma eficaz interpretando,
+ modificando,
+ generalizando y creando algoritmos.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+D.
+ Sentido algebraico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+6.
+ Pensamiento computacional.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Resolución de problemas mediante la descomposición en partes,
+ la automatización y el pensamiento algorítmico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Estrategias en la interpretación,
+ modificación y creación de algoritmos.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Formulación y análisis de problemas de la vida cotidiana mediante programas y otras herramientas.
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+CE6:
+
+\series default
+ Identificar las matemáticas implicadas en otras materias y en situaciones reales susceptibles de ser abordadas en términos matemáticos,
+ interrelacionando conceptos y procedimientos,
+ para aplicarlos en situaciones diversas.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+6.2.
+
+\series default
+ Analizar y aplicar conexiones coherentes entre las matemáticas y otras materias realizando un análisis crítico.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+D.
+ Sentido algebraico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+2.
+ Modelo matemático.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Modelización y resolución de problemas de la vida cotidiana mediante representaciones matemáticas y lenguaje algebraico,
+ haciendo uso de distintos tipos de funciones.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+E.
+ Sentido estocástico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+3.
+ Inferencia.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Análisis del alcance de las conclusiones de un estudio estadístico valorando la representatividad de la muestra.
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+CE7:
+
+\series default
+ Representar,
+ de forma individual y colectiva,
+ conceptos,
+ procedimientos,
+ información y resultados matemáticos,
+ usando diferentes tecnologías,
+ para visualizar ideas y estructurar procesos matemáticos.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+7.1.
+
+\series default
+ Representar matemáticamente la información más relevante de un problema,
+ conceptos,
+ procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+D.
+ Sentido algebraico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+5.
+ Relaciones y funciones.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Relaciones lineales y no lineales:
+ identificación y comparación de diferentes modos de representación,
+ tablas,
+ gráficas o expresiones algebraicas,
+ y sus propiedades a partir de ellas.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+E.
+ Sentido estocástico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+1.
+ Organización y análisis de datos.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Gráficos estadísticos de una y dos variables:
+ representación mediante diferentes tecnologías (calculadora,
+ hoja de cálculo y aplicaciones,
+ entre otras),
+ análisis,
+ interpretación y obtención de conclusiones razonadas.
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+CE8:
+
+\series default
+ Comunicar de forma individual y colectiva conceptos,
+ procedimientos y argumentos matemáticos,
+ usando lenguaje oral,
+ escrito o gráfico,
+ utilizando la terminología matemática apropiada,
+ para dar significado y coherencia a las ideas matemáticas.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+8.1.
+
+\series default
+ Comunicar ideas,
+ conclusiones,
+ conjeturas y razonamientos matemáticos,
+ utilizando diferentes medios,
+ incluidos los digitales,
+ con coherencia,
+ claridad y terminología apropiada.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+E.
+ Sentido estocástico.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+3.
+ Inferencia.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Estrategias y herramientas de presentación e interpretación de datos relevantes en investigaciones estadísticas mediante herramientas digitales adecuadas.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Análisis del alcance de las conclusiones de un estudio estadístico valorando la representatividad de la muestra.
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+CE10:
+
+\series default
+ Desarrollar destrezas sociales reconociendo y respetando las emociones y experiencias de los demás,
+ participando activa y reflexivamente en proyectos en equipos heterogéneos con roles asignados,
+ para construir una identidad positiva como estudiante de matemáticas,
+ fomentar el bienestar personal y grupal y crear relaciones saludables.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+10.2.
+
+\series default
+ Gestionar el reparto de tareas en el trabajo en equipo,
+ aportando valor,
+ favoreciendo la inclusión,
+ la escucha activa,
+ responsabilizándose del rol asignado y de la propia contribución al equipo.
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+F.
+ Sentido socioafectivo.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+2.
+ Trabajo en equipo y toma de decisiones.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Asunción de responsabilidades y participación activa,
+ optimizando el trabajo en equipo.
+ Estrategias de gestión de conflictos:
+ pedir,
+ dar y gestionar ayuda.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Métodos para la gestión y la toma de decisiones adecuadas en la resolución de situaciones propias del quehacer matemático en el trabajo en equipo.
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+3.
+ Inclusión,
+ respeto y diversidad.
+\end_layout
+
+\begin_layout Plain Layout
+
+\size small
+—
+ Actitudes inclusivas y aceptación de la diversidad presente en el aula y en la sociedad.
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Enunciados seleccionados del anexo II del Decreto 82/2022 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Normativa"
+
+\end_inset
+
+.
+ Competencias específicas comunes de Matemáticas,
+ pp.
+ 24638–24641 del DOCM.
+ Criterios y saberes de Matemáticas B de cuarto curso,
+ pp.
+ 24653–24657.
+ El anexo III orienta el diseño de las situaciones de aprendizaje.
+\end_layout
+
+\begin_layout Standard
+La relación entre rango y frecuencia se explora en las sesiones 1 y 2 y se retoma en la sesión 5,
+ donde se presenta la ley de Zipf.
+ Los códigos binarios (sesión 3) y la entropía (sesión 4) permiten comparar formas de enviar mensajes y relacionar probabilidades,
+ potencias y logaritmos.
+\end_layout
+
+\begin_layout Section
+Temporalización
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "temporalizaciuxf3n"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Cinco sesiones de 55 minutos.
+\end_layout
+
+\begin_layout Section
+Metodología
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "metodologuxeda-dudoso-revisar"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Trabajo en el aula
+\end_layout
+
+\begin_layout Standard
+La secuencia combina investigación guiada,
+ modelización,
+ trabajo cooperativo y explicaciones breves.
+ Al empezar la sesión 2,
+ cada estudiante intenta recordar qué funciones podrían describir la gráfica antes de escuchar las propuestas del equipo (activación de conocimientos previos).
+ Las tareas para pensar piden formular una predicción,
+ comprobarla con datos y explicar qué se mantiene o se revisa.
+ El docente formaliza ideas como el rango o la información media una vez que la clase ha trabajado con el ejemplo.
+\end_layout
+
+\begin_layout Standard
+En la primera sesión,
+ el docente usa las predicciones y la lectura de la tabla para decidir si hace falta repasar las frecuencias relativas o la lectura de los ejes (evaluación diagnóstica).
+ En las puestas en común,
+ cada equipo contrasta una decisión o conclusión con las de otro equipo y explica qué dato la respalda.
+\end_layout
+
+\begin_layout Standard
+En cada actividad se indica qué hace el alumnado,
+ qué aporta el docente y qué trabajo se guarda.
+ Al comparar las predicciones de 
+\begin_inset Formula $\nicefrac{C}{r}$
+\end_inset
+
+ con los recuentos observados en rangos que quedaron fuera del ajuste,
+ el alumnado identifica en cuáles se aproxima bien el modelo y en cuáles se desvía más.
+\end_layout
+
+\begin_layout Standard
+En la resolución guiada de problemas,
+ como al codificar las órdenes o al identificar una tarjeta con preguntas de sí o no,
+ se deja tiempo para una primera tentativa.
+ Durante el trabajo,
+ el docente pide explicar qué se busca,
+ por qué se ha elegido ese camino y qué resultado permitiría continuar o cambiar de estrategia.
+ La ayuda comienza con una pregunta o un caso más sencillo y se concreta si persiste el bloqueo.
+ Se cierra revisando el resultado y su posible uso en otro caso.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Polya1957"
+
+\end_inset
+
+,
+ esquema de las cuatro fases.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Schoenfeld1992"
+
+\end_inset
+
+,
+ control y autorregulación durante la resolución.
+ Las preguntas y la secuencia de ayudas son adaptaciones para esta propuesta.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se alterna el trabajo individual,
+ por parejas,
+ en equipo y con toda la clase.
+ En cada equipo se rotan cuatro roles:
+ coordinación del trabajo,
+ anotación de resultados,
+ comprobación de cálculos y manejo del ordenador.
+ Cada estudiante realiza al menos un cálculo y explica una decisión o un resultado.
+\end_layout
+
+\begin_layout Subsection
+Apoyos para el aprendizaje
+\end_layout
+
+\begin_layout Standard
+Las instrucciones de las actividades y los códigos se facilitan por escrito.
+ En la proyección,
+ las marcas de color se acompañan de subrayados o etiquetas.
+ Si el grupo lo necesita,
+ el docente puede facilitar un glosario breve con ejemplos de 
+\begin_inset Quotes fld
+\end_inset
+
+rango
+\begin_inset Quotes frd
+\end_inset
+
+,
+ 
+\begin_inset Quotes fld
+\end_inset
+
+recuento
+\begin_inset Quotes frd
+\end_inset
+
+,
+ 
+\begin_inset Quotes fld
+\end_inset
+
+frecuencia
+\begin_inset Quotes frd
+\end_inset
+
+ y 
+\begin_inset Quotes fld
+\end_inset
+
+código
+\begin_inset Quotes frd
+\end_inset
+
+,
+ o una tabla con las primeras filas completadas como ejemplo.
+\end_layout
+
+\begin_layout Standard
+Los apoyos de acceso no reducen los objetivos de interpretación.
+ Se admite explicación oral apoyada en una gráfica cuando proceda.
+ Quien termine antes compara otra elección de 
+\begin_inset Formula $C$
+\end_inset
+
+ o prueba un registro de órdenes diferente.
+ Estas extensiones no son condición para el nivel máximo de la rúbrica.
+\end_layout
+
+\begin_layout Section
+Recursos
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "recursos-dudoso-revisar"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Materiales y herramientas
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Textos que se usan en clase.
+
+\series default
+ El texto A es un fragmento de 800 palabras del comienzo del Quijote 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Cervantes"
+
+\end_inset
+
+,
+ tomado de la edición de Project Gutenberg.
+ Para probar el modelo,
+ cada equipo elige en clase un texto digital de los géneros trabajados en Lengua,
+ idealmente de extensión parecida.
+ También se utiliza un segundo fragmento del Quijote para comprobar cuánto pueden variar los resultados entre dos pasajes de la misma obra.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Materiales de elaboración propia.
+
+\series default
+ Secuencia de órdenes del coche y tablas de códigos,
+ versión del texto A para proyectar,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "contador de palabras"
+target "https://drive.google.com/file/d/1VcgEAwauOKjR_PwJIX1AwVa79_OcBM8E/view"
+literal "false"
+
+\end_inset
+
+ (archivo HTML para abrir en el navegador,
+ funciona sin conexión),
+ hoja para comparar predicciones y errores,
+ y tablas y gráficas para consultar o comprobar resultados.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Herramientas:
+
+\series default
+ Proyector,
+ papel,
+ calculadora y GeoGebra o LibreOffice Calc o equivalente.
+ El alumnado obtiene los recuentos con el contador de palabras y traslada los datos a la hoja de cálculo para calcular frecuencias relativas,
+ representar los datos y comprobar predicciones.
+\end_layout
+
+\begin_layout Subsection
+Fuentes para el diseño
+\end_layout
+
+\begin_layout Standard
+El ejemplo de codificación y la representación de la información con barras se inspira en 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "3Blue1Brown"
+
+\end_inset
+
+.
+ El proyecto del coche con Arduino se inspira en experiencias 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IESJLM"
+
+\end_inset
+
+ y 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IESGP"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Preparación docente
+\end_layout
+
+\begin_layout Standard
+Comprobar que el contador funciona en los ordenadores del aula y que los recuentos se pueden pegar en la hoja de cálculo elegida.
+ Tener a mano los textos y las tablas de recuentos ya calculados para comprobar los resultados o continuar la actividad si falla el contador.
+ La proyección del texto coloreado se reserva para después de la predicción.
+\end_layout
+
+\begin_layout Standard
+Los recursos y la vinculación curricular se anotan al pie de cada actividad.
+ La selección de textos de contraste puede hacerse en clase.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset href
+LatexCommand href
+name "Anexos y materiales de aula"
+target "https://drive.google.com/drive/folders/1s0oNzbqQMqvXFklpSK3FttyhHZCQTvP1"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Tareas y actividades/agrupamientos/número de sesiones
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "tareas-y-actividadesagrupamientosnuxfamero-de-sesiones-dudoso-revisar"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Motivación introductoria para arrancar la situación de aprendizaje:
+
+\series default
+ En Lengua habéis visto que una noticia y una novela se escriben de maneras distintas.
+ ¿Se notará también al contar sus palabras?
+ Más adelante volveremos al coche que estáis preparando en Tecnología.
+ Para controlarlo tendremos que enviarle las órdenes y conseguir que las reciba en el orden correcto.
+ ¿Podemos aprovechar que unas órdenes se repiten más que otras para enviar un mensaje más corto?
+ 
+\end_layout
+
+\begin_layout Subsection
+Sesión 1.
+ De un texto a una gráfica
+\end_layout
+
+\begin_layout Standard
+La lectura inicial de la tabla y de la gráfica permite comprobar qué apoyos necesita el grupo.
+ Se espera que el alumnado justifique una decisión de recuento y describa cómo caen las frecuencias después de ordenarlas.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "sesiuxf3n-1.-de-un-texto-a-una-gruxe1fica"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 1.
+ Estimar las palabras más frecuentes (5 minutos;
+ individual y gran grupo;
+ predicción y contraste visual)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-1.-estimar-y-observar-las-palabras-muxe1s-frecuentes-5-minutos-individual-y-gran-grupo-predicciuxf3n-y-contraste-visual"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se proyecta un pasaje breve del fragmento A.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Las primeras 66 palabras.
+ En ese pasaje,
+ «de» aparece 7 veces,
+ «los» 4,
+ y «que» e «y» 2 veces cada una.
+\end_layout
+
+\end_inset
+
+ Se deja tiempo para ojearlo y proponer qué palabras parecen repetirse más sin ponerse a contarlas;
+ se busca trabajar la capacidad de estimación.
+ Se pregunta también si creen que serán las palabras que mejor expresan el tema del texto.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+E.3,
+ etapas del diseño de estudios estadísticos.
+ La predicción inicial con el texto A ayuda a detectar qué necesita repasar el grupo.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se anotan las propuestas para contrastarlas después.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Predicciones iniciales sobre las palabras del texto.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 2.
+ Criterio de recuento (5 minutos;
+ parejas y gran grupo;
+ discusión de casos)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-2.-del-criterio-de-coloreado-al-criterio-de-recuento-5-minutos-parejas-y-gran-grupo-discusiuxf3n-de-casos"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para facilitar el conteo de las palabras que parecen repetirse más,
+ se sugiere marcar las palabras propuestas con colores distintos.
+\end_layout
+
+\begin_layout Standard
+Se anticipan decisiones concretas del coloreado:
+ si queremos marcar 
+\begin_inset Quotes fld
+\end_inset
+
+que
+\begin_inset Quotes frd
+\end_inset
+
+,
+ ¿marcamos también 
+\begin_inset Quotes fld
+\end_inset
+
+Que
+\begin_inset Quotes frd
+\end_inset
+
+?,
+ ¿y 
+\begin_inset Quotes fld
+\end_inset
+
+qué
+\begin_inset Quotes frd
+\end_inset
+
+?
+ Si aparece 
+\begin_inset Quotes fld
+\end_inset
+
+caballero
+\begin_inset Quotes frd
+\end_inset
+
+,
+ ¿incluimos 
+\begin_inset Quotes fld
+\end_inset
+
+caballeros
+\begin_inset Quotes frd
+\end_inset
+
+?
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ E.3,
+ diseño de estudios estadísticos.
+ Se comprueba cómo los criterios de equivalencia determinan qué se cuenta.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Las parejas justifican sus propuestas.
+ Después se acuerda el protocolo común que se utilizará:
+ pasar a minúsculas,
+ conservar las tildes y la ñ,
+ y mantener separadas las formas flexionadas como 
+\begin_inset Quotes fld
+\end_inset
+
+caballero
+\begin_inset Quotes frd
+\end_inset
+
+ y 
+\begin_inset Quotes fld
+\end_inset
+
+caballeros
+\begin_inset Quotes frd
+\end_inset
+
+.
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+El contador/coloreador tomará cada secuencia de letras como una palabra e incluye formas como «de» e «y».
+ La puntuación y los números separan palabras.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Protocolo breve y ejemplos de su aplicación.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 3.
+ Explorar y organizar el recuento (25 minutos;
+ equipos y puesta en común;
+ tratamiento de datos)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-3.-explorar-y-organizar-el-recuento-25-minutos-equipos-y-puesta-en-comuxfan-tratamiento-de-datos"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+El docente elige algunas de las palabras propuestas en la actividad 1 y colorea en directo sus apariciones siguiendo el criterio de recuento acordado para que el alumnado las cuente.
+ El alumnado compara su impresión inicial con lo que revela el color.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE7,
+ criterio 7.1.
+ E.1,
+ interpretación de tablas y representaciones.
+ Se usan el texto A para proyección y el contador de palabras.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se plantea entonces una necesidad:
+ 
+\begin_inset Quotes fld
+\end_inset
+
+El color nos ayuda a localizar repeticiones,
+ pero ¿cómo comparar con precisión todas las palabras en textos largos?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Se señala que el color no proporciona por sí solo un recuento y se vuelve poco manejable cuando queremos comparar centenares de palabras.
+\end_layout
+
+\begin_layout Standard
+Los equipos pegan el texto A en el contador de palabras.
+ Este devuelve una tabla con 
+\series bold
+una fila por forma distinta y su recuento
+\series default
+,
+ inicialmente ordenada según su primera aparición en el texto.
+ Se comprueba con los ejemplos anteriores cómo aplica el contador el criterio acordado.
+\end_layout
+
+\begin_layout Standard
+Se pide localizar las palabras más frecuentes.
+ Se deja que el alumnado proponga cómo facilitar esa búsqueda;
+ si no aparece la idea,
+ el docente pregunta si cambiar el orden de las filas ayudaría.
+ Se ordena la tabla completa por frecuencia descendente y se copian los recuentos en la hoja de cálculo.
+\end_layout
+
+\begin_layout Standard
+Después se pregunta:
+\end_layout
+
+\begin_layout Quote
+¿Qué otras cantidades podemos obtener de esta tabla sin volver al texto?
+ 
+\end_layout
+
+\begin_layout Standard
+Se busca que la clase llegue a dos procedimientos:
+\end_layout
+
+\begin_layout Itemize
+Sumar los recuentos permite obtener el número total de apariciones.
+ 
+\end_layout
+
+\begin_layout Itemize
+Contar las filas de datos permite obtener el número de formas distintas.
+ 
+\end_layout
+
+\begin_layout Standard
+Se comprueban así los resultados 
+\series bold
+800 y 382
+\series default
+,
+ sin anunciarlos como punto de partida.
+ Se llama 
+\begin_inset Formula $N$
+\end_inset
+
+ al total de apariciones y 
+\begin_inset Formula $V$
+\end_inset
+
+ al número de formas distintas.
+ Las ayudas se ofrecen si hacen falta.
+\end_layout
+
+\begin_layout Standard
+Finalmente,
+ se pregunta qué proporción del texto corresponde a cada palabra.
+ El alumnado propone dividir su recuento entre el total y completa las frecuencias relativas con la hoja de cálculo.
+ Si una palabra aparece 
+\begin_inset Formula $n$
+\end_inset
+
+ veces,
+ su frecuencia relativa es 
+\begin_inset Formula $\nicefrac{n}{N}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Tabla ordenada,
+ totales deducidos y frecuencias relativas interpretadas.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 4.
+ Del ranking a la representación gráfica (20 minutos;
+ equipos y gran grupo;
+ exploración gráfica)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-4.-del-ranking-a-la-representaciuxf3n-gruxe1fica-20-minutos-equipos-y-gran-grupo-exploraciuxf3n-gruxe1fica"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+La tabla ordenada permite hablar de un ranking:
+ primera palabra más frecuente,
+ segunda,
+ tercera\SpecialChar ldots
+ Se introduce el 
+\series bold
+rango
+\series default
+ como número de posición en esa clasificación.
+ En el contador,
+ si se elige 
+\begin_inset Quotes fld
+\end_inset
+
+Mayor frecuencia primero
+\begin_inset Quotes frd
+\end_inset
+
+,
+ las palabras que tienen el mismo recuento se ordenan alfabéticamente.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE7,
+ criterio 7.1,
+ y CE3,
+ criterio 3.1.
+ E.1,
+ gráficos estadísticos,
+ y D.1,
+ patrones.
+ Gráfica de respaldo del texto A.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Antes de indicar cómo dibujar,
+ se pregunta:
+\end_layout
+
+\begin_layout Quote
+¿Veis algún patrón en la tabla?
+ Cuando tenemos tantos datos,
+ ¿qué representación podría ayudarnos a verlo?
+ 
+\end_layout
+
+\begin_layout Standard
+Se construye una gráfica de dispersión con el rango en horizontal y el recuento en vertical.
+ Se representan 
+\series bold
+las 382 formas
+\series default
+.
+ Después se puede ampliar una zona para leerla mejor,
+ conservando la visión completa.
+\end_layout
+
+\begin_layout Standard
+Se pregunta:
+ 
+\begin_inset Quotes fld
+\end_inset
+
+Al ordenar los recuentos de mayor a menor,
+ ¿qué sabemos ya sobre la gráfica?
+ ¿Qué necesitamos mirar para saber cómo baja?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Se pide al alumnado que recupere lo que sabe sobre lectura de gráficas para describir el descenso.
+ Después se ponen en común.
+ Se espera que el alumnado recupere los siguientes criterios;
+ no se les proporciona directamente esta lista:
+\end_layout
+
+\begin_layout Itemize
+Qué valores pueden tomar las variables y qué significan.
+ 
+\end_layout
+
+\begin_layout Itemize
+Signo de los valores.
+ 
+\end_layout
+
+\begin_layout Itemize
+Crecimiento,
+ decrecimiento y tramos constantes por empates.
+ 
+\end_layout
+
+\begin_layout Itemize
+Dónde se encuentran los valores máximos y mínimos.
+ 
+\end_layout
+
+\begin_layout Itemize
+Si el descenso mantiene aproximadamente el mismo ritmo o se va suavizando.
+ Para comprobarlo se pueden comparar dos tramos de igual longitud,
+ uno al principio y otro más adelante.
+ 
+\end_layout
+
+\begin_layout Standard
+La continuidad o las asíntotas podrían discutirse después para las 
+\series bold
+funciones candidatas
+\series default
+;
+ no se atribuyen directamente a esta nube finita de puntos.
+\end_layout
+
+\begin_layout Standard
+Cada equipo anota qué funciones conocidas podrían parecerse a la forma observada.
+ Esas propuestas se conservarán para la siguiente sesión.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Gráfica,
+ comparación de dos tramos y primeras propuestas de funciones.
+\end_layout
+
+\begin_layout Subsection
+Sesión 2.
+ De las formas conocidas a un modelo ajustado
+\end_layout
+
+\begin_layout Standard
+Se recuperan las gráficas y las funciones que el grupo ya reconozca para aprender a ajustar un modelo y valorar sus predicciones a partir del error.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "sesiuxf3n-2.-de-las-formas-conocidas-a-un-modelo-ajustado"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 1.
+ Recordar y poner en común las funciones propuestas (10 minutos;
+ individual,
+ equipos y gran grupo;
+ recuperación y comparación)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-1.-recordar-y-poner-en-comuxfan-las-funciones-propuestas-10-minutos-individual-equipos-y-gran-grupo-recuperaciuxf3n-y-comparaciuxf3n"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+La sesión comienza recuperando la gráfica y las notas anteriores.
+ Cada estudiante recuerda qué funciones propuso su equipo y por qué;
+ después se ponen en común.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE1,
+ criterio 1.2.
+ D.5,
+ comparación de relaciones lineales y no lineales.
+ Se comparan las funciones candidatas.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+El docente representa dos o tres candidatas en el proyector.
+ Este sería el repertorio previsto,
+ ajustándolo a lo que el grupo haya trabajado:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top" width="3.7cm">
+<column alignment="left" valignment="top" width="4.15cm">
+<column alignment="left" valignment="top" width="7cm">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Familia
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Ejemplo para explorar
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Cuestión que permite discutir
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Afín
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $y=10-x$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Desciende a ritmo constante y termina tomando valores negativos.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Proporcionalidad inversa
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $y=\nicefrac{1}{x}$
+\end_inset
+
+,
+ con 
+\begin_inset Formula $x>0$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Desciende y se va aplanando,
+ manteniéndose positiva.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Exponencial decreciente
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $y=(\nicefrac{1}{2})^{x}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+También desciende y se aplana.
+ El parecido visual admite varios modelos.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Cuadrática,
+ en un intervalo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $y=(x-10)^{2}$
+\end_inset
+
+,
+ entre 1 y 10
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Una función puede ser decreciente en un tramo y dejar de serlo después.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No se da por supuesto que este grupo haya trabajado todas.
+ Como ampliación opcional podría mostrarse 
+\begin_inset Formula $\nicefrac{1}{x^{2}}$
+\end_inset
+
+,
+ comparándola con 
+\begin_inset Formula $\nicefrac{1}{x}$
+\end_inset
+
+,
+ sin añadir una tarea obligatoria.
+\end_layout
+
+\begin_layout Standard
+Aquí se comparan 
+\series bold
+formas y propiedades
+\series default
+,
+ sin ajustar todavía parámetros.
+ Se acuerda explorar primero la proporcionalidad inversa porque ofrece una relación sencilla que podemos comprobar;
+ no porque la apariencia haya demostrado que sea la única posibilidad.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Comparación de candidatas y elección provisional justificada.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 2.
+ Adaptar la función a esta muestra (15 minutos;
+ parejas y equipo;
+ construcción del modelo)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-2.-adaptar-la-funciuxf3n-a-esta-muestra-15-minutos-parejas-y-equipo-construcciuxf3n-del-modelo"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Al comparar 
+\begin_inset Formula $\nicefrac{1}{r}$
+\end_inset
+
+ con los recuentos aparece el problema de escala:
+ en el rango 2,
+ la función vale 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+,
+ mientras que el recuento observado es 40.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ A.4,
+ proporcionalidad inversa,
+ y D.2,
+ modelo matemático.
+ Se distingue ajustar un parámetro de imponer una igualdad exacta.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se pregunta:
+ 
+\begin_inset Quotes fld
+\end_inset
+
+¿Por cuánto tendríamos que multiplicar 
+\begin_inset Formula $\nicefrac{1}{r}$
+\end_inset
+
+ para que pasase por ese dato?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Para esa fila,
+ por 80.
+ Así aparece,
+ con una función concreta,
+ el modelo:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+n(r)=\frac{C}{r}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Las parejas prueban con otras filas.
+ Descubren que cada una pediría una constante diferente:
+ los datos no cumplen una proporcionalidad inversa exacta.
+\end_layout
+
+\begin_layout Standard
+Se propone buscar un valor común que permita una aproximación.
+ Tras escuchar alternativas,
+ se adopta una regla transparente:
+ calcular la media de los productos 
+\begin_inset Formula $r\cdot n(r)$
+\end_inset
+
+ de los cinco primeros rangos:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+61,\ 80,\ 108,\ 84,\ 105\quad\Rightarrow\quad C=87{,}6.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se aclara que es una elección de ajuste sencilla,
+ no una constante que haya aparecido por una ley ni necesariamente el mejor ajuste posible.
+\end_layout
+
+\begin_layout Standard
+Se recalca que hemos obtenido una constante 
+\series bold
+para esta muestra y mediante este procedimiento
+\series default
+.
+ Se invita a anticipar qué ocurrirá al probar ese mismo modelo con otro texto.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Construcción de la constante,
+ modelo provisional y conjetura sobre otro texto.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 3.
+ Predecir,
+ comparar y medir el error (20 minutos;
+ parejas y equipo;
+ cálculo y contraste)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-3.-predecir-comparar-y-medir-el-error-20-minutos-parejas-y-equipo-cuxe1lculo-y-contraste"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se elige un rango y se calcula la predicción.
+ Inmediatamente se compara con el recuento observado.
+ Por ejemplo,
+ para el rango 6:
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1.
+ A.1,
+ estimación y error.
+ Se comprueban predicciones en rangos ajenos al ajuste inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\widehat{n}(6)=87{,}6/6=14{,}6,\qquad n(6)=18.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se plantea:
+ 
+\begin_inset Quotes fld
+\end_inset
+
+¿Cuánto se ha separado la predicción del dato?
+ ¿Es una diferencia grande?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ La primera pregunta lleva al error absoluto,
+ 
+\series bold
+3,4 apariciones
+\series default
+.
+ La segunda motiva relacionarlo con el observado:
+ aproximadamente 
+\series bold
+18,9 %
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+Las parejas usan la tabla de recuentos del texto A obtenida en la sesión 1.
+ Para otros dos rangos,
+ anotan el recuento observado,
+ la predicción y el error.
+ Una fila se comprueba manualmente y las restantes pueden automatizarse.
+ El equipo selecciona una aproximación próxima y una desviación mayor y explica qué muestran sobre el modelo.
+\end_layout
+
+\begin_layout Standard
+Las parejas explican también qué predice el modelo al duplicar el rango:
+ la frecuencia estimada se reduce a la mitad.
+ Esta relación permite precisar qué se está comprobando;
+ ya no basta con que la gráfica simplemente descienda.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Tabla de predicciones y errores,
+ con interpretación de sus resultados.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 4.
+ Probar el modelo en otro texto (10 minutos,
+ parejas y gran grupo,
+ contraste de resultados)
+\end_layout
+
+\begin_layout Standard
+El docente ofrece una selección breve de textos en formato digital.
+ Los equipos pueden escoger de esa selección o aportar otro texto que puedan copiar en el momento.
+ Un equipo contrasta el modelo con el segundo fragmento del Quijote.
+ Los equipos generan sus recuentos con el mismo programa de la sesión 1 y los ordenan por frecuencia.
+ En la hoja de contraste usan los rangos 1 a 5 para el ajuste y reservan el 6 y el 10 para comprobarlo.
+ En los rangos 6 y 10 comparan los datos observados con las predicciones del modelo de A,
+ manteniendo tanto la fórmula como el valor de 
+\begin_inset Formula $C$
+\end_inset
+
+.
+ Después conservan la forma de la función,
+ recalculan 
+\begin_inset Formula $C$
+\end_inset
+
+ con los cinco primeros rangos del nuevo texto y vuelven a comprobar los errores en los rangos 6 y 10.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1,
+ y CE6,
+ criterio 6.2.
+ D.2,
+ conclusiones a partir de un modelo,
+ y E.3,
+ alcance de las conclusiones según la muestra.
+ Se usan el contador de palabras y la hoja de contraste.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Si las muestras tienen tamaños distintos,
+ se comparan frecuencias relativas.
+ Para comparar textos de distinta longitud,
+ se divide el recuento previsto por el total de palabras del texto usado para ajustar el modelo.
+ El recuento observado se divide por el total del texto que se está comprobando.
+ En la puesta en común se pregunta si los errores aumentan o disminuyen al recalcular la constante.
+ Los resultados describen los fragmentos elegidos.
+ Para sostener una conclusión sobre un género harían falta más muestras.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Dos comprobaciones y una conclusión breve sobre el alcance del modelo.
+\end_layout
+
+\begin_layout Subsection
+Sesión 3.
+ Comunicándonos con un coche teledirigido
+\end_layout
+
+\begin_layout Standard
+Se aprovechan las frecuencias del registro para comprobar cómo cambia el coste del mensaje al asignar códigos de distintas longitudes.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "sesiuxf3n-3.-comunicuxe1ndonos-con-un-coche-teledirigido"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 1.
+ ¿Qué instrucciones necesita el coche?
+ (15 minutos;
+ gran grupo y parejas;
+ modelización mediante discusión dirigida)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-1.-quuxe9-instrucciones-necesita-el-coche-15-minutos-gran-grupo-y-parejas-modelizaciuxf3n-mediante-discusiuxf3n-dirigida"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se recupera el proyecto de Tecnología anunciado en la primera sesión.
+ En los textos hemos visto que algunas palabras aparecen mucho más que otras.
+ Ahora queremos saber si aprovechar las diferencias de frecuencia permite acortar el mensaje que recibe el coche.
+ Se pregunta qué instrucciones tendría que recibir para recorrer un circuito.
+ El docente recoge las propuestas y pide concretarlas:
+ ¿basta con avanzar?,
+ ¿cómo tomaría una curva?,
+ ¿cómo cambiaría de trayectoria para adelantar?
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE6,
+ criterio 6.2.
+ D.2,
+ modelización de una situación vinculada a Tecnología.
+ Se utiliza una secuencia de 16 órdenes preparada para la actividad.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+La discusión conduce a acordar un primer modelo con tres órdenes:
+ 
+\series bold
+avanzar recto,
+ avanzar girando a la derecha y avanzar girando a la izquierda
+\series default
+.
+ Cada orden se ejecuta durante el mismo intervalo.
+ La elección de letras viene después:
+ se adoptan A,
+ D e I para registrar las acciones.
+\end_layout
+
+\begin_layout Standard
+Para simplificar,
+ en este ejemplo solo se estudian tres órdenes de movimiento:
+ avanzar recto,
+ avanzar girando a la derecha y avanzar girando a la izquierda.
+ Es un modelo simplificado (
+\emph on
+toy model
+\emph default
+).
+ Un mando real también tendría que permitir frenar,
+ detener el coche o hacerlo retroceder,
+ por ejemplo,
+ si choca con un obstáculo.
+\end_layout
+
+\begin_layout Standard
+Se presenta entonces:
+\end_layout
+
+\begin_layout Quote
+Para un circuito cerrado con tramos rectos y curvas hacia la derecha,
+ hemos preparado este registro de instrucciones.
+ Los giros a la izquierda representan cambios de trayectoria para adelantar:
+\begin_inset Newline newline
+\end_inset
+
+ 
+\series bold
+A A D A D A D I A D D A A I D A
+\series default
+.
+\begin_inset Newline newline
+\end_inset
+
+ ¿Observáis alguna regularidad,
+ patrón o tendencia?
+ 
+\end_layout
+
+\begin_layout Standard
+Se dejan aparecer observaciones antes de pedir cálculos.
+ Las parejas comprueban sus impresiones contando y organizan las frecuencias.
+ Conviene distinguir que 
+\series bold
+la mitad de las órdenes son avances rectos
+\series default
+,
+ mientras que 
+\series bold
+las dieciséis implican avanzar
+\series default
+,
+ incluyendo los giros.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Modelo de tres instrucciones,
+ registro interpretado y tabla de frecuencias.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 2.
+ ¿Cómo comunicar esas instrucciones?
+ (20 minutos;
+ parejas,
+ gran grupo y equipos;
+ ensayo,
+ puesta en común y comprobación)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-2.-cuxf3mo-comunicar-esas-instrucciones-10-minutos-parejas-gran-grupo-y-equipos-ensayo-puesta-en-comuxfan-y-comprobaciuxf3n"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+El docente plantea que las órdenes deben enviarse utilizando únicamente ceros y unos.
+ Las parejas disponen de dos minutos para proponer un código y probarlo con un mensaje breve.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE4,
+ criterio 4.2.
+ D.6,
+ interpretación y creación de algoritmos.
+ Se explica y comprueba el procedimiento para leer los códigos.
+ Adaptación de 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "3Blue1Brown"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Después se recogen sus propuestas en la pizarra.
+ Se pregunta cómo podría leerlas el receptor:
+ ¿necesita separadores?,
+ ¿puede confundir dónde termina una orden?,
+ ¿todas las órdenes ocupan lo mismo?
+\end_layout
+
+\begin_layout Standard
+Si nadie propone códigos de distinta longitud,
+ el docente introduce uno para discutirlo junto a una propuesta de longitud fija:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Orden
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Código fijo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Código variable
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+A
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+00
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+D
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+10
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+10
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+I
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+01
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+11
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No se anuncia todavía cuál resulta más conveniente.
+ Los equipos representan la misma secuencia,
+ por ejemplo A D I A,
+ con los dos códigos.
+ Leen después cada mensaje en bits y comprueban si recuperan las mismas órdenes,
+ en el mismo orden y sin ambigüedad.
+\end_layout
+
+\begin_layout Standard
+Cada pareja intercambia con otra su mensaje en bits (cadena binaria) y explica cómo ha reconocido dónde termina el código de cada orden.
+ Tras el intercambio,
+ una pareja explica el procedimiento en la puesta en común.
+ Se contrasta su explicación con la regla de lectura del código variable.
+ Al leer el primer bit,
+ 0 identifica A y 1 indica que viene un giro.
+ En el registro hay ocho A y ocho giros.
+ Si ya se sabe que la orden es un giro,
+ quedan seis D frente a dos giros a la izquierda.
+ El segundo bit distingue esas dos órdenes,
+ aunque una sea más esperable que la otra.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Propuestas de códigos,
+ reconstrucción del mensaje y explicación breve del procedimiento utilizado para leerlo sin separadores.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 3.
+ Comparar los mensajes obtenidos (15 minutos;
+ individual y parejas;
+ cálculo y argumentación)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-3.-comparar-los-mensajes-obtenidos-10-minutos-individual-y-parejas-cuxe1lculo-y-argumentaciuxf3n"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se pregunta cómo comparar ambos códigos para el registro del circuito.
+ El alumnado decide si escribe todo el mensaje o aprovecha las frecuencias que ya ha calculado.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE1,
+ criterio 1.2.
+ A.2,
+ operaciones en situaciones contextualizadas.
+ Se comparan longitudes medias y se justifican los ahorros.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+El código fijo necesita 
+\begin_inset Formula $16\cdot2=32$
+\end_inset
+
+ bits:
+ hay dieciséis órdenes y cada una se representa con dos bits.
+ El variable necesita:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+8\cdot1+6\cdot2+2\cdot2=24\text{ bits}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Las ocho A ocupan un bit cada una;
+ las seis D y las dos I,
+ dos bits cada una.
+ Se suman los bits que aporta cada tipo de orden.
+\end_layout
+
+\begin_layout Standard
+Se calcula el ahorro del 25 % y la longitud media por orden:
+ 2 frente a 1,5 bits.
+ La discusión se centra en explicar cómo puede disminuir el total al reservar el código más corto para la orden más frecuente.
+\end_layout
+
+\begin_layout Standard
+Se concluye que,
+ si se mantienen las longitudes disponibles,
+ asignar el código más corto a la orden más frecuente reduce más el total,
+ porque ese ahorro se repite más veces en la secuencia.
+\end_layout
+
+\begin_layout Standard
+Si elegimos al azar una de las 16 posiciones de la secuencia,
+ todas las posiciones tienen la misma probabilidad.
+ Por la regla de Laplace,
+ para calcular la probabilidad de encontrar una orden dividimos el número de posiciones en las que aparece esa orden (casos favorables) entre las 16 posiciones de la secuencia (casos posibles).
+ El resultado coincide con su frecuencia relativa.
+ Por ejemplo,
+ A aparece en 8 posiciones.
+ Las parejas calculan las tres probabilidades:
+ 
+\begin_inset Formula 
+\[
+p(A)=8/16=1/2,\ p(D)=6/16=3/8,\ p(I)=2/16=1/8.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se pide que lo representen gráficamente.
+ Si es necesario,
+ se recuerda cómo construir un diagrama de barras.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Comparación de costes y explicación apoyada en las frecuencias y/o probabilidades.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 4.
+ ¿Y en otro circuito?
+ (5 minutos;
+ gran grupo;
+ apertura de una pregunta)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "actividad-5.-y-en-otro-circuito-5-minutos-gran-grupo-apertura-de-una-pregunta"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se recuerda que estas probabilidades se han calculado para un circuito concreto:
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ D.1,
+ pautas y regularidades.
+ Se formulan conjeturas para otros circuitos.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Quote
+¿Esperaríais un registro parecido en cualquier recorrido?
+ ¿Qué características del trazado podrían cambiarlo?
+ 
+\end_layout
+
+\begin_layout Standard
+Si hacen falta pistas,
+ se dibujan una recta y un recorrido con curvas hacia la izquierda,
+ sin proporcionar sus frecuencias.
+ Se pretende que el alumnado empiece a preguntarse por la longitud de las rectas,
+ la cantidad y el sentido de las curvas o las maniobras de adelantamiento.
+\end_layout
+
+\begin_layout Standard
+La cuestión queda abierta para quien quiera seguir pensando:
+ 
+\series bold
+¿seguiría conveniendo el mismo código en otro recorrido?
+
+\series default
+ No se exige resolver otro caso durante esos cinco minutos.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ Hipótesis o pregunta sobre la relación entre circuito,
+ frecuencias y código.
+\end_layout
+
+\begin_layout Subsection
+Sesión 4.
+ ¿Cuánta información aporta una orden?
+\end_layout
+
+\begin_layout Standard
+Se recuperan las potencias de un medio y la media ponderada.
+ Se busca interpretar el logaritmo como la operación que recupera el exponente a partir de una probabilidad y calcular la información media.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 1.
+ ¿Y en otro circuito?
+ (8 minutos,
+ parejas y gran grupo,
+ contraste de casos)
+\end_layout
+
+\begin_layout Standard
+Se retoma la pregunta con la que terminó la sesión 3.
+ ¿Esperaríamos las mismas frecuencias en cualquier recorrido?
+ Las parejas comparan una recta con un circuito rectangular de rectas largas y cuatro curvas suavizadas.
+ Esbozan cómo serían las barras de A,
+ D e I en cada caso y justifican qué orden predominaría.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1,
+ y CE7,
+ criterio 7.1.
+ E.1,
+ interpretación de gráficos estadísticos.
+ Se recupera el diagrama de barras del coche.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Si el receptor sabe que el coche va a recorrer una recta,
+ puede anticipar que todas las órdenes de movimiento serán A.
+ Recibir la siguiente A no añade información sobre qué orden toca.
+ En el circuito rectangular,
+ recorrido en el sentido de las agujas del reloj,
+ cabe esperar sobre todo A,
+ después D para tomar las curvas y,
+ ocasionalmente,
+ I para iniciar un adelantamiento.
+ Se espera que el alumnado reconozca en este segundo caso un reparto parecido al del registro de la sesión 3.
+ Se proyecta su diagrama para comparar los esbozos con los datos.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Dos esbozos y una explicación de por qué cambiaría el reparto de órdenes.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 2.
+ Una trayectoria generada al azar (8 minutos,
+ parejas y gran grupo,
+ experimento mental)
+\end_layout
+
+\begin_layout Standard
+Se pide que imaginen un trazado muy irregular.
+ ¿Qué tendría que ocurrir para que las tres órdenes fueran igual de probables?
+ Un recorrido puede ser sinuoso y acumular más giros en un sentido.
+ Para construir un caso equiprobable,
+ se invierte el procedimiento.
+ Primero se eligen las órdenes y,
+ a partir de ellas,
+ se imagina qué trayectoria dibujaría el coche.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ E.2,
+ probabilidad y toma de decisiones.
+ Se razona sobre un mando con elecciones equiprobables.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se considera un mando que elige A,
+ D o I al azar,
+ con la misma probabilidad en cada paso.
+ Las parejas pueden imaginar que sacan una de tres tarjetas y la devuelven antes de la siguiente elección.
+ Basta esbozar en la pizarra el efecto de unas pocas órdenes.
+ La trayectoria puede cruzarse o quedar abierta.
+\end_layout
+
+\begin_layout Standard
+Se pregunta qué orden elegirían para darle el código más corto.
+ Si se mantiene un código de un bit y dos de dos bits,
+ el coste medio es el mismo se reserve el código corto para A,
+ D o I,
+ porque las tres órdenes son igual de probables.
+ En el registro de la sesión 3,
+ en cambio,
+ A era la orden más frecuente y asignarle el código más corto reducía más el coste.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Una justificación de cuándo importa qué orden recibe el código más corto.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 3.
+ Identificar una tarjeta con el menor número de preguntas (12 minutos,
+ parejas y gran grupo,
+ resolución en parejas)
+\end_layout
+
+\begin_layout Standard
+Se recuerda que el primer bit del código del coche separaba ocho avances rectos de ocho giros.
+ Se plantea ahora un experimento mental para encontrar la manera más eficiente de comunicar cuál de cuatro tarjetas numeradas del 1 al 4 se ha elegido al azar.
+ El receptor puede hacer preguntas de sí o no y cada respuesta se transmite con un dígito binario,
+ 0 o 1.
+ Se busca garantizar que pueda identificar cualquier tarjeta con el menor número de respuestas posible.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1,
+ y CE7,
+ criterio 7.1.
+ E.2,
+ recuento y diagramas.
+ Las tarjetas se usan como experimento mental.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Las parejas proponen una primera pregunta y comprueban qué opciones quedarían con cada respuesta.
+ Una posibilidad es 
+\begin_inset Quotes fld
+\end_inset
+
+¿La tarjeta es la 1 o la 2?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Si la respuesta es sí,
+ quedan la 1 y la 2.
+ Si es no,
+ quedan la 3 y la 4.
+ En cualquiera de los dos casos,
+ una segunda pregunta identifica la tarjeta.
+\end_layout
+
+\begin_layout Standard
+Se explica por qué la estrategia es óptima para ese objetivo.
+ Una sola respuesta ofrece dos resultados posibles.
+ Con dos respuestas podemos distinguir cuatro secuencias,
+ 00,
+ 01,
+ 10 y 11.
+ Repartir las candidatas en dos grupos de dos permite aprovechar las cuatro secuencias.
+ Si la primera pregunta separara una tarjeta de las otras tres,
+ todavía quedaría una rama con tres candidatas que una sola respuesta no podría distinguir.
+\end_layout
+
+\begin_layout Standard
+Se recoge el patrón en una tabla.
+ Cada fila parte de un conjunto inicial distinto de tarjetas equiprobables.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Preguntas necesarias
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Tarjetas que podemos distinguir
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probabilidad de cada tarjeta
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $1$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\nicefrac{1}{4}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se pregunta cómo escribir la última columna usando potencias de 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+.
+ El docente relaciona las respuestas con la expresión
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+p=\left(\frac{1}{2}\right)^{n},
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+donde 
+\begin_inset Formula $n$
+\end_inset
+
+ indica cuántas veces se dividen por igual las posibilidades y 
+\begin_inset Formula $p$
+\end_inset
+
+ es la probabilidad inicial de la tarjeta elegida.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Un código para las cuatro tarjetas y una explicación de por qué dos respuestas son suficientes y una sola no basta.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 4.
+ Medir la información de las órdenes (12 minutos,
+ parejas y gran grupo,
+ modelización guiada)
+\end_layout
+
+\begin_layout Standard
+Se dibuja una barra de altura 1,
+ que representa la certeza total,
+ y se recuperan las tres barras del coche.
+ Ahora se procede al revés que en el juego.
+ Se conoce la altura de cada barra y se busca el exponente que permite llegar a ella.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1.
+ A.2,
+ relación entre potencias y logaritmos.
+ Se acota y comprueba el exponente.
+ Se usan las barras de probabilidad y,
+ si hace falta,
+ la calculadora.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para A,
+ con probabilidad 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+,
+ basta una reducción a la mitad.
+ Para el giro a la izquierda,
+ con probabilidad 
+\begin_inset Formula $\nicefrac{1}{8}$
+\end_inset
+
+,
+ hacen falta tres.
+ Se deja D para el final.
+ Su barra mide 
+\begin_inset Formula $\nicefrac{3}{8}$
+\end_inset
+
+ y queda entre las de 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+ y 
+\begin_inset Formula $\nicefrac{1}{4}$
+\end_inset
+
+,
+ así que el exponente está entre 1 y 2.
+ Se recuerda que el logaritmo recupera ese exponente.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+p=\left(\frac{1}{2}\right)^{n}\qquad\Longrightarrow\qquad n=\log_{1/2}p.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para D resulta 
+\begin_inset Formula $n\approx1{,}415$
+\end_inset
+
+.
+ Si la calculadora no admite esa base directamente,
+ el docente puede facilitar el valor después de que las parejas lo hayan acotado.
+ Cada pareja comprueba con apoyo que la potencia con el exponente aproximado devuelve un valor cercano a la probabilidad de partida.
+ El decimal indica dónde queda la barra en la escala de las potencias de 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+.
+ En el juego,
+ cada pregunta se hacía entera.
+\end_layout
+
+\begin_layout Standard
+Una vez obtenidos los valores,
+ se llama 
+\begin_inset Formula $I(p)$
+\end_inset
+
+ a la información que aporta enterarnos de que ha ocurrido un resultado cuya probabilidad era 
+\begin_inset Formula $p$
+\end_inset
+
+.
+ La palabra 
+\begin_inset Quotes fld
+\end_inset
+
+bit
+\begin_inset Quotes frd
+\end_inset
+
+ viene de 
+\begin_inset Quotes fld
+\end_inset
+
+binary digit
+\begin_inset Quotes frd
+\end_inset
+
+,
+ dígito binario.
+ Como símbolo,
+ un bit es un 0 o un 1.
+ Como unidad de información,
+ un bit es lo que averiguamos cuando una respuesta resuelve una elección entre dos posibilidades igual de probables.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Shannon1948"
+
+\end_inset
+
+,
+ introducción.
+ Shannon atribuye el término a J.
+ W.
+ Tukey.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se vuelve al ejemplo de la recta.
+ Si ya sabemos que la siguiente orden será A,
+ entonces 
+\begin_inset Formula $p(\mathrm{A})=1$
+\end_inset
+
+ y 
+\begin_inset Formula $I(p(\mathrm{A}))=I(1)=0$
+\end_inset
+
+ bits.
+ En el registro de la sesión 3,
+ A tenía probabilidad 
+\begin_inset Formula $\nicefrac{1}{2}$
+\end_inset
+
+,
+ de modo que 
+\begin_inset Formula $I(p(\mathrm{A}))=I(\nicefrac{1}{2})=1$
+\end_inset
+
+ bit.
+ La orden es la misma.
+ Lo que cambia es cuánto podíamos anticiparla.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Referencia visual para las barras y las áreas.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "3Blue1Brown"
+
+\end_inset
+
+,
+ 14:47–16:57 y 26:28–26:53.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Los tres valores de información y una justificación visual de por qué el de D cae entre 1 y 2.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 5.
+ La información media de una orden (15 minutos,
+ parejas e individual,
+ cálculo e interpretación)
+\end_layout
+
+\begin_layout Standard
+Se plantea la pregunta 
+\begin_inset Quotes fld
+\end_inset
+
+Si elegimos al azar una de las dieciséis posiciones del registro,
+ ¿cuánta información aporta por término medio conocer la orden que hay en ella?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Se dibuja una tira de dieciséis casillas.
+ Ocho corresponden a A,
+ seis a D y dos al giro a la izquierda.
+ Las dieciséis posiciones cuentan por igual,
+ de modo que cada tipo de orden pesa en la media según cuántas casillas ocupa.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1,
+ y CE7,
+ criterio 7.1.
+ A.2,
+ operaciones,
+ y E.1,
+ análisis gráfico.
+ Se interpreta la media mediante áreas.
+ La entropía es una aplicación contextualizada.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se toma la longitud total de la tira como una unidad.
+ Sobre cada tramo se dibuja un rectángulo cuya altura es la información asociada a esa orden.
+ El área de cada rectángulo,
+ anchura 
+\begin_inset Formula $p$
+\end_inset
+
+ por altura 
+\begin_inset Formula $I(p)$
+\end_inset
+
+,
+ representa su contribución al promedio.
+ Se pide comparar las áreas de A y del giro a la izquierda.
+ El giro tiene más altura,
+ pero A tiene suficiente anchura para contribuir más a la media.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+H\approx\underbrace{\frac{8}{16}\cdot1}_{\text{avance recto}}+\underbrace{\frac{6}{16}\cdot1{,}415}_{\text{giro a la derecha}}+\underbrace{\frac{2}{16}\cdot3}_{\text{giro a la izquierda}}\approx1{,}406\ \text{bits por orden}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se llama entropía a esta información media.
+ Para cualquier reparto,
+ se multiplica la información de cada posibilidad por su probabilidad y se suman los productos,
+ 
+\begin_inset Formula $H=\sum p\,I(p)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Cada estudiante compara el resultado con los 
+\begin_inset Formula $\nicefrac{24}{16}=1{,}5$
+\end_inset
+
+ bits por orden que ocupa,
+ en promedio,
+ el código de longitud variable de la sesión 3.
+ Las dos medias usan los mismos pesos.
+ Una promedia la información asociada a las órdenes y la otra,
+ las longitudes concretas de los códigos.
+ En la orden de giro a la izquierda,
+ la información asociada a recibirla es de 3 bits,
+ mientras que su código 11 ocupa 2.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Representación de la media con áreas,
+ cálculo de 
+\begin_inset Formula $H$
+\end_inset
+
+ y una frase que la distinga del coste medio del código.
+\end_layout
+
+\begin_layout Subsection
+Sesión 5.
+ De las longitudes a los rangos
+\end_layout
+
+\begin_layout Standard
+Se vuelve a la escala de mitades para deducir una relación en un vocabulario ficticio y contrastar una función de esa forma con los datos del texto.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 1.
+ Del coche al texto:
+ probabilidad,
+ longitud y frecuencia (10 minutos,
+ parejas y gran grupo,
+ lectura de gráficas y contraste)
+\end_layout
+
+\begin_layout Standard
+Se representa gráficamente la relación 
+\begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
+\end_inset
+
+ obtenida en la sesión 4 y se marcan las tres órdenes del coche.
+ Las parejas explican qué pasa con la probabilidad cuando la información aumenta un bit.
+ El eje horizontal mide información en bits.
+ Al volver a la gráfica del texto,
+ el eje horizontal indicará el rango de cada palabra.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1,
+ y CE6,
+ criterio 6.2.
+ D.1,
+ patrones,
+ y E.1,
+ lectura de representaciones.
+ Se utilizan la gráfica exponencial y la tabla de palabras del texto A.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Graphics
+	filename Graficas_actividad_5_1.pdf
+	width 94text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Cada punto de la gráfica del texto representa una forma distinta.
+ Se han dibujado los quince primeros rangos,
+ con frecuencias relativas calculadas sobre las 800 palabras del fragmento.
+\end_layout
+
+\begin_layout Standard
+Se recupera la decisión de asignar el código más corto a la orden más frecuente.
+ Las parejas consultan la tabla del texto A para identificar las palabras de los primeros rangos y de algunos rangos más alejados y comparar sus longitudes.
+ ¿Dónde abundan las palabras cortas?
+ ¿Dónde empiezan a aparecer más palabras largas?
+ Se ponen en común ejemplos de la tendencia y casos que muestran sus límites.
+ 
+\begin_inset Quotes fld
+\end_inset
+
+De
+\begin_inset Quotes frd
+\end_inset
+
+ y 
+\begin_inset Quotes fld
+\end_inset
+
+el
+\begin_inset Quotes frd
+\end_inset
+
+,
+ por ejemplo,
+ tienen dos letras y aparecen 61 y 18 veces,
+ respectivamente.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Una lectura de las mitades en la gráfica del coche y una observación sobre longitud y frecuencia apoyada en ejemplos del texto.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 2.
+ Construir un vocabulario con una regla de frecuencia (12 minutos,
+ parejas,
+ modelización guiada)
+\end_layout
+
+\begin_layout Standard
+Se pregunta qué gráfica obtendríamos si la longitud determinara la frecuencia en un vocabulario ficticio.
+ Se usan los signos 0 y 1 para escribir todas las palabras de una,
+ dos o tres posiciones,
+ separadas por espacios.
+ Las parejas escriben las palabras de una y dos posiciones y explican cómo obtener las ocho de tres añadiendo un signo al final de cada palabra de dos posiciones.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1.
+ D.1,
+ pautas y regularidades,
+ y E.2,
+ recuento.
+ Se construye un vocabulario ficticio a partir de sus reglas.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se propone una hipótesis para el modelo.
+ Cada posición adicional aumenta en un bit la información de la palabra.
+ En la escala de mitades de la sesión anterior,
+ añadir un bit equivale a reducir la probabilidad a la mitad.
+ Se representa esta regla con un texto ficticio de 24 apariciones en el que cada palabra de una posición aparece cuatro veces,
+ cada palabra de dos aparece dos veces y cada palabra de tres aparece una vez.
+\end_layout
+
+\begin_layout Standard
+Antes de completar la tabla,
+ se pregunta qué grupo aportará más apariciones al texto.
+ Cada palabra larga aparece menos veces,
+ pero hay más palabras largas distintas.
+ La tabla permite comprobar cómo se compensan ambos efectos.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="4">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Posiciones
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Palabras distintas
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recuento por palabra
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recuento del grupo
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Tabla del vocabulario y explicación de por qué los tres grupos aportan el mismo número de apariciones.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 3.
+ ¿Por qué aparece un 2 sumado al rango?
+ (18 minutos,
+ parejas y gran grupo,
+ deducción y comprobación)
+\end_layout
+
+\begin_layout Standard
+Se ordenan las catorce palabras por frecuencia y se representan los pares rango–recuento.
+ Aparecen dos puntos de altura 4,
+ cuatro de altura 2 y ocho de altura 1.
+ Se marcan los finales de los escalones,
+ 
+\begin_inset Formula $(2,4)$
+\end_inset
+
+,
+ 
+\begin_inset Formula $(6,2)$
+\end_inset
+
+ y 
+\begin_inset Formula $(14,1)$
+\end_inset
+
+.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE3,
+ criterio 3.1,
+ y CE7,
+ criterio 7.1.
+ D.2 y D.5,
+ deducción y representación de modelos.
+ Se comprueba dónde vale la igualdad.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se observa que los recuentos se reducen a la mitad,
+ como en el modelo 
+\begin_inset Formula $\nicefrac{C}{r}$
+\end_inset
+
+ cuando se duplica el rango.
+ Aquí los rangos van de 2 a 6 y de 6 a 14.
+ Se pregunta qué operación permite pasar de un rango final al siguiente.
+\end_layout
+
+\begin_layout Standard
+Las parejas recuperan de dónde salen esos números.
+ Hasta dos posiciones hay 
+\begin_inset Formula $2+4=6$
+\end_inset
+
+ palabras.
+ Al duplicar ese total se obtiene 
+\begin_inset Formula $4+8=12$
+\end_inset
+
+,
+ que cuenta las palabras de dos y tres posiciones.
+ Para llegar a las 14 palabras de hasta tres posiciones todavía hay que incluir las dos palabras de una posición.
+ Por eso,
+ cada rango final es el doble del anterior más 2.
+\end_layout
+
+\begin_layout Standard
+Se busca una manera de escribir esa relación como una duplicación exacta.
+ Al sumar 2 a los tres rangos se obtienen 4,
+ 8 y 16.
+ Se comprueba por qué funciona.
+ Si el siguiente rango es 
+\begin_inset Formula $2r+2$
+\end_inset
+
+,
+ al sumarle 2 se obtiene 
+\begin_inset Formula $2r+4=2(r+2)$
+\end_inset
+
+.
+ Por tanto,
+ al duplicarse el rango desplazado 
+\begin_inset Formula $r+2$
+\end_inset
+
+,
+ el recuento por palabra se reduce a la mitad.
+ Los productos 
+\begin_inset Formula $4\cdot4$
+\end_inset
+
+,
+ 
+\begin_inset Formula $8\cdot2$
+\end_inset
+
+ y 
+\begin_inset Formula $16\cdot1$
+\end_inset
+
+ valen 16.
+ Así se obtiene la relación para los finales de los escalones.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\text{Recuento}=\frac{16}{r+2}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Las parejas prueban la fórmula en otro punto.
+ En el rango 1,
+ por ejemplo,
+ el recuento es 4 y la fórmula da 
+\begin_inset Formula $\nicefrac{16}{3}\approx5{,}33$
+\end_inset
+
+.
+ Se pide señalar en el dibujo dónde vale la igualdad y cómo se leen los demás puntos.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Gráfica del vocabulario,
+ explicación del origen del 2,
+ deducción de la fórmula y comprobación en un rango intermedio.
+\end_layout
+
+\begin_layout Subsubsection
+Actividad 4.
+ ¿Mejora el ajuste en un texto real?
+ (15 minutos,
+ parejas e individual,
+ contraste y síntesis)
+\end_layout
+
+\begin_layout Standard
+Se recupera la gráfica rango–frecuencia del fragmento A,
+ junto con el modelo 
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
+\end_inset
+
+,
+ y se prueba la forma 
+\begin_inset Formula $\nicefrac{C}{(r+2)}$
+\end_inset
+
+.
+ Para comparar las dos funciones se usan los mismos cinco rangos para ajustar 
+\begin_inset Formula $C$
+\end_inset
+
+.
+ Esta vez se promedian los productos de cada recuento por 
+\begin_inset Formula $r+2$
+\end_inset
+
+ y sale 
+\begin_inset Formula $C=159{,}2$
+\end_inset
+
+.
+ Después se comprueban dos rangos que quedaron fuera del ajuste.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+CE2,
+ criterio 2.1,
+ y CE8,
+ criterio 8.1.
+ A.1,
+ análisis de errores,
+ y D.2,
+ conclusiones a partir de un modelo.
+ Se conserva la conclusión individual.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="4">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Rango
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recuento observado
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\nicefrac{159{,}2}{(r+2)}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+18
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+14,60
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+19,90
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+20
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4,38
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+7,24
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Las parejas calculan los errores y explican en qué rango mejora la aproximación y en cuál empeora.
+ Al terminar se presenta la ley de Zipf para la regularidad que exploraron con 
+\begin_inset Formula $\nicefrac{C}{r}$
+\end_inset
+
+ y se muestra la forma más general de Zipf–Mandelbrot.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Nota docente.
+ En uno de los criterios de 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Mandelbrot1953"
+
+\end_inset
+
+,
+ pp.
+ 492–496,
+ se minimiza el coste medio manteniendo fija la información media.
+ Así se obtiene una probabilidad que decrece exponencialmente con el coste de la palabra.
+ Al aproximar dicho coste por una función logarítmica del rango desplazado,
+ se obtiene una potencia inversa.
+ En el modelo del aula se parte de una hipótesis explícita sobre la caída al aumentar la longitud.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+f(r)=\frac{C}{(r+\beta)^{\gamma}}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Parámetro
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Qué cambia
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Valor en el vocabulario ficticio
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $C$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Escala vertical de la gráfica
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $16$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\beta$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Desplazamiento del rango
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $2$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\gamma$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Ritmo de descenso de la función
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $1$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+El modelo 
+\begin_inset Formula $\nicefrac{C}{r}$
+\end_inset
+
+ corresponde a 
+\begin_inset Formula $\beta=0$
+\end_inset
+
+ y 
+\begin_inset Formula $\gamma=1$
+\end_inset
+
+.
+ Si el rango desplazado 
+\begin_inset Formula $r+\beta$
+\end_inset
+
+ se duplica,
+ el valor de la función se divide por 
+\begin_inset Formula $2^{\gamma}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Se puede preguntar qué exponente haría falta si,
+ con el mismo vocabulario,
+ cada posición adicional redujera el recuento a la cuarta parte.
+ Cuando el rango desplazado se duplica,
+ dividir el recuento por 4 corresponde a 
+\begin_inset Formula $\gamma=2$
+\end_inset
+
+,
+ porque 
+\begin_inset Formula $2^{2}=4$
+\end_inset
+
+.
+ El desplazamiento sigue siendo 2 porque se cuentan las mismas palabras.
+\end_layout
+
+\begin_layout Standard
+Como cierre del portafolio,
+ cada estudiante escribe qué regla se impuso en el vocabulario,
+ qué relación se dedujo de ella y qué ocurrió al probar una función de esa forma con el texto real.
+ Después elige un dato,
+ una gráfica o un cálculo del portafolio y explica qué idea sobre las frecuencias,
+ el modelo o la codificación le ayudó a confirmar o revisar.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto.
+
+\series default
+ Comparación de errores y reflexión individual que distinga hipótesis,
+ deducción y contraste y justifique,
+ con un dato,
+ una gráfica o un cálculo de su portafolio,
+ una idea confirmada o revisada.
+\end_layout
+
+\begin_layout Section
+Evaluación
+\end_layout
+
+\begin_layout Standard
+La evaluación es continua y formativa.
+ La lectura de la tabla y las predicciones de la primera sesión permiten detectar qué apoyos necesita el grupo.
+ Durante la investigación,
+ el docente revisa los cálculos,
+ la interpretación de las gráficas y las conclusiones y ofrece retroalimentación para que el alumnado pueda corregirlas.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Orden 186/2022 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Normativa"
+
+\end_inset
+
+,
+ de 27 de septiembre,
+ sobre evaluación de la ESO en Castilla-La Mancha,
+ arts.
+ 2,
+ 4 y 5.
+ Los criterios de Matemáticas B seleccionados se recogen en el apartado 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "competencias-especuxedficascriterios-de-evaluaciuxf3nsaberes-buxe1sicos"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+El portafolio reúne las producciones de la situación.
+ Cada equipo incorpora una gráfica comentada,
+ una comprobación del modelo con sus errores y la comparación de los bits que requieren los dos códigos para transmitir la misma secuencia de órdenes.
+ Cada estudiante incorpora su reflexión individual del cierre.
+ Las comprobaciones durante el trabajo y la reflexión permiten valorar el desempeño individual junto a las producciones compartidas.
+\end_layout
+
+\begin_layout Subsection
+Rúbrica común del portafolio y del trabajo en aula
+\end_layout
+
+\begin_layout Standard
+La rúbrica concreta los desempeños observables de los criterios seleccionados.
+ Se comparte al comienzo de la situación y se utiliza con las evidencias indicadas.
+ El criterio 10.2 se valora mediante observación docente durante el trabajo en equipo.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="9" columns="5">
+<features islongtable="true" lastFootEmpty="true" longtabularalignment="center">
+<column alignment="left" valignment="top" width="2.95cm">
+<column alignment="left" valignment="top" width="2.83cm">
+<column alignment="left" valignment="top" width="2.83cm">
+<column alignment="left" valignment="top" width="2.83cm">
+<column alignment="left" valignment="top" width="2.83cm">
+<row endhead="true">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Criterio y evidencia
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Inicial
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+En desarrollo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Logrado
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Avanzado
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+1.2.
+ Comparar códigos
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Actividad 3.3.
+ Coste y elección de código.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Cuenta los bits de un código,
+ pero deja la comparación incompleta.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Calcula ambos costes con algún error o necesita ayuda para relacionarlos.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Calcula y compara los bits de ambos mensajes y elige el código que usa menos bits para enviar la misma secuencia.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Justifica la elección relacionando las longitudes de los códigos con las frecuencias de las órdenes.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+2.1.
+ Comprobar resultados
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Actividades 2.3 y 5.4.
+ Predicciones y errores.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Confunde el valor observado con la predicción o no los compara.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Obtiene una predicción y calcula el error con apoyo.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Calcula e interpreta el error y comprueba la predicción con los datos.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Compara errores y explica en qué casos o rangos mejora o empeora el ajuste.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+3.1.
+ Comprobar conjeturas
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Actividades 1.4 y 2.4.
+ Observación y contraste.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Se limita a señalar que la gráfica baja.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Identifica una regularidad tentativa con ayuda.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Formula o comprueba una conjetura concreta apoyándose en los datos.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Explica qué evidencia mantiene,
+ matiza o hace descartar la conjetura.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+4.2.
+ Interpretar el procedimiento de lectura
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Actividad 3.2.
+ Secuencia recuperada y regla de lectura.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Recupera solo parte de las órdenes o cambia su orden.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Recupera la secuencia de órdenes con ayuda,
+ pero explica la regla de forma incompleta.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Recupera las órdenes en el orden original y explica cómo reconoce el final del código de cada orden.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Comprueba la regla con la cadena de otra pareja y justifica por qué la lectura es inequívoca.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+6.2.
+ Conectar las matemáticas con otras materias
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Actividades 2.4 y 3.1.
+ Textos y órdenes.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Menciona el texto o el coche sin relacionarlos con los recuentos.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Reconoce una conexión entre las frecuencias y el contexto con apoyo.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Explica qué significan las frecuencias en el texto o en el circuito y acota la conclusión.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Compara qué se conserva y qué puede cambiar entre contextos y lo justifica con una evidencia.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+7.1.
+ Representar e interpretar
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Actividades 1.4 y 4.5.
+ Gráfica y representación de la media.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+La representación omite información que impide interpretarla.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Representa los datos con ayuda e identifica alguna variable.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Representa y lee los datos con variables y escalas adecuadas.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Utiliza la representación para justificar una conclusión y explica qué permite leer en ella.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+8.1.
+ Comunicar razonamientos
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Actividad 5.4.
+ Reflexión individual y puestas en común.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Enuncia una conclusión sin explicar cómo la obtuvo.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Menciona un cálculo o una gráfica,
+ con un vínculo poco claro.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Expone una conclusión precisa y la apoya con un dato,
+ una gráfica o un cálculo.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Explica con esa evidencia qué idea confirmó o revisó y distingue la hipótesis,
+ la deducción y el contraste.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+10.2.
+ Asumir responsabilidades
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+Registro de observación docente durante el trabajo en equipo.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Necesita recordatorios frecuentes para asumir su función.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Cumple parte de su función y escucha con ayuda.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Cumple su responsabilidad y escucha e incorpora aportaciones.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Cumple su función y ayuda a repartir la tarea o a que otros puedan intervenir.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Evaluación de la práctica docente
+\end_layout
+
+\begin_layout Standard
+Al terminar,
+ el docente registra el tiempo dedicado al manejo de la hoja de cálculo,
+ los errores recurrentes y los apoyos que han sido necesarios.
+ Esa información orienta la preparación de los textos y el ritmo en una futura aplicación.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage clearpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "Normativa"
+key "Normativa"
+
+\end_inset
+
+
+\series bold
+Normativa.
+
+\series default
+ Ley Orgánica 3/2020;
+ Real Decreto 217/2022,
+ anexo II,
+ Matemáticas B;
+ Decreto 82/2022 de Castilla-La Mancha,
+ anexo II,
+ pp.24653–24657,
+ con corrección de errores y modificación del Decreto 31/2024;
+ Decreto 85/2018 de inclusión educativa de Castilla-La Mancha;
+ Orden 186/2022 de evaluación.
+ Documento curricular consultado:
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "DOCM del Decreto 82/2022"
+target "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2022/07/14/pdf/2022_6659.pdf&tipo=rutaDocm"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "Shannon 1948"
+key "Shannon1948"
+
+\end_inset
+
+
+\series bold
+Shannon,
+ C.
+ E.
+
+\series default
+ (1948).
+ A Mathematical Theory of Communication.
+ Bell System Technical Journal,27,379–423 y 623–656.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "DOI"
+target "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+literal "false"
+
+\end_inset
+
+ y 
+\begin_inset CommandInset href
+LatexCommand href
+name "Texto completo"
+target "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "Piantadosi 2014"
+key "Piantadosi2014"
+
+\end_inset
+
+
+\series bold
+Piantadosi,
+ S.
+ T.
+
+\series default
+ (2014).
+ Zipf's word frequency law in natural language:
+ A critical review and future directions.
+ Psychonomic Bulletin & Review,21,1112–1130.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "DOI"
+target "https://doi.org/10.3758/s13423-014-0585-6"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "3Blue1Brown"
+key "3Blue1Brown"
+
+\end_inset
+
+
+\series bold
+3Blue1Brown.
+
+\series default
+ Reinventing Entropy,
+ Compression is Intelligence Part 1.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Vídeo"
+target "https://www.youtube.com/watch?v=l6DKRf-fAAM"
+literal "true"
+
+\end_inset
+
+,
+ ejemplo inicial de codificación,
+ aproximadamente 3:28–10:46.
+ Se adapta su problema a un coche de carreras teledirigido;
+ se cambia el registro y se reconoce la procedencia.
+ No se requiere proyectar los 32 minutos.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "Cervantes"
+key "Cervantes"
+
+\end_inset
+
+
+\series bold
+Cervantes Saavedra,
+ M.
+ de.
+
+\series default
+ Don Quijote de la Mancha,
+ primera parte,
+ capítulo primero.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Project Gutenberg 2000"
+target "https://www.gutenberg.org/ebooks/2000"
+literal "false"
+
+\end_inset
+
+,
+ consulta 15/11/2026.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "Pólya 1957"
+key "Polya1957"
+
+\end_inset
+
+
+\series bold
+Pólya,
+ G.
+
+\series default
+ (1957).
+ 
+\emph on
+How to Solve It:
+ A New Aspect of Mathematical Method
+\emph default
+ (2.ª ed.).
+ Princeton University Press.
+ Esquema de las cuatro fases consultado en la 
+\begin_inset CommandInset href
+LatexCommand href
+name "reproducción de Harvard"
+target "https://people.math.harvard.edu/~knill/teaching/math21b2001/polya/index.html"
+literal "true"
+
+\end_inset
+
+.
+ Se utiliza para comprender el problema,
+ elegir un plan,
+ comprobarlo y revisar su posible transferencia.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "Schoenfeld 1992"
+key "Schoenfeld1992"
+
+\end_inset
+
+
+\series bold
+Schoenfeld,
+ A.
+ H.
+
+\series default
+ (1992).
+ Learning to think mathematically:
+ Problem solving,
+ metacognition,
+ and sense making in mathematics.
+ En D.
+ A.
+ Grouws (ed.),
+ 
+\emph on
+Handbook of Research on Mathematics Teaching and Learning
+\emph default
+ (pp.334–370).
+ Macmillan.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Texto del autor, copia de consulta"
+target "https://howtosolveit.pbworks.com/w/file/fetch/90467999/Schoenfeld_1992\\%20Learning\\%20to\\%20Think\\%20Mathematically.pdf"
+literal "false"
+
+\end_inset
+
+.
+ Orienta las pausas para justificar decisiones y revisar el camino seguido.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "IES JLM"
+key "IESJLM"
+
+\end_inset
+
+
+\series bold
+IES Juan López Morillas.
+
+\series default
+ 
+\emph on
+4.º ESO:
+ materiales de Tecnología para coche 2WD con Arduino y control mediante App Inventor
+\emph default
+.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Página del centro"
+target "https://iesjuanlopezmorillas.es/index.php/component/tags/tag/4-eso"
+literal "true"
+
+\end_inset
+
+,
+ consulta 15/11/2026.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "IES GP"
+key "IESGP"
+
+\end_inset
+
+
+\series bold
+IES Gregorio Prieto.
+
+\series default
+ 
+\emph on
+Open your doors to digital age
+\emph default
+,
+ cuarta movilidad:
+ coches teledirigidos con Bluetooth y Arduino.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Memoria del centro"
+target "https://somosdelprieto.com/index.php/portada/proyectos-2/erasmus-2/"
+literal "false"
+
+\end_inset
+
+,
+ consulta 15/11/2026.
+ Participan estudiantes de 3.º y 4.º ESO y de Bachillerato.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label "Mandelbrot 1953"
+key "Mandelbrot1953"
+
+\end_inset
+
+
+\series bold
+Mandelbrot,
+ B.
+
+\series default
+ (1953).
+ An Informational Theory of the Statistical Structure of Language,
+ pp.
+ 486–502.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Texto completo"
+target "https://pdodds.w3.uvm.edu/files/papers/others/1953/mandelbrot1953a.pdf"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\end_body
+\end_document

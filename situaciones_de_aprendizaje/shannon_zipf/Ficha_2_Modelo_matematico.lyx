@@ -1,0 +1,1211 @@
+#LyX 2.6 created this file. For more info see https://www.lyx.org/
+\lyxformat 660
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package aligned-overset 0
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #ff008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\parfillskip "default" ""
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Section*
+¿PODEMOS ENCONTRAR UNA REGLA MATEMÁTICA?
+\end_layout
+
+\begin_layout Standard
+FICHA 2 · De las formas conocidas a un modelo ajustado
+\end_layout
+
+\begin_layout Standard
+Matemáticas B · 4.º ESO     |     Sesión 2 · 55 minutos
+\end_layout
+
+\begin_layout Standard
+Nombre y apellidos:
+ ______________________________________________________
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Standard
+Equipo:
+ _______________________________   Fecha:
+ _______________________
+\end_layout
+
+\begin_layout Subsubsection*
+NUESTRO RETO
+\end_layout
+
+\begin_layout Standard
+En la sesión anterior observamos cómo se distribuyen las frecuencias de las palabras.
+ ¿Podemos encontrar una función que describa aproximadamente esa distribución y comprobar si funciona?
+\end_layout
+
+\begin_layout Subsubsection*
+1.
+ Recordamos y comparamos funciones · 10 MIN
+\end_layout
+
+\begin_layout Standard
+Recuperad la gráfica de rango y frecuencia del texto A y las funciones que propusisteis al final de la ficha 1.
+\end_layout
+
+\begin_layout Standard
+1.
+ ¿Qué funciones conocéis cuya gráfica se parezca a la distribución observada?
+ ¿Por qué?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+2.
+ Observad las funciones que representa el docente.
+ Comparad sus propiedades.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Función candidata
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+¿Cómo cambia?
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+¿Se parece a nuestros datos?
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Afín:
+ y = 10 − x
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Inversa:
+ y = 1/x,
+ x > 0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Exponencial:
+ 
+\begin_inset Formula $y = (\frac{1}{2})^x$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Cuadrática:
+ y = (x − 10)² (1 ≤ x ≤ 10)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+3.
+ ¿Qué función exploraríais primero?
+ Justificad vuestra elección sin afirmar que sea la única posible.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Subsubsection*
+2.
+ Adaptamos la función a nuestros datos · 15 MIN
+\end_layout
+
+\begin_layout Standard
+Vamos a probar un modelo de proporcionalidad inversa.
+ En el rango 2,
+ la función 1/r vale 1/2,
+ pero la frecuencia observada es 40.
+\end_layout
+
+\begin_layout Standard
+1.
+ ¿Por qué número debemos multiplicar 1/r para obtener 40 cuando r = 2?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+2.
+ Proponed un modelo de la forma n̂(r) = C/r.
+ ¿Qué representa C?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+3.
+ Para los cinco primeros rangos,
+ calculad el producto rango × frecuencia observada.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="6" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Rango r
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Frecuencia observada n(r)
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+r × n(r)
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+61
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+40
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+36
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+21
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+21
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+4.
+ Calculad la media de esos cinco productos.
+ Ese será nuestro valor provisional de C.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+5.
+ ¿Por qué no obtenemos exactamente el mismo valor de C en todas las filas?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Subsection*
+FICHA 2 · Construimos y comprobamos un modelo
+\end_layout
+
+\begin_layout Subsubsection*
+3.
+ Predecimos y medimos el error · 20 MIN
+\end_layout
+
+\begin_layout Standard
+Utilizad el modelo obtenido con C = 87,6:
+\end_layout
+
+\begin_layout Subsubsection*
+n̂(r) = 87,6/r
+\end_layout
+
+\begin_layout Standard
+1.
+ Para el rango 6,
+ calculad la frecuencia prevista y comparadla con la observada (18 apariciones).
+\end_layout
+
+\begin_layout Standard
+Predicción:
+ __________   Dato observado:
+ 18   Diferencia absoluta:
+ __________
+\end_layout
+
+\begin_layout Standard
+2.
+ Para valorar el tamaño del error,
+ dividid la diferencia absoluta entre el dato observado y expresad el resultado en porcentaje.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+3.
+ Elegid otros dos rangos de la tabla de la sesión 1 y completad:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="5">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Rango
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Observado
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Predicción
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Error absoluto
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Error relativo (%)
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+18
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+4.
+ Buscad un rango en el que el modelo se aproxime bien y otro en el que se aleje más.
+ ¿Qué os indican esos resultados?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+5.
+ Según el modelo,
+ ¿qué sucede con la frecuencia prevista si duplicamos el rango?
+ Explicadlo con un ejemplo.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Subsubsection*
+4.
+ ¿Funciona con otro texto?
+ · 10 MIN
+\end_layout
+
+\begin_layout Standard
+Elegid otro texto digital de la selección del docente o uno propio.
+ Aplicad el mismo criterio de recuento y ordenad las frecuencias de mayor a menor.
+\end_layout
+
+\begin_layout Standard
+1.
+ Comprobad en los rangos 6 y 10 las predicciones del modelo anterior (C = 87,6).
+\end_layout
+
+\begin_layout Standard
+2.
+ Calculad un nuevo valor de C con la media de r × n(r) para los rangos 1 a 5 del nuevo texto.
+ Volved a comprobar los rangos 6 y 10.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="4">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Rango
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Frecuencia observada
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Predicción con C = 87,6
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Predicción con C nuevo
+\series default
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+10
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Si los textos tienen diferente número total de palabras,
+ comparad frecuencias relativas,
+ no solo recuentos absolutos.
+\end_layout
+
+\begin_layout Standard
+3.
+ ¿Mejora siempre la predicción al recalcular C?
+ ¿Podemos afirmar que el mismo modelo describe todos los textos?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Subsection*
+FICHA 2 · Resultados y conclusiones
+\end_layout
+
+\begin_layout Subsubsection*
+Nuestra investigación:
+ ¿qué hemos descubierto?
+\end_layout
+
+\begin_layout Standard
+1.
+ ¿Qué función hemos elegido para representar aproximadamente la frecuencia según el rango?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+2.
+ ¿Cómo hemos obtenido el valor de su constante?
+ ¿Es una regla exacta o un ajuste aproximado?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+3.
+ ¿Qué hemos aprendido al comparar las predicciones con los datos reales?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+4.
+ ¿Qué ha ocurrido cuando hemos aplicado el modelo a otro texto?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+5.
+ ¿Qué nuevas preguntas nos gustaría investigar en la siguiente sesión?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Subsubsection*
+Productos que conservaremos en nuestro portafolio
+\end_layout
+
+\begin_layout Standard
+Comparación justificada de funciones candidatas;
+ cálculo de la constante C;
+ tabla de predicciones y errores;
+ contraste con un segundo texto;
+ conclusiones sobre el alcance del modelo.
+\end_layout
+
+\begin_layout Subsubsection*
+RECUERDA
+\end_layout
+
+\begin_layout Standard
+Un modelo matemático puede ser útil aunque no reproduzca exactamente todos los datos.
+ Debemos explicar cómo se ha construido y comprobar sus limitaciones.
+\end_layout
+
+\end_body
+\end_document
