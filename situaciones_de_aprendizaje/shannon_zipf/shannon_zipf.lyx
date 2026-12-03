@@ -515,7 +515,20 @@ Concebir el conocimiento científico como un saber integrado,
 .
  E.g.,
  cada estudiante justifica qué idea confirmó o revisó a partir de un dato,
- una gráfica o un cálculo.
+ una gráfica o un cálculo (fase de revisión del proceso de resolución 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Polya1957"
+
+\end_inset
+; pausas para justifier y revisar el camino seguido 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Schoenfeld1992"
+
+\end_inset
+
+).
 \end_layout
 
 \begin_layout Enumerate
@@ -1602,81 +1615,33 @@ Trabajo en el aula
 \end_layout
 
 \begin_layout Standard
-La secuencia combina investigación guiada,
+Usamos métodos inductivas y activas.
+ La secuencia combina investigación guiada,
  modelización,
  trabajo cooperativo y explicaciones breves.
- Al empezar la sesión 2,
- cada estudiante intenta recordar qué funciones podrían describir la gráfica antes de escuchar las propuestas del equipo (activación de conocimientos previos).
- Las tareas para pensar piden formular una predicción,
- comprobarla con datos y explicar qué se mantiene o se revisa.
- El docente formaliza ideas como el rango o la información media una vez que la clase ha trabajado con el ejemplo.
 \end_layout
 
 \begin_layout Standard
-En la primera sesión,
- el docente usa las predicciones y la lectura de la tabla para decidir si hace falta repasar las frecuencias relativas o la lectura de los ejes (evaluación diagnóstica).
- En las puestas en común,
- cada equipo contrasta una decisión o conclusión con las de otro equipo y explica qué dato la respalda.
+El profesor inicia las sesiones con una pequeña presentación pero se centra en guiar a los alumnos durante los trabajos en equipos cooperativos.
+ La enseñanza se centra en resolver problemas que paso a paso guían a los objetivos de aprendizaje,
+ ampliando las conexiones intra- e intermatemáticas durante el proceso.
 \end_layout
 
 \begin_layout Standard
-En cada actividad se indica qué hace el alumnado,
- qué aporta el docente y qué trabajo se guarda.
- Al comparar las predicciones de 
-\begin_inset Formula $\nicefrac{C}{r}$
-\end_inset
-
- con los recuentos observados en rangos que quedaron fuera del ajuste,
- el alumnado identifica en cuáles se aproxima bien el modelo y en cuáles se desvía más.
-\end_layout
-
-\begin_layout Standard
-En la resolución guiada de problemas,
- como al codificar las órdenes o al identificar una tarjeta con preguntas de sí o no,
- se deja tiempo para una primera tentativa.
- Durante el trabajo,
- el docente pide explicar qué se busca,
- por qué se ha elegido ese camino y qué resultado permitiría continuar o cambiar de estrategia.
- La ayuda comienza con una pregunta o un caso más sencillo y se concreta si persiste el bloqueo.
- Se cierra revisando el resultado y su posible uso en otro caso.
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Polya1957"
-
-\end_inset
-
-,
- esquema de las cuatro fases.
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Schoenfeld1992"
-
-\end_inset
-
-,
- control y autorregulación durante la resolución.
- Las preguntas y la secuencia de ayudas son adaptaciones para esta propuesta.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Se alterna el trabajo individual,
- por parejas,
- en equipo y con toda la clase.
- En cada equipo se rotan cuatro roles:
+En cada equipo se rotan cuatro roles:
  coordinación del trabajo,
  anotación de resultados,
  comprobación de cálculos y manejo del ordenador.
- Cada estudiante realiza al menos un cálculo y explica una decisión o un resultado.
+ Cada estudiante realiza al menos un cálculo y explica una decisión o un resultados.
+\end_layout
+
+\begin_layout Standard
+Los alumnos trabajan con fichas de forma autónoma creando productos escritos para cada una que complementarán la evaluación final.
+ Estos escritos son guiados con una rúbrica para la autoevaluación.
+\end_layout
+
+\begin_layout Standard
+Se pueden considerar otras actividades y formas de entrega ampliando el número de sesiones.
 \end_layout
 
 \begin_layout Subsection
@@ -1685,9 +1650,11 @@ Apoyos para el aprendizaje
 
 \begin_layout Standard
 Las instrucciones de las actividades y los códigos se facilitan por escrito.
- En la proyección,
- las marcas de color se acompañan de subrayados o etiquetas.
- Si el grupo lo necesita,
+\end_layout
+
+\begin_layout Standard
+El profesor provee las herramientas y ejemplos para la investigación:
+ si el grupo lo necesita,
  el docente puede facilitar un glosario breve con ejemplos de 
 \begin_inset Quotes fld
 \end_inset
@@ -1788,7 +1755,7 @@ Materiales de elaboración propia.
 \begin_inset CommandInset href
 LatexCommand href
 name "contador de palabras"
-target "https://drive.google.com/file/d/1VcgEAwauOKjR_PwJIX1AwVa79_OcBM8E/view"
+target "https://mathume.com/matemáticas_y_palabras.html"
 literal "false"
 
 \end_inset
@@ -1847,7 +1814,7 @@ Preparación docente
 \end_layout
 
 \begin_layout Standard
-Comprobar que el contador funciona en los ordenadores del aula y que los recuentos se pueden pegar en la hoja de cálculo elegida.
+Comprobar que el contador y colorizador de palabras funciona en los ordenadores del aula y que los recuentos se pueden pegar en la hoja de cálculo elegida.
  Tener a mano los textos y las tablas de recuentos ya calculados para comprobar los resultados o continuar la actividad si falla el contador.
  La proyección del texto coloreado se reserva para después de la predicción.
 \end_layout
