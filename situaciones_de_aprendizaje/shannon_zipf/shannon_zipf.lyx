@@ -1970,6 +1970,23 @@ Aparece la regularidad:
 \begin_inset Text
 
 \begin_layout Plain Layout
+Introducción:
+ El profesor presenta el tema brevemente con dos ejemplos comparando un texto de Cervantes con un reggaeton:
+\end_layout
+
+\begin_layout Itemize
+¿qué tamaño tiene un texto antes y después de comprimirlo con el ordenador?
+\end_layout
+
+\begin_layout Itemize
+¿en qué números se diferencian estos dos textos?
+\end_layout
+
+\begin_layout Plain Layout
+Luego reparte la ficha y la rúbrica.
+\end_layout
+
+\begin_layout Plain Layout
 1.
  Estimar las palabras más frecuentes.
 \end_layout
@@ -1996,6 +2013,34 @@ Aparece la regularidad:
 </cell>
 <cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset CommandInset href
+LatexCommand href
+name "Enlace a la presentación "
+target "https://mathume.com/presentacion_motivacion.pdf"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+Rúbrica - Sección 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:evaluación"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+
+\end_layout
 
 \begin_layout Plain Layout
 Ficha 1 · Anexo 
@@ -2431,6 +2476,16 @@ Evaluación
 \end_layout
 
 \begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:evaluación"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 La evaluación es continua y formativa.
  La lectura de la tabla y las predicciones de la primera sesión permiten detectar qué apoyos necesita el grupo.
  Durante la investigación,
@@ -2487,10 +2542,6 @@ La rúbrica concreta los desempeños observables de los criterios seleccionados.
  la versión final para los alumnos no las contiene.
  Para el trabajo en equipo,
  el profesor tomará un registro informal de observaciones.
-\end_layout
-
-\begin_layout Standard
-
 \end_layout
 
 \begin_layout Standard
