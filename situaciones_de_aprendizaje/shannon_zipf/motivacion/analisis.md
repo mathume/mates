@@ -76,6 +76,23 @@ En ambos textos dominan las palabras cortas y funcionales (de, y, que, a...), y 
 
 ---
 
+## Experimento 3: comparación equilibrada a 447 palabras (presentación de motivación)
+
+Misma longitud exacta (447 palabras según `wc -w`) para comparar compresión y riqueza sin sesgo de tamaño.
+
+| Texto | Palabras | Original | `.gz` (gzip -9) | Reducción | Distintas V | Riqueza V/N | H (bits/pal.) |
+|---|---|---|---|---|---|---|---|
+| Cervantes, cap. I (primeras 447) | 447 | 2.593 B | 1.342 B | −48,2 % | 246 | 0,55 | 7,08 |
+| Despacito (letra completa) | 447 | 2.633 B | 980 B | −62,8 % | 177 | 0,40 | 6,88 |
+
+Archivos: `cervantes_447palabras.txt`, `despacito_letra_447palabras.txt` (y sus `.gz`).
+
+**Lectura (solo para el docente; en clase se deja como hipótesis):** a igual número de palabras, el texto menos rico en palabras distintas (Despacito) comprime bastante más (980 B frente a 1.342 B) y tiene menos entropía (6,88 frente a 7,08 bits/palabra).
+
+Presentación: `presentacion_motivacion.lyx` / `presentacion_motivacion.pdf` (beamer, 6 diapositivas, sin conclusiones; la última invita a hipotetizar en clase).
+
+---
+
 ## Conclusiones
 
 1. **Compresión ↔ información (Shannon).** Dos archivos del mismo tamaño pueden comprimirse a tamaños muy distintos: el que tiene más repetición (menos entropía) ocupa mucho menos comprimido. El Quijote resiste la compresión (4.818 B) porque su texto es menos predecible que la letra repetida (1.111 B).
