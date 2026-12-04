@@ -1875,14 +1875,21 @@ Motivación introductoria para arrancar la situación de aprendizaje:
 \end_layout
 
 \begin_layout Standard
+Describimos aquí a grandes rasgos el desarrollo de las actividades y sesiones.
+ Los detalles se pueden consultar en las fichas referencias.
+ Estas van acompañadas con notas para el docente.
+\end_layout
+
+\begin_layout Standard
 \begin_inset Tabular
-<lyxtabular version="3" rows="22" columns="3">
-<features islongtable="true" lastFootEmpty="true" longtabularalignment="center">
+<lyxtabular version="3" rows="6" columns="4">
+<features islongtable="true" longtabularalignment="center">
+<column alignment="left" valignment="top" width="2.8cm">
 <column alignment="left" valignment="top" width="4.6cm">
-<column alignment="left" valignment="top" width="8cm">
-<column alignment="left" valignment="top" width="4cm">
+<column alignment="left" valignment="top" width="5.2cm">
+<column alignment="left" valignment="top" width="2.5cm">
 <row endhead="true">
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -1893,18 +1900,29 @@ Sesión
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \series bold
-Actividad
+Descripción
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Desarrollo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -1917,30 +1935,66 @@ Comentarios
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Sesión 1 · De un texto a una gráfica.
- La lectura inicial de la tabla y de la gráfica permite comprobar qué apoyos necesita el grupo.
- Se espera que el alumnado justifique una decisión de recuento y describa cómo caen las frecuencias después de ordenarlas.
+1 - De un texto a una gráfica - ¿Qué esconden las palabras?
+ 
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Actividad 1.
- Estimar las palabras más frecuentes (5 minutos;
- individual y gran grupo;
- predicción y contraste visual)
+Partimos de la curiosidad:
+ ¿se repiten las palabras de un texto de forma predecible?
+\end_layout
+
+\begin_layout Plain Layout
+El alumnado estima,
+ acuerda un criterio de recuento,
+ cuenta las palabras de un fragmento del Quijote y representa el ranking en una gráfica.
+\end_layout
+
+\begin_layout Plain Layout
+Aparece la regularidad:
+ unas pocas palabras muy frecuentes y muchas muy poco frecuentes.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1.
+ Estimar las palabras más frecuentes.
+\end_layout
+
+\begin_layout Plain Layout
+2.
+ Acordar un criterio de recuento:
+ ¿cuándo dos formas son la misma palabra?
+\end_layout
+
+\begin_layout Plain Layout
+3.
+ Explorar y organizar el recuento con el contador de palabras;
+ deducir números clave (total de apariciones,
+ número de formas distintas).
+\end_layout
+
+\begin_layout Plain Layout
+4.
+ Representar los datos como un ranking
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -1958,126 +2012,111 @@ reference "anexo-1"
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+2 - Un primer modelo - ¿Podemos encontrar una regla matemática?
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Actividad 2.
- Criterio de recuento (5 minutos;
- parejas y gran grupo;
- discusión de casos)
+Se buscan funciones conocidas con esa forma y se ajusta un modelo de proporcionalidad inversa,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$n(r)=C/r$
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Plain Layout
+Se mide el error de sus predicciones y se pone a prueba con un segundo texto,
+ para aprender que un modelo vale lo que valen sus limitaciones.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
+1.
+ Recordar y comparar las funciones candidatas de la sesión 1
+\end_layout
 
+\begin_layout Plain Layout
+2.
+ Adaptar la función a los datos:
+ construir 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$n(r)=C/r$
+\end_layout
+
+\end_inset
+
+ y calcular 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$C$
+\end_layout
+
+\end_inset
+
+ con la media de 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$r 
+\backslash
+times n(r)$
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+3.
+ Predecir,
+ comparar con lo observado y medir el error absoluto y relativo
+\end_layout
+
+\begin_layout Plain Layout
+4.
+ Probar el modelo en otro texto,
+ recalcular 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$C$
+\end_layout
+
+\end_inset
+
+ y discutir su alcance
 \end_layout
 
 \end_inset
 </cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 3.
- Explorar y organizar el recuento (25 minutos;
- equipos y puesta en común;
- tratamiento de datos)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 4.
- Del ranking a la representación gráfica (20 minutos;
- equipos y gran grupo;
- exploración gráfica)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Notas para el docente al final de la ficha
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Sesión 2 · De las formas conocidas a un modelo ajustado.
- Se recuperan las gráficas y las funciones que el grupo ya reconozca para aprender a ajustar un modelo y valorar sus predicciones a partir del error.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 1.
- Recordar y poner en común las funciones propuestas (10 minutos;
- individual,
- equipos y gran grupo;
- recuperación y comparación)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -2095,127 +2134,58 @@ reference "anexo-2"
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+3 - Códigos y bits - ¿Cómo enviar órdenes con menos bits?
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Actividad 2.
- Adaptar la función a esta muestra (15 minutos;
- parejas y equipo;
- construcción del modelo)
+Motivamos ideas de Shannon con otro contexto:
+ las órdenes del coche teledirigido de Tecnología.
+ Se comprueba que si unas órdenes se repiten más que otras,
+ conviene darles códigos binarios más cortos,
+ y se comparan códigos por su coste total en bits.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 3.
- Predecir,
- comparar y medir el error (20 minutos;
- parejas y equipo;
- cálculo y contraste)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 4.
- Probar el modelo en otro texto (10 minutos,
- parejas y gran grupo,
- contraste de resultados)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Notas para el docente al final de la ficha
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Sesión 3 · Comunicándonos con un coche teledirigido.
- Se aprovechan las frecuencias del registro para comprobar cómo cambia el coste del mensaje al asignar códigos de distintas longitudes.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 1.
+1.
  ¿Qué instrucciones necesita el coche?
- (15 minutos;
- gran grupo y parejas;
- modelización mediante discusión dirigida)
+ Modelizar las órdenes del circuito
+\end_layout
+
+\begin_layout Plain Layout
+2.
+ ¿Cómo comunicar esas instrucciones?
+ Construir códigos binarios que se lean sin ambigüedad
+\end_layout
+
+\begin_layout Plain Layout
+3.
+ Comparar los mensajes obtenidos:
+ coste en bits de cada código y elección del mejor
+\end_layout
+
+\begin_layout Plain Layout
+4.
+ ¿Y en otro circuito?
+ Abrir la pregunta de qué pasa si cambian las frecuencias
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -2233,131 +2203,82 @@ reference "anexo-3"
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+4 - Medir la información - ¿Cuánta información aporta una orden?
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Actividad 2.
- ¿Cómo comunicar esas instrucciones?
- (20 minutos;
- parejas,
- gran grupo y equipos;
- ensayo,
- puesta en común y comprobación)
+Se formaliza la idea de Shannon:
+ probabilidades de 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$(1/2)^n$
+\end_layout
+
+\end_inset
+
+ ,
+ la información de una orden medida en bits y la información media (entropía),
+ distinguiéndola de la longitud media del código.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 3.
- Comparar los mensajes obtenidos (15 minutos;
- individual y parejas;
- cálculo y argumentación)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 4.
+1.
  ¿Y en otro circuito?
- (5 minutos;
- gran grupo;
- apertura de una pregunta)
+ Contrastar cómo cambian las probabilidades de las órdenes
 \end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
 
 \begin_layout Plain Layout
-Notas para el docente al final de la ficha
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
+2.
+ Una trayectoria generada al azar:
+ experimento mental con 
+\begin_inset ERT
+status open
 
 \begin_layout Plain Layout
-Sesión 4 · ¿Cuánta información aporta una orden?.
- Se recuperan las potencias de un medio y la media ponderada.
- Se busca interpretar el logaritmo como la operación que recupera el exponente a partir de una probabilidad y calcular la información media.
+$p = (1/2)^n$
 \end_layout
 
 \end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
+
+
+\end_layout
 
 \begin_layout Plain Layout
-Actividad 1.
- ¿Y en otro circuito?
- (8 minutos,
- parejas y gran grupo,
- contraste de casos)
+3.
+ Identificar una tarjeta con el menor número de preguntas de sí/no
+\end_layout
+
+\begin_layout Plain Layout
+4.
+ Medir la información de las órdenes:
+ el logaritmo recupera el exponente
+\end_layout
+
+\begin_layout Plain Layout
+5.
+ La información media de una orden:
+ entropía frente a longitud media del código
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -2375,159 +2296,113 @@ reference "anexo-4"
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+5 - La ley que lo une - ¿Por qué algunas palabras aparecen mucho más que otras?
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Actividad 2.
- Una trayectoria generada al azar (8 minutos,
- parejas y gran grupo,
- experimento mental)
+Se cierra el círculo:
+ las reglas de información del coche se traducen a un vocabulario ficticio,
+ del que se deduce una ley tipo 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$ C/(r+2)$
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Plain Layout
+Al probarla contra el Quijote y comparar errores con 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$ C/r$
+\end_layout
+
+\end_inset
+
+,
+ aparece la ley de Zipf:
+ las palabras sí siguen,
+ aproximadamente,
+ una ley matemática.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 3.
- Identificar una tarjeta con el menor número de preguntas (12 minutos,
- parejas y gran grupo,
- resolución en parejas)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 4.
- Medir la información de las órdenes (12 minutos,
- parejas y gran grupo,
- modelización guiada)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 5.
- La información media de una orden (15 minutos,
- parejas e individual,
- cálculo e interpretación)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Notas para el docente al final de la ficha
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Sesión 5 · ¿Por qué algunas palabras aparecen mucho más que otras?
- Se vuelve a la escala de mitades para deducir una relación en un vocabulario ficticio y contrastar una función de esa forma con los datos del texto.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 1.
+1.
  Del coche al texto:
- probabilidad,
- longitud y frecuencia (10 minutos,
- parejas y gran grupo,
- lectura de gráficas y contraste)
+ leer la gráfica probabilidad-información y observar longitud y frecuencia de las palabras
+\end_layout
+
+\begin_layout Plain Layout
+2.
+ Construir un vocabulario ficticio con una regla de frecuencia basada en mitades
+\end_layout
+
+\begin_layout Plain Layout
+3.
+ ¿Por qué aparece un 2 sumado al rango?
+ Deducir la fórmula 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$16/(r+2)$
+\end_layout
+
+\end_inset
+
+ de los escalones
+\end_layout
+
+\begin_layout Plain Layout
+4.
+ ¿Mejora el ajuste en un texto real?
+ Comparar 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$87,6/r$
+\end_layout
+
+\end_inset
+
+ con 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$159,2/(r+2)$
+\end_layout
+
+\end_inset
+
+ y descubrir la ley de Zipf-Mandelbrot
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -2539,104 +2414,6 @@ reference "anexo-5"
 \end_inset
 
 
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 2.
- Construir un vocabulario con una regla de frecuencia (12 minutos,
- parejas,
- modelización guiada)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 3.
- ¿Por qué aparece un 2 sumado al rango?
- (18 minutos,
- parejas y gran grupo,
- deducción y comprobación)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Actividad 4.
- ¿Mejora el ajuste en un texto real?
- (15 minutos,
- parejas e individual,
- contraste y síntesis)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Notas para el docente al final de la ficha
 \end_layout
 
 \end_inset
@@ -3915,7 +3692,6 @@ Listado de textos disponibles al abrir la aplicación.
 
 
 \end_layout
-
 
 \end_body
 \end_document
