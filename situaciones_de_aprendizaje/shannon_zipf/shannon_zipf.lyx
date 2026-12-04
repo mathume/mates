@@ -521,7 +521,9 @@ LatexCommand cite
 key "Polya1957"
 
 \end_inset
-; pausas para justifier y revisar el camino seguido 
+
+;
+ pausas para justifier y revisar el camino seguido 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Schoenfeld1992"
@@ -1761,7 +1763,16 @@ literal "false"
 \end_inset
 
  (archivo HTML para abrir en el navegador,
- funciona sin conexión),
+ funciona sin conexión,
+ pantallazos de la aplicación v.
+ Anexo 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "anexo-6"
+
+\end_inset
+
+),
  hoja para comparar predicciones y errores,
  y tablas y gráficas para consultar o comprobar resultados.
 \end_layout
@@ -1814,7 +1825,7 @@ Preparación docente
 \end_layout
 
 \begin_layout Standard
-Comprobar que el contador y colorizador de palabras funciona en los ordenadores del aula y que los recuentos se pueden pegar en la hoja de cálculo elegida.
+Comprobar que el contador y coloreador de palabras funciona en los ordenadores del aula y que los recuentos se pueden pegar en la hoja de cálculo elegida.
  Tener a mano los textos y las tablas de recuentos ya calculados para comprobar los resultados o continuar la actividad si falla el contador.
  La proyección del texto coloreado se reserva para después de la predicción.
 \end_layout
@@ -3839,6 +3850,72 @@ literal "false"
 
 
 \end_layout
+
+\begin_layout Standard
+\begin_inset Newpage clearpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Anexo 6 · Pantallazos de la aplicación de apoyo
+\begin_inset CommandInset label
+LatexCommand label
+name "anexo-6"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Capturas de la aplicación contador y coloreador de palabras,
+ en el orden en que se usa en clase.
+\end_layout
+
+\begin_layout Standard
+Recuento de frecuencias de cada palabra del texto elegido.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Graphics
+	filename contador.png
+	width 94text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Texto con las palabras coloreadas según su frecuencia.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Graphics
+	filename coloreador.png
+	width 94text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Listado de textos disponibles al abrir la aplicación.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Graphics
+	filename textos.png
+	width 94text%
+
+\end_inset
+
+
+\end_layout
+
 
 \end_body
 \end_document
