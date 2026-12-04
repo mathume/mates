@@ -2483,7 +2483,14 @@ Rúbrica común del portafolio y del trabajo en aula
 \begin_layout Standard
 La rúbrica concreta los desempeños observables de los criterios seleccionados.
  Se comparte al comienzo de la situación y se utiliza con las evidencias indicadas.
- El criterio 10.2 se valora mediante observación docente durante el trabajo en equipo.
+ Cada indicador va acompañado con la competencia específica correspondiente para el profesor;
+ la versión final para los alumnos no las contiene.
+ Para el trabajo en equipo,
+ el profesor tomará un registro informal de observaciones.
+\end_layout
+
+\begin_layout Standard
+
 \end_layout
 
 \begin_layout Standard
@@ -2502,8 +2509,7 @@ La rúbrica concreta los desempeños observables de los criterios seleccionados.
 \begin_layout Plain Layout
 
 \series bold
-\size small
-Criterio y evidencia
+Indicador
 \end_layout
 
 \end_inset
@@ -2558,371 +2564,152 @@ Avanzado
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \series bold
 \size small
-1.2.
- Comparar códigos
-\series default
-
-\begin_inset Newline newline
-\end_inset
-
-Actividad 3.3.
- Coste y elección de código.
+Predicción y contraste (CE1)
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Cuenta los bits de un código,
- pero deja la comparación incompleta.
+No formula predicción o no la contrasta con los datos.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Calcula ambos costes con algún error o necesita ayuda para relacionarlos.
+Formula una predicción y la contrasta con ayuda.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Calcula y compara los bits de ambos mensajes y elige el código que usa menos bits para enviar la misma secuencia.
+Formula una predicción antes de ver los datos y la contrasta explicando qué se mantiene y qué revisa.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Justifica la elección relacionando las longitudes de los códigos con las frecuencias de las órdenes.
+Anticipa cómo cambiaría su predicción en otro contexto (otro texto,
+ otro circuito) y lo comprueba.
 \end_layout
 
 \end_inset
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \series bold
 \size small
-2.1.
- Comprobar resultados
-\series default
-
-\begin_inset Newline newline
-\end_inset
-
-Actividades 2.3 y 5.4.
- Predicciones y errores.
+Tratamiento de datos (CE7)
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Confunde el valor observado con la predicción o no los compara.
+Aplica parcialmente el criterio de recuento o la tabla contiene errores que impiden seguir.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Obtiene una predicción y calcula el error con apoyo.
+Aplica el criterio de recuento con algunos errores u omite N,
+ V o alguna frecuencia relativa.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Calcula e interpreta el error y comprueba la predicción con los datos.
+Aplica el criterio acordado y obtiene la tabla ordenada,
+ N,
+ V y las frecuencias relativas correctas.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Compara errores y explica en qué casos o rangos mejora o empeora el ajuste.
+Comprueba sus resultados por dos caminos (p.
+ ej.,
+ recuento manual y contador) y detecta errores.
 \end_layout
 
 \end_inset
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \series bold
 \size small
-3.1.
- Comprobar conjeturas
-\series default
-
-\begin_inset Newline newline
-\end_inset
-
-Actividades 1.4 y 2.4.
- Observación y contraste.
+Representación e interpretación (CE7)
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Se limita a señalar que la gráfica baja.
+La gráfica omite información que impide interpretarla.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Identifica una regularidad tentativa con ayuda.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Formula o comprueba una conjetura concreta apoyándose en los datos.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Explica qué evidencia mantiene,
- matiza o hace descartar la conjetura.
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
-\size small
-4.2.
- Interpretar el procedimiento de lectura
-\series default
-
-\begin_inset Newline newline
-\end_inset
-
-Actividad 3.2.
- Secuencia recuperada y regla de lectura.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Recupera solo parte de las órdenes o cambia su orden.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Recupera la secuencia de órdenes con ayuda,
- pero explica la regla de forma incompleta.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Recupera las órdenes en el orden original y explica cómo reconoce el final del código de cada orden.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Comprueba la regla con la cadena de otra pareja y justifica por qué la lectura es inequívoca.
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
-\size small
-6.2.
- Conectar las matemáticas con otras materias
-\series default
-
-\begin_inset Newline newline
-\end_inset
-
-Actividades 2.4 y 3.1.
- Textos y órdenes.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Menciona el texto o el coche sin relacionarlos con los recuentos.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Reconoce una conexión entre las frecuencias y el contexto con apoyo.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Explica qué significan las frecuencias en el texto o en el circuito y acota la conclusión.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-Compara qué se conserva y qué puede cambiar entre contextos y lo justifica con una evidencia.
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
-\size small
-7.1.
- Representar e interpretar
-\series default
-
-\begin_inset Newline newline
-\end_inset
-
-Actividades 1.4 y 4.5.
- Gráfica y representación de la media.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\size small
-La representación omite información que impide interpretarla.
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -2933,51 +2720,224 @@ Representa los datos con ayuda e identifica alguna variable.
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Representa y lee los datos con variables y escalas adecuadas.
+Construye la gráfica rango-frecuencia con ejes y escala adecuados y describe el descenso comparando tramos.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Utiliza la representación para justificar una conclusión y explica qué permite leer en ella.
+Usa la gráfica para justificar una conclusión y explica qué permite y qué no permite leer en ella.
 \end_layout
 
 \end_inset
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \series bold
 \size small
-8.1.
- Comunicar razonamientos
-\series default
-
-\begin_inset Newline newline
-\end_inset
-
-Actividad 5.4.
- Reflexión individual y puestas en común.
+Modelo y error (CE2)
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Confunde predicción con dato observado o no los compara.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Calcula predicciones y errores con apoyo.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Construye el modelo (C/r o C/(r+2)),
+ calcula errores absolutos y relativos e identifica rangos de buen y mal ajuste.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Compara los errores de los dos modelos y argumenta cuál describe mejor los datos y hasta dónde llega su validez.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Codificación (CE1,
+ CE4)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Cuenta los bits de un código,
+ pero la comparación queda incompleta.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Recupera el mensaje o compara costes con ayuda.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Lee un código sin ambigüedad y compara el coste en bits de códigos distintos para la misma secuencia,
+ eligiendo el mejor.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Justifica la elección conectando longitudes de código y frecuencias,
+ y comprueba la regla de lectura con otra cadena.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Información y deducción (CE3)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+No relaciona probabilidad e información o no deduce la fórmula.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Interpreta la información de una orden o completa la deducción con apoyo.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Interpreta el exponente como información en bits,
+ distingue entropía de longitud media,
+ y deduce la fórmula a partir de las reglas del vocabulario.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Explica la deducción completa (hipótesis → regla → fórmula) y la comprueba en un caso no visto.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Conclusión y comunicación (CE8)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -2988,102 +2948,85 @@ Enuncia una conclusión sin explicar cómo la obtuvo.
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Menciona un cálculo o una gráfica,
- con un vínculo poco claro.
+Menciona un dato o cálculo con vínculo poco claro.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Expone una conclusión precisa y la apoya con un dato,
- una gráfica o un cálculo.
+Redacta una conclusión precisa apoyada en un dato,
+ gráfica o cálculo del portafolio.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="left" valignment="top" topline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \size small
-Explica con esa evidencia qué idea confirmó o revisó y distingue la hipótesis,
- la deducción y el contraste.
+Distingue hipótesis,
+ deducción y contraste en su reflexión y explica qué idea confirmó o revisó.
 \end_layout
 
 \end_inset
 </cell>
 </row>
 <row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \series bold
-\size small
-10.2.
- Asumir responsabilidades
-\series default
-
-\begin_inset Newline newline
-\end_inset
-
-Registro de observación docente durante el trabajo en equipo.
+Trabajo en equipo (CE10)
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\size small
 Necesita recordatorios frecuentes para asumir su función.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\size small
 Cumple parte de su función y escucha con ayuda.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\size small
-Cumple su responsabilidad y escucha e incorpora aportaciones.
+Cumple su responsabilidad en el rol asignado y escucha e incorpora aportaciones.
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="left" valignment="top" bottomline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\size small
 Cumple su función y ayuda a repartir la tarea o a que otros puedan intervenir.
 \end_layout
 
