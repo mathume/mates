@@ -496,10 +496,6 @@ ________________________________________________________________________________
 \end_layout
 
 \begin_layout Standard
-[nueva
-\end_layout
-
-\begin_layout Standard
 
 \end_layout
 
@@ -517,7 +513,11 @@ En la sesión 3 encontramos P(A)=1/2,
 \begin_layout Standard
 1.
  Completa la tabla.
- Recuerda que (1/2)ⁿ = p y que n = log₁/₂(p).
+ Recuerda que (1/2)ⁿ = p y que 
+\begin_inset Formula $n=\log_{1/2}p$
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
@@ -718,18 +718,6 @@ Espacio para la representación:
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Newline newline
-\end_inset
-
-
-\begin_inset Newline newline
-\end_inset
-
-
-\begin_inset Newline newline
-\end_inset
-
-
 \end_layout
 
 \end_inset
@@ -826,7 +814,6 @@ CE3,
 
 \end_layout
 
-
 \begin_layout Standard
 Si el receptor sabe que el coche va a recorrer una recta,
  puede anticipar que todas las órdenes de movimiento serán A.
@@ -841,7 +828,6 @@ Si el receptor sabe que el coche va a recorrer una recta,
  Se proyecta su diagrama para comparar los esbozos con los datos.
 \end_layout
 
-
 \begin_layout Standard
 
 \series bold
@@ -850,7 +836,6 @@ Producto.
 \series default
  Dos esbozos y una explicación de por qué cambiaría el reparto de órdenes.
 \end_layout
-
 
 \begin_layout Standard
 Se pide que imaginen un trazado muy irregular.
@@ -877,7 +862,6 @@ CE3,
 
 \end_layout
 
-
 \begin_layout Standard
 Se considera un mando que elige A,
  D o I al azar,
@@ -886,7 +870,6 @@ Se considera un mando que elige A,
  Basta esbozar en la pizarra el efecto de unas pocas órdenes.
  La trayectoria puede cruzarse o quedar abierta.
 \end_layout
-
 
 \begin_layout Standard
 Se pregunta qué orden elegirían para darle el código más corto.
@@ -899,7 +882,6 @@ Se pregunta qué orden elegirían para darle el código más corto.
  A era la orden más frecuente y asignarle el código más corto reducía más el coste.
 \end_layout
 
-
 \begin_layout Standard
 
 \series bold
@@ -908,7 +890,6 @@ Producto.
 \series default
  Una justificación de cuándo importa qué orden recibe el código más corto.
 \end_layout
-
 
 \begin_layout Standard
 Se recuerda que el primer bit del código del coche separaba ocho avances rectos de ocho giros.
@@ -934,7 +915,6 @@ CE2,
 
 \end_layout
 
-
 \begin_layout Standard
 Las parejas proponen una primera pregunta y comprueban qué opciones quedarían con cada respuesta.
  Una posibilidad es 
@@ -954,7 +934,6 @@ Las parejas proponen una primera pregunta y comprueban qué opciones quedarían 
  una segunda pregunta identifica la tarjeta.
 \end_layout
 
-
 \begin_layout Standard
 Se explica por qué la estrategia es óptima para ese objetivo.
  Una sola respuesta ofrece dos resultados posibles.
@@ -967,12 +946,10 @@ Se explica por qué la estrategia es óptima para ese objetivo.
  todavía quedaría una rama con tres candidatas que una sola respuesta no podría distinguir.
 \end_layout
 
-
 \begin_layout Standard
 Se recoge el patrón en una tabla.
  Cada fila parte de un conjunto inicial distinto de tarjetas equiprobables.
 \end_layout
-
 
 \begin_layout Standard
 \begin_inset Tabular
@@ -1113,7 +1090,6 @@ Probabilidad de cada tarjeta
 
 \end_layout
 
-
 \begin_layout Standard
 Se pregunta cómo escribir la última columna usando potencias de 
 \begin_inset Formula $\nicefrac{1}{2}$
@@ -1122,7 +1098,6 @@ Se pregunta cómo escribir la última columna usando potencias de
 .
  El docente relaciona las respuestas con la expresión
 \end_layout
-
 
 \begin_layout Standard
 \begin_inset Formula 
@@ -1134,7 +1109,6 @@ p=\left(\frac{1}{2}\right)^{n},
 
 
 \end_layout
-
 
 \begin_layout Standard
 donde 
@@ -1148,7 +1122,6 @@ donde
  es la probabilidad inicial de la tarjeta elegida.
 \end_layout
 
-
 \begin_layout Standard
 
 \series bold
@@ -1157,7 +1130,6 @@ Producto.
 \series default
  Un código para las cuatro tarjetas y una explicación de por qué dos respuestas son suficientes y una sola no basta.
 \end_layout
-
 
 \begin_layout Standard
 Se dibuja una barra de altura 1,
@@ -1183,7 +1155,6 @@ CE2,
 
 
 \end_layout
-
 
 \begin_layout Standard
 Para A,
@@ -1218,7 +1189,6 @@ Para A,
  Se recuerda que el logaritmo recupera ese exponente.
 \end_layout
 
-
 \begin_layout Standard
 \begin_inset Formula 
 \[
@@ -1229,7 +1199,6 @@ p=\left(\frac{1}{2}\right)^{n}\qquad\Longrightarrow\qquad n=\log_{1/2}p.
 
 
 \end_layout
-
 
 \begin_layout Standard
 Para D resulta 
@@ -1248,7 +1217,6 @@ Para D resulta
  En el juego,
  cada pregunta se hacía entera.
 \end_layout
-
 
 \begin_layout Standard
 Una vez obtenidos los valores,
@@ -1305,7 +1273,6 @@ key "Shannon1948"
 
 \end_layout
 
-
 \begin_layout Standard
 Se vuelve al ejemplo de la recta.
  Si ya sabemos que la siguiente orden será A,
@@ -1352,7 +1319,6 @@ key "3Blue1Brown"
 
 \end_layout
 
-
 \begin_layout Standard
 
 \series bold
@@ -1361,7 +1327,6 @@ Producto.
 \series default
  Los tres valores de información y una justificación visual de por qué el de D cae entre 1 y 2.
 \end_layout
-
 
 \begin_layout Standard
 Se plantea la pregunta 
@@ -1400,7 +1365,6 @@ CE2,
 
 \end_layout
 
-
 \begin_layout Standard
 Se toma la longitud total de la tira como una unidad.
  Sobre cada tramo se dibuja un rectángulo cuya altura es la información asociada a esa orden.
@@ -1420,7 +1384,6 @@ Se toma la longitud total de la tira como una unidad.
  pero A tiene suficiente anchura para contribuir más a la media.
 \end_layout
 
-
 \begin_layout Standard
 \begin_inset Formula 
 \[
@@ -1431,7 +1394,6 @@ H\approx\underbrace{\frac{8}{16}\cdot1}_{\text{avance recto}}+\underbrace{\frac{
 
 
 \end_layout
-
 
 \begin_layout Standard
 Se llama entropía a esta información media.
@@ -1444,7 +1406,6 @@ Se llama entropía a esta información media.
 .
 \end_layout
 
-
 \begin_layout Standard
 Cada estudiante compara el resultado con los 
 \begin_inset Formula $\nicefrac{24}{16}=1{,}5$
@@ -1453,14 +1414,14 @@ Cada estudiante compara el resultado con los
  bits por orden que ocupa,
  en promedio,
  el código de longitud variable de la sesión 3.
- Las dos medias usan los mismos pesos.
- Una promedia la información asociada a las órdenes y la otra,
- las longitudes concretas de los códigos.
+ Ambas medias utilizan las mismas probabilidades como pesos,
+ pero representan magnitudes diferentes:
+ la primera expresa la información media asociada a las órdenes,
+ mientras que la segunda representa la longitud media de los códigos utilizados para transmitirlas.
  En la orden de giro a la izquierda,
  la información asociada a recibirla es de 3 bits,
  mientras que su código 11 ocupa 2.
 \end_layout
-
 
 \begin_layout Standard
 
@@ -1475,7 +1436,6 @@ Producto.
 
  y una frase que la distinga del coste medio del código.
 \end_layout
-
 
 \end_body
 \end_document

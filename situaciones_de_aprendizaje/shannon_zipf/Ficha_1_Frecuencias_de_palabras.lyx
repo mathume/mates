@@ -5,6 +5,9 @@
 \save_transient_properties true
 \origin unavailable
 \textclass scrartcl
+\begin_preamble
+\RedeclareSectionCommand[runin=false,afterskip=.5\baselineskip]{subparagraph}
+\end_preamble
 \use_default_options true
 \maintain_unincluded_children no
 \language english
@@ -1936,7 +1939,6 @@ name "actividad-1.-estimar-y-observar-las-palabras-muxe1s-frecuentes-5-minutos-i
 
 \end_layout
 
-
 \begin_layout Standard
 Se proyecta un pasaje breve del fragmento A.
 \begin_inset Foot
@@ -1969,11 +1971,9 @@ E.3,
 
 \end_layout
 
-
 \begin_layout Standard
 Se anotan las propuestas para contrastarlas después.
 \end_layout
-
 
 \begin_layout Standard
 
@@ -1983,7 +1983,6 @@ Producto:
 \series default
  Predicciones iniciales sobre las palabras del texto.
 \end_layout
-
 
 \begin_layout Standard
 \begin_inset CommandInset label
@@ -1995,12 +1994,10 @@ name "actividad-2.-del-criterio-de-coloreado-al-criterio-de-recuento-5-minutos-p
 
 \end_layout
 
-
 \begin_layout Standard
 Para facilitar el conteo de las palabras que parecen repetirse más,
  se sugiere marcar las palabras propuestas con colores distintos.
 \end_layout
-
 
 \begin_layout Standard
 Se anticipan decisiones concretas del coloreado:
@@ -2065,7 +2062,6 @@ CE3,
 
 \end_layout
 
-
 \begin_layout Standard
 Las parejas justifican sus propuestas.
  Después se acuerda el protocolo común que se utilizará:
@@ -2101,7 +2097,6 @@ El contador/coloreador tomará cada secuencia de letras como una palabra e inclu
 
 \end_layout
 
-
 \begin_layout Standard
 
 \series bold
@@ -2110,7 +2105,6 @@ Producto:
 \series default
  Protocolo breve y ejemplos de su aplicación.
 \end_layout
-
 
 \begin_layout Standard
 \begin_inset CommandInset label
@@ -2121,7 +2115,6 @@ name "actividad-3.-explorar-y-organizar-el-recuento-25-minutos-equipos-y-puesta-
 
 
 \end_layout
-
 
 \begin_layout Standard
 El docente elige algunas de las palabras propuestas en la actividad 1 y colorea en directo sus apariciones siguiendo el criterio de recuento acordado para que el alumnado las cuente.
@@ -2142,7 +2135,6 @@ CE7,
 
 \end_layout
 
-
 \begin_layout Standard
 Se plantea entonces una necesidad:
  
@@ -2158,7 +2150,6 @@ El color nos ayuda a localizar repeticiones,
  Se señala que el color no proporciona por sí solo un recuento y se vuelve poco manejable cuando queremos comparar centenares de palabras.
 \end_layout
 
-
 \begin_layout Standard
 Los equipos pegan el texto A en el contador de palabras.
  Este devuelve una tabla con 
@@ -2170,7 +2161,6 @@ una fila por forma distinta y su recuento
  Se comprueba con los ejemplos anteriores cómo aplica el contador el criterio acordado.
 \end_layout
 
-
 \begin_layout Standard
 Se pide localizar las palabras más frecuentes.
  Se deja que el alumnado proponga cómo facilitar esa búsqueda;
@@ -2179,34 +2169,28 @@ Se pide localizar las palabras más frecuentes.
  Se ordena la tabla completa por frecuencia descendente y se copian los recuentos en la hoja de cálculo.
 \end_layout
 
-
 \begin_layout Standard
 Después se pregunta:
 \end_layout
-
 
 \begin_layout Quote
 ¿Qué otras cantidades podemos obtener de esta tabla sin volver al texto?
  
 \end_layout
 
-
 \begin_layout Standard
 Se busca que la clase llegue a dos procedimientos:
 \end_layout
-
 
 \begin_layout Itemize
 Sumar los recuentos permite obtener el número total de apariciones.
  
 \end_layout
 
-
 \begin_layout Itemize
 Contar las filas de datos permite obtener el número de formas distintas.
  
 \end_layout
-
 
 \begin_layout Standard
 Se comprueban así los resultados 
@@ -2227,7 +2211,6 @@ Se comprueban así los resultados
  Las ayudas se ofrecen si hacen falta.
 \end_layout
 
-
 \begin_layout Standard
 Finalmente,
  se pregunta qué proporción del texto corresponde a cada palabra.
@@ -2244,7 +2227,6 @@ Finalmente,
 .
 \end_layout
 
-
 \begin_layout Standard
 
 \series bold
@@ -2255,7 +2237,6 @@ Producto:
  totales deducidos y frecuencias relativas interpretadas.
 \end_layout
 
-
 \begin_layout Standard
 \begin_inset CommandInset label
 LatexCommand label
@@ -2265,7 +2246,6 @@ name "actividad-4.-del-ranking-a-la-representaciuxf3n-gruxe1fica-20-minutos-equi
 
 
 \end_layout
-
 
 \begin_layout Standard
 La tabla ordenada permite hablar de un ranking:
@@ -2308,12 +2288,10 @@ CE7,
 
 \end_layout
 
-
 \begin_layout Standard
 Antes de indicar cómo dibujar,
  se pregunta:
 \end_layout
-
 
 \begin_layout Quote
 ¿Veis algún patrón en la tabla?
@@ -2321,7 +2299,6 @@ Antes de indicar cómo dibujar,
  ¿qué representación podría ayudarnos a verlo?
  
 \end_layout
-
 
 \begin_layout Standard
 Se construye una gráfica de dispersión con el rango en horizontal y el recuento en vertical.
@@ -2333,7 +2310,6 @@ las 382 formas
  Después se puede ampliar una zona para leerla mejor,
  conservando la visión completa.
 \end_layout
-
 
 \begin_layout Standard
 Se pregunta:
@@ -2354,18 +2330,15 @@ Al ordenar los recuentos de mayor a menor,
  no se les proporciona directamente esta lista:
 \end_layout
 
-
 \begin_layout Itemize
 Qué valores pueden tomar las variables y qué significan.
  
 \end_layout
 
-
 \begin_layout Itemize
 Signo de los valores.
  
 \end_layout
-
 
 \begin_layout Itemize
 Crecimiento,
@@ -2373,12 +2346,10 @@ Crecimiento,
  
 \end_layout
 
-
 \begin_layout Itemize
 Dónde se encuentran los valores máximos y mínimos.
  
 \end_layout
-
 
 \begin_layout Itemize
 Si el descenso mantiene aproximadamente el mismo ritmo o se va suavizando.
@@ -2386,7 +2357,6 @@ Si el descenso mantiene aproximadamente el mismo ritmo o se va suavizando.
  uno al principio y otro más adelante.
  
 \end_layout
-
 
 \begin_layout Standard
 La continuidad o las asíntotas podrían discutirse después para las 
@@ -2397,12 +2367,10 @@ funciones candidatas
  no se atribuyen directamente a esta nube finita de puntos.
 \end_layout
 
-
 \begin_layout Standard
 Cada equipo anota qué funciones conocidas podrían parecerse a la forma observada.
  Esas propuestas se conservarán para la siguiente sesión.
 \end_layout
-
 
 \begin_layout Standard
 
@@ -2413,7 +2381,6 @@ Producto:
  Gráfica,
  comparación de dos tramos y primeras propuestas de funciones.
 \end_layout
-
 
 \end_body
 \end_document

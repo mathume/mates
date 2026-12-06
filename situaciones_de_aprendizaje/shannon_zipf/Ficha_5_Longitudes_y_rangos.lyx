@@ -926,7 +926,10 @@ Error absoluto
 
 \begin_layout Standard
 2.
- La ley de Zipf-Mandelbrot tiene la forma f(r) = C/(r + β)^γ.
+ La ley de Zipf-Mandelbrot tiene la forma
+\begin_inset Formula $f(r)=C/(r+\beta)^{\gamma}$
+\end_inset
+.
  Relaciona los parámetros con su función.
 \end_layout
 
@@ -1012,7 +1015,8 @@ _____________________
 \begin_inset Text
 
 \begin_layout Plain Layout
-β
+\begin_inset Formula $β$
+\end_inset
 \end_layout
 
 \end_inset
@@ -1041,7 +1045,8 @@ _____________________
 \begin_inset Text
 
 \begin_layout Plain Layout
-γ
+\begin_inset Formula $γ$
+\end_inset
 \end_layout
 
 \end_inset
@@ -1074,7 +1079,13 @@ _____________________
 
 \begin_layout Standard
 3.
- ¿Qué valores de β y γ recuperan el modelo sencillo C/r?
+ ¿Qué valores de
+\begin_inset Formula $β$
+\end_inset
+ y
+\begin_inset Formula $γ$
+\end_inset
+ recuperan el modelo sencillo C/r?
 \end_layout
 
 \begin_layout Standard
