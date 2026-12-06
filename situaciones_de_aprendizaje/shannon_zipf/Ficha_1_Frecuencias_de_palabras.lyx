@@ -98,171 +98,41 @@
 
 \begin_body
 
-\begin_layout Standard
-\align center
-
-\emph on
-De un texto a una gráfica · Investigación matemática
-\emph default
-
+\begin_layout Subsubsection*
+¿QUÉ ESCONDEN LAS PALABRAS?
 \end_layout
 
 \begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="2" columns="2">
-<features tabularvalignment="middle">
-<column alignment="left" valignment="top">
-<column alignment="left" valignment="top">
-<row>
-<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
-Materia
-\begin_inset Newline newline
-\end_inset
-
-Matemáticas B
-\series default
-
+FICHA 1 · De un texto a una gráfica
 \end_layout
 
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
-Curso
-\begin_inset Newline newline
-\end_inset
-
-4.º de ESO
-\series default
-
+\begin_layout Standard
+Matemáticas B · 4.º ESO     |     Sesión 1
 \end_layout
 
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
-Sesión
-\begin_inset Newline newline
-\end_inset
-
-1 de 5
-\series default
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
-\series default
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
+\begin_layout Standard
 
 \end_layout
 
 \begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="1" columns="1">
-<features tabularvalignment="middle">
-<column alignment="left" valignment="top">
-<row>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
+Equipo:
+ _______________________________   Fecha:
+ _______________________
+\end_layout
 
-\begin_layout Plain Layout
-
-\series bold
+\begin_layout Subparagraph
 NUESTRO RETO
-\series default
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
-
 \end_layout
 
 \begin_layout Standard
-
-\series bold
 ¿Todas las palabras aparecen con la misma frecuencia?
  ¿Podemos encontrar algún patrón matemático en un texto?
-\series default
-
 \end_layout
 
-\begin_layout Standard
-
-\series bold
-Nombre y apellidos:
- 
-\series default
-
-\begin_inset space \hrulefill{}
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-Equipo:
- 
-\series default
-
-\begin_inset space \hrulefill{}
-\end_inset
-
-     
-\series bold
-Fecha:
- 
-\series default
-
-\begin_inset space \hrulefill{}
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 1.
  Antes de contar,
  ¿qué pensamos?
-
 \end_layout
 
 \begin_layout Standard
@@ -297,14 +167,12 @@ Observa el fragmento del comienzo de Don Quijote de la Mancha que proyectará el
 
 \end_layout
 
-\begin_layout Standard
+\begin_layout Subparagraph*
 
 \series bold
 2.
  ¿Las palabras más repetidas son necesariamente las que mejor expresan el tema del texto?
  ¿Por qué?
-\series default
-
 \end_layout
 
 \begin_layout Standard
@@ -326,10 +194,9 @@ Observa el fragmento del comienzo de Don Quijote de la Mancha que proyectará el
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 2.
  ¿Qué consideramos la misma palabra?
-
 \end_layout
 
 \begin_layout Standard
@@ -352,8 +219,6 @@ Antes de contar,
 
 \series bold
 Ejemplos
-\series default
-
 \end_layout
 
 \end_inset
@@ -365,8 +230,6 @@ Ejemplos
 
 \series bold
 ¿Las contamos juntas?
-\series default
-
 \end_layout
 
 \end_inset
@@ -489,32 +352,11 @@ Sí / No:
 
 \end_layout
 
-\begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="1" columns="1">
-<features tabularvalignment="middle">
-<column alignment="left" valignment="top">
-<row>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
+\begin_layout Subparagraph
 ACORDAMOS UN CRITERIO COMÚN · PROTOCOLO DE RECUENTO
-\series default
-
 \end_layout
 
-\end_inset
-</cell>
-</row>
-</lyxtabular>
 
-\end_inset
-
-
-\end_layout
 
 \begin_layout Standard
 Pasamos todas las palabras a minúsculas,
@@ -523,37 +365,16 @@ Pasamos todas las palabras a minúsculas,
  como «caballero» y «caballeros».
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 3.
  De las palabras a los datos
 \end_layout
 
-\begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="1" columns="1">
-<features tabularvalignment="middle">
-<column alignment="left" valignment="top">
-<row>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
+\begin_layout Subparagraph
 PRIMERA EXPLORACIÓN · OBSERVAMOS Y CONTAMOS
-\series default
-
 \end_layout
 
-\end_inset
-</cell>
-</row>
-</lyxtabular>
 
-\end_inset
-
-
-\end_layout
 
 \begin_layout Standard
 El profesor seleccionará algunas palabras propuestas al inicio y coloreará sus apariciones en el fragmento.
@@ -578,8 +399,6 @@ El profesor seleccionará algunas palabras propuestas al inicio y coloreará sus
 2.
  ¿Es fácil contar todas las repeticiones cuando hay muchas palabras?
  ¿Serviría el mismo procedimiento para analizar un texto de 800 palabras?
-\series default
-
 \end_layout
 
 \begin_layout Standard
@@ -596,32 +415,11 @@ El profesor seleccionará algunas palabras propuestas al inicio y coloreará sus
 
 \end_layout
 
-\begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="1" columns="1">
-<features tabularvalignment="middle">
-<column alignment="left" valignment="top">
-<row>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
+\begin_layout Subparagraph
 SEGUNDA EXPLORACIÓN · UTILIZAMOS EL CONTADOR
-\series default
-
 \end_layout
 
-\end_inset
-</cell>
-</row>
-</lyxtabular>
 
-\end_inset
-
-
-\end_layout
 
 \begin_layout Standard
 Introducid el texto A completo en el contador.
@@ -665,8 +463,6 @@ Total de apariciones
 \end_inset
 
 N = __________________
-\series default
-
 \end_layout
 
 \end_inset
@@ -682,8 +478,6 @@ Número de formas distintas
 \end_inset
 
 V = __________________
-\series default
-
 \end_layout
 
 \end_inset
@@ -722,8 +516,6 @@ Frecuencia relativa:
 
 \series bold
 Palabra
-\series default
-
 \end_layout
 
 \end_inset
@@ -735,8 +527,6 @@ Palabra
 
 \series bold
 Frecuencia absoluta
-\series default
-
 \end_layout
 
 \end_inset
@@ -748,8 +538,6 @@ Frecuencia absoluta
 
 \series bold
 Frecuencia relativa
-\series default
-
 \end_layout
 
 \end_inset
@@ -883,8 +671,6 @@ Frecuencia relativa
 \series bold
 6.
  ¿Qué información nos proporciona la frecuencia relativa que no nos ofrece directamente el recuento absoluto?
-\series default
-
 \end_layout
 
 \begin_layout Standard
@@ -908,7 +694,7 @@ Frecuencia relativa
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 4.
  Del ranking a una gráfica
 \end_layout
@@ -922,32 +708,11 @@ La tabla ordenada nos permite construir un ranking:
  Llamaremos rango a la posición que ocupa una palabra en esa clasificación.
 \end_layout
 
-\begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="1" columns="1">
-<features tabularvalignment="middle">
-<column alignment="left" valignment="top">
-<row>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
+\begin_layout Subparagraph
 RECUERDA
-\series default
-
 \end_layout
 
-\end_inset
-</cell>
-</row>
-</lyxtabular>
 
-\end_inset
-
-
-\end_layout
 
 \begin_layout Standard
 
@@ -956,8 +721,6 @@ Rango 1:
  palabra más frecuente   ·   Rango 2:
  segunda palabra más frecuente   ·   Rango 3:
  tercera palabra más frecuente.
-\series default
-
 \end_layout
 
 \begin_layout Standard
@@ -968,8 +731,6 @@ Rango 1:
  observad la tabla:
  ¿qué patrón veis?
  ¿Qué representación podría ayudarnos a verlo mejor?
-\series default
-
 \end_layout
 
 \begin_layout Standard
@@ -1009,8 +770,6 @@ EJE HORIZONTAL (X)
 \end_inset
 
 Rango
-\series default
-
 \end_layout
 
 \end_inset
@@ -1026,8 +785,6 @@ EJE VERTICAL (Y)
 \end_inset
 
 Frecuencia absoluta
-\series default
-
 \end_layout
 
 \end_inset
@@ -1745,16 +1502,12 @@ ESPACIO PARA PEGAR O INSERTAR LA GRÁFICA
 \series bold
 3.
  Observad la gráfica y responded:
-\series default
-
 \end_layout
 
 \begin_layout Standard
 
 \series bold
 a) ¿Qué representan los dos ejes?
-\series default
-
 \end_layout
 
 \begin_layout Standard
@@ -1792,8 +1545,6 @@ c) ¿El descenso mantiene aproximadamente el mismo ritmo o parece suavizarse?
 d) Comparad dos tramos de igual longitud:
  uno al principio y otro más adelante.
  ¿Qué diferencias observáis?
-\series default
-
 \end_layout
 
 \begin_layout Standard
@@ -1821,44 +1572,19 @@ d) Comparad dos tramos de igual longitud:
 Primeras hipótesis:
  anotad las funciones que os parecen posibles.
  Las retomaremos en la siguiente sesión.
-\emph default
-
 \end_layout
 
-\begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="1" columns="1">
-<features tabularvalignment="middle">
-<column alignment="left" valignment="top">
-<row>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\series bold
+\begin_layout Subparagraph
 NUESTRAS CONCLUSIONES
-\series default
-
 \end_layout
 
-\end_inset
-</cell>
-</row>
-</lyxtabular>
 
-\end_inset
-
-
-\end_layout
 
 \begin_layout Standard
 
 \series bold
 ¿Qué hemos descubierto sobre la frecuencia de las palabras?
  ¿Qué regularidad nos gustaría investigar con más detalle?
-\series default
-
 \end_layout
 
 \begin_layout Standard
@@ -1884,11 +1610,9 @@ PRODUCTO DE LA SESIÓN:
  tabla ordenada,
  frecuencias relativas,
  gráfica y primeras hipótesis sobre posibles funciones.
-\series default
-
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Subparagraph
 Notas para el docente
 \end_layout
 
