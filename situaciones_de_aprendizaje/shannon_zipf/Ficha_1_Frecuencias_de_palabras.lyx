@@ -129,10 +129,12 @@ NUESTRO RETO
  ¿Podemos encontrar algún patrón matemático en un texto?
 \end_layout
 
+\begin_layout Subsubsection*
+ANTES DE CONTAR
+\end_layout
+
 \begin_layout Subparagraph
-1.
- Antes de contar,
- ¿qué pensamos?
+¿Qué pensamos?
 \end_layout
 
 \begin_layout Standard
@@ -142,8 +144,7 @@ Observa el fragmento del comienzo de Don Quijote de la Mancha que proyectará el
 \end_layout
 
 \begin_layout Subparagraph
-1.
- ¿Qué tres palabras crees que aparecerán más veces?
+¿Qué tres palabras crees que aparecerán más veces?
 \end_layout
 
 \begin_layout Standard
@@ -170,8 +171,7 @@ Observa el fragmento del comienzo de Don Quijote de la Mancha que proyectará el
 \begin_layout Subparagraph*
 
 \series bold
-2.
- ¿Las palabras más repetidas son necesariamente las que mejor expresan el tema del texto?
+¿Las palabras más repetidas son necesariamente las que mejor expresan el tema del texto?
  ¿Por qué?
 \end_layout
 
@@ -183,8 +183,7 @@ Observa el fragmento del comienzo de Don Quijote de la Mancha que proyectará el
 \end_layout
 
 \begin_layout Subparagraph
-3.
- ¿Esperas encontrar muchas palabras que aparezcan una sola vez?
+¿Esperas encontrar muchas palabras que aparezcan una sola vez?
 \end_layout
 
 \begin_layout Standard
@@ -195,8 +194,7 @@ Observa el fragmento del comienzo de Don Quijote de la Mancha que proyectará el
 \end_layout
 
 \begin_layout Subparagraph
-2.
- ¿Qué consideramos la misma palabra?
+¿Qué consideramos la misma palabra?
 \end_layout
 
 \begin_layout Standard
@@ -327,8 +325,7 @@ Sí / No:
 \end_layout
 
 \begin_layout Subparagraph
-4.
- ¿Qué criterio utilizarías para decidir cuándo dos formas cuentan como la misma palabra?
+¿Qué criterio utilizarías para decidir cuándo dos formas cuentan como la misma palabra?
 \end_layout
 
 \begin_layout Standard
@@ -352,9 +349,8 @@ Sí / No:
 
 \end_layout
 
-\begin_layout Subparagraph
-3.
- De las palabras a los datos
+\begin_layout Subsubsection*
+DE LAS PALABRAS A LOS DATOS
 \end_layout
 
 \begin_layout Subparagraph
@@ -369,8 +365,7 @@ El profesor seleccionará algunas palabras propuestas al inicio y coloreará sus
 \end_layout
 
 \begin_layout Subparagraph
-1.
- ¿Coinciden los resultados con vuestras predicciones?
+¿Coinciden los resultados con vuestras predicciones?
 \end_layout
 
 \begin_layout Standard
@@ -383,8 +378,7 @@ El profesor seleccionará algunas palabras propuestas al inicio y coloreará sus
 \begin_layout Standard
 
 \series bold
-2.
- ¿Es fácil contar todas las repeticiones cuando hay muchas palabras?
+¿Es fácil contar todas las repeticiones cuando hay muchas palabras?
  ¿Serviría el mismo procedimiento para analizar un texto de 800 palabras?
 \end_layout
 
@@ -416,8 +410,7 @@ Introducid el texto A completo en el contador.
 \end_layout
 
 \begin_layout Subparagraph
-3.
- ¿Cómo podríamos localizar más fácilmente las palabras que aparecen más veces?
+¿Cómo podríamos localizar más fácilmente las palabras que aparecen más veces?
 \end_layout
 
 \begin_layout Standard
@@ -428,8 +421,7 @@ Introducid el texto A completo en el contador.
 \end_layout
 
 \begin_layout Subparagraph
-4.
- ¿Qué información podemos obtener de la tabla sin volver a contar el texto?
+¿Qué información podemos obtener de la tabla sin volver a contar el texto?
 \end_layout
 
 \begin_layout Standard
@@ -478,8 +470,7 @@ V = __________________
 \end_layout
 
 \begin_layout Subparagraph
-5.
- Calculad la frecuencia relativa de algunas palabras.
+Calculad la frecuencia relativa de algunas palabras.
  Si una palabra aparece n veces:
 \end_layout
 
@@ -656,8 +647,7 @@ Frecuencia relativa
 \begin_layout Standard
 
 \series bold
-6.
- ¿Qué información nos proporciona la frecuencia relativa que no nos ofrece directamente el recuento absoluto?
+¿Qué información nos proporciona la frecuencia relativa que no nos ofrece directamente el recuento absoluto?
 \end_layout
 
 \begin_layout Standard
@@ -681,9 +671,8 @@ Frecuencia relativa
 
 \end_layout
 
-\begin_layout Subparagraph
-4.
- Del ranking a una gráfica
+\begin_layout Subsubsection*
+DEL RANKING A UNA GRÁFICA
 \end_layout
 
 \begin_layout Standard
@@ -713,8 +702,7 @@ Rango 1:
 \begin_layout Standard
 
 \series bold
-1.
- Antes de dibujar,
+Antes de dibujar,
  observad la tabla:
  ¿qué patrón veis?
  ¿Qué representación podría ayudarnos a verlo mejor?
@@ -735,8 +723,7 @@ Rango 1:
 \end_layout
 
 \begin_layout Subparagraph
-2.
- Construid una gráfica de dispersión en la hoja de cálculo:
+Construid una gráfica de dispersión en la hoja de cálculo:
 \end_layout
 
 \begin_layout Standard
@@ -1487,8 +1474,7 @@ ESPACIO PARA PEGAR O INSERTAR LA GRÁFICA
 \begin_layout Standard
 
 \series bold
-3.
- Observad la gráfica y responded:
+Observad la gráfica y responded:
 \end_layout
 
 \begin_layout Standard
@@ -1542,8 +1528,7 @@ d) Comparad dos tramos de igual longitud:
 \end_layout
 
 \begin_layout Subparagraph
-4.
- ¿Alguna función conocida podría tener una forma parecida a la gráfica?
+¿Alguna función conocida podría tener una forma parecida a la gráfica?
 \end_layout
 
 \begin_layout Standard
@@ -1561,7 +1546,7 @@ Primeras hipótesis:
  Las retomaremos en la siguiente sesión.
 \end_layout
 
-\begin_layout Subparagraph
+\begin_layout Subsubsection*
 NUESTRAS CONCLUSIONES
 \end_layout
 
@@ -1586,17 +1571,6 @@ NUESTRAS CONCLUSIONES
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-PRODUCTO DE LA SESIÓN:
- predicciones,
- protocolo de recuento,
- tabla ordenada,
- frecuencias relativas,
- gráfica y primeras hipótesis sobre posibles funciones.
 \end_layout
 
 \begin_layout Subparagraph
