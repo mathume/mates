@@ -1,0 +1,327 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\geometry{margin=2.3cm, headheight=15pt}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{hyperref}
+
+\newtcolorbox{caja}{
+  colback=blue!5, colframe=blue!55!black, boxrule=0.7pt, arc=1.5mm,
+  left=3mm, right=3mm, top=2mm, bottom=2mm}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Informe de actividad TIC · Logaritmos}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\titleformat{\section}{\Large\bfseries}{\thesection.}{0.6em}{}
+\titlespacing{\section}{0pt}{14pt}{6pt}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+
+\hypersetup{colorlinks=true, linkcolor=blue!60!black, urlcolor=blue!60!black}
+
+\begin{document}
+
+% ---------------- portada ----------------
+\begin{center}
+  {\LARGE \textbf{Informe de actividad matemática con TIC}}\\[6pt]
+  {\Large \textbf{«Del exponente al logaritmo»: logaritmos con GeoGebra\\ y el reloj del carbono-14}}\\[10pt]
+  {\large Autor/a: \underline{\hspace{6cm}}}\\[4pt]
+  {\large 4.\textordfeminine{} ESO · Matemáticas B · curso 2025/26}\\[4pt]
+  {\normalsize Entrega individual: actividad digital + este informe}
+\end{center}
+\vspace{6pt}
+
+% ---------------- 1 ----------------
+\section{Título y nivel educativo}
+\textbf{Nombre de la actividad:} \emph{Del exponente al logaritmo: descubriendo los logaritmos con GeoGebra y el reloj del C-14}.
+
+\textbf{Etapa y curso:} 4.\textordfeminine{} ESO, asignatura \textbf{Matemáticas B} (opción de Matemáticas Aplicadas). La actividad está pensada para \textbf{dos sesiones de 55 minutos cada una}: la \textbf{sesión 1} en papel y pizarra (deja prepareda toda la base teórica) y la \textbf{sesión 2} entera en el aula TIC con GeoGebra (incluye 5 min de arranque de ordenadores), en modalidad de trabajo en parejas con puestas en común. Es adaptable también a 1.\textordmasculine{} de Bachillerato.
+
+% ---------------- 2 ----------------
+\section{Objetivos didácticos de la actividad TIC (sesión 2)}
+Este informe describe \textbf{exclusivamente la actividad TIC (sesión 2, aula de
+informática)}. Los conceptos matemáticos previos — definición y notación del logaritmo,
+propiedades, cambio de base — se trabajan en la sesión 1 y se listan como tales en el
+apartado 4; aquí solo se evalúa su \emph{uso} dentro de la actividad. La actividad TIC
+pretende que el alumnado sea capaz de:
+\begin{enumerate}[label=O\arabic*.]
+  \item \textbf{Calcular edades con la hoja de cálculo}: a partir del modelo del C-14
+        ($d = 13{,}6\cdot(1/2)^{t/5730}$, donde $d$ es la actividad medida en dpm/g y el
+        estándar moderno es 13,6 dpm/g), despejar
+        $t = 5730\cdot\dfrac{\log(d/13{,}6)}{\log(0{,}5)}$ (cambio de base de la sesión 1)
+        y calcular en la hoja de cálculo las edades de las 9 muestras del caso.
+  \item \textbf{Representar los datos y leer la gráfica en eje lineal}: reproducir el
+        gráfico que un periodista ha hecho para su artículo (eje completo) y comprobar
+        que apenas se perciben las distancias: los puntos quedan apelotonados y no se
+        distinguen los dos yacimientos ni la reliquia.
+  \item \textbf{Mejorar ese gráfico para el artículo}: probar cambios de escala (eje Y
+        logarítmico) u otras transformaciones (con $\log$: $C=\log(d/13{,}6)$,
+        \texttt{ListaDePuntos}, \texttt{AjusteLineal}) y ajustar los ejes, hasta obtener
+        la recta del decaimiento (vidas medias equiespaciadas) donde se distinguen los
+        grupos.
+  \item \textbf{Resolver el caso comparando informes de laboratorio}: leer en la gráfica
+        logarítmica de qué yacimiento es la reliquia polémica (~1174 a, fase más antigua
+        del monasterio; no del poblado ni falsa), detectar que el ataúd es reciente (~100 a)
+        y sacar las consecuencias para la historia del monasterio.
+  \item \textbf{Competencia digital}: representar, manipular y comunicar resultados
+        matemáticos con GeoGebra, entregando capturas de pantalla con conclusiones propias.
+\end{enumerate}
+
+% ---------------- 3 ----------------
+\section{Contenidos matemáticos y saberes básicos del currículo}
+\textbf{Contenidos previos (sesión 1, no se introducen aquí):} potencias y propiedades de
+los exponentes; definición y notación del logaritmo; propiedades del logaritmo; cambio de
+base (listados en el apartado 4).
+
+\textbf{Contenidos que se trabajan en la actividad TIC (sesión 2):}
+\begin{itemize}
+  \item Aplicación del cambio de base al decaimiento radiactivo: datación con C-14,
+        $d=13{,}6\cdot(1/2)^{t/5730}$ ($d$ = actividad medida en dpm/g; estándar moderno
+        13,6 dpm/g) y $t = 5730\cdot\dfrac{\log(d/13{,}6)}{\log(0{,}5)}$.
+  \item Representación de datos en eje lineal y en escala logarítmica (transformando con
+        $\log$): el decaimiento exponencial se ``endereza'' en recta y las vidas medias
+        quedan equiespaciadas.
+  \item Lectura de gráficas para resolver un problema real: comparar informes de
+        laboratorio y decidir de dónde viene un hallazgo polémico.
+\end{itemize}
+
+\textbf{Saberes básicos del currículo (LOMLOE, ESO)} a los que se vincula la actividad:
+\begin{itemize}
+  \item \emph{Matemáticas B, 4.\textordfeminine{} ESO — bloque de Funciones}: funciones exponenciales y logarítmicas, sus gráficas y propiedades; crecimiento y decrecimiento exponencial (modelo del C-14).
+  \item \emph{Bloque de Números y Álgebra}: potencias y sus propiedades; ecuaciones con exponentes y logaritmos.
+  \item \emph{Competencia digital y tratamiento de la información}: uso de GeoGebra para representar, manipular y communiquer resultados; recogida de evidencias (capturas) en un documento digital.
+\end{itemize}
+
+% ---------------- 4 ----------------
+\section{Descripción de la actividad}
+La actividad sigue una \textbf{secuencia de descubrimiento guiado}: en la sesión 1 el alumnado repasa en pizarra las propiedades del exponente, calcula \textbf{sin calculadora} con la tabla de potencias de 2 y apunta el algoritmo (el ``puente'' en base 10 con cálculos mentales se omite: no está bien motivado), formaliza en pizarra la notación de logaritmo tras una breve nota histórica (Napier), y descubre las propiedades y el cambio de base de tablas de valores; la sesión 2, entera en el aula TIC, se dedica a una aplicación real: el caso de las reliquias (datación con C-14).
+
+\textbf{Diseño de los datos del caso:} se incluye deliberadamente una novena muestra, un outlier: carbón de la capa basal del poblado (muestra de suelo) que el laboratorio marca como «posible contaminación con carbono antiguo» ($d = 9{,}46$ dpm/g $\Rightarrow$ unos 3000 a). Su función didáctica es doble: (i) en el gráfico lineal de eje completo, el punto a ~3000 a dispersa los datos y hace patente que los hallazgos de X, Y y la reliquia (900--1600 a) quedan apelotonados e indistinguibles; (ii) en escala logarítmica cae sobre la recta de decaimiento pero fuera de los rangos de ambos yacimientos, de modo que el alumnado debe leerlo como contaminación (carbón antiguo redepositado o madera carbonizada reutilizada) y descartarlo, no como un tercer yacimiento. La rúbrica valora que la conclusión distinga datos válidos de contaminación.
+
+\textbf{Encuadre de la parte TIC:} la sesión 2 (GeoGebra) se considera una \textbf{actividad TIC de profundización de conceptos aprendidos previamente} en la sesión 1, no una introducción de contenidos nuevos. Los conceptos previos que se profundizan con el software son:
+\begin{itemize}
+  \item potencias $b^x$ y sus propiedades ($b^{x+y}=b^x b^y$, $b^{-x}=(1/b)^x$, $(b^x)^y=b^{xy}$), repasadas al inicio de la sesión 1;
+  \item tabla de potencias de 10 y de 2, y la regla ``multiplicar = sumar exponentes, dividir = restar exponentes'';
+  \item definición y notación de logaritmo, $\log_b a = x \iff b^x = a$;
+  \item propiedades del logaritmo (producto, cociente, potencia), deducidas de tablas de valores;
+  \item cambio de base, $\log_b a = \dfrac{\log_c a}{\log_c b}$.
+\end{itemize}
+La aplicación de la sesión 2 (no un concepto previo) es la datación con C-14:
+$d=13{,}6\cdot(1/2)^{t/5730}$ y $t = 5730\cdot\dfrac{\log(d/13{,}6)}{\log(0{,}5)}$.
+
+\subsection*{Sesión 1 (55 min) --- papel y pizarra: deja todo preparado, sin ordenadores}
+\begin{center}
+\small
+\begin{tabular}{c p{5.6cm} p{3.2cm} c}
+  \toprule
+  \textbf{Fase} & \textbf{¿Qué ocurre?} & \textbf{Modalidad} & \textbf{Tiempo} \\
+  \midrule
+  1 & Repaso en pizarra: 3 cálculos con potencias (propiedades del exponente) & Profesor & 5 min \\
+  2 & Cálculos mentales en base 10 (guion.tex / Anexo B del documento, ej.\ 1--5) & Parejas & 10 min \\
+  3 & Puesta en común: multiplicar = sumar exponentes, dividir = restar & Pizarra & 4 min \\
+  4 & Tabla de potencias de 2 para calcular 512$\cdot$2048, etc.; el alumnado \textbf{apunta el algoritmo} de multiplicar/dividir con la tabla (recogido en \texttt{fichas/ficha\_sesion1.tex}) & Parejas & 7 min \\
+  5 & Nota histórica breve: Napier, tablas para multiplicar rápido, regla de cálculo & Profesor & 3 min \\
+  6 & Definición de logaritmo $\log_b a=x \iff b^x=a$ (ej.\ 6--7) & Profesor + parejas & 9 min \\
+  7 & Descubrimiento de las propiedades del logaritmo (tabla de valores) & Parejas + pizarra & 9 min \\
+  8 & Cambio de base, deducido de una tabla (se necesita en la sesión 2) & Profesor & 8 min \\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Tablas de descubrimiento (fases 7 y 8):} las propiedades y el cambio de base no si enuncian primero: se presentan estas tablas de valores y el alumnado busca el patrón con preguntas guía. Fase 7: ¿qué números de la fila son potencias de 2 y cuáles sus exponentes?; ¿cómo sale el exponente de $x\cdot y$, $x/y$ y $x^3$ a partir de los de $x$ e $y$?; ¿se repite en la segunda fila?; ¿y con la suma ($\log_2(4+4)=\log_2 4+\log_2 4$)?; escribe las tres propiedades en general. Fase 8: ¿da siempre el mismo valor la última columna y de qué no depende?; en la fila $a=10$ da directamente $\log_2 10$ — ¿qué relación hay con $\log_{10}2$? (inversos); despeja $\log_2 a=\log_{10}a/\log_{10}2$; comprueba con la calculadora ($\log_2 3$, $\log_5 100$); generaliza $\log_b a=\log_c a/\log_c b$ y calcula $\log_3 50$.
+
+\begin{center}
+\small
+\begin{tabular}{c|c|c|c|c|c|c|c|c|c}
+  \toprule
+  $x$ & $y$ & $x{\cdot}y$ & $x/y$ & $x^3$ & $\log_2 x$ & $\log_2 y$ & $\log_2(x{\cdot}y)$ & $\log_2(x/y)$ & $\log_2(x^3)$ \\
+  \midrule
+  4 & 8 & 32 & 0,5 & 64 & 2 & 3 & 5 & $-1$ & 6 \\
+  256 & 4 & 1024 & 64 & 16.777.216 & 8 & 2 & 10 & 6 & 24 \\
+  \bottomrule
+\end{tabular}
+\end{center}
+Patrón: $5=2+3$, $10=8+2$ (producto = suma); $-1=2-3$, $6=8-2$ (cociente = resta); $6=3\cdot2$, $24=3\cdot8$ (potencia = producto). Trampa: $\log_2(4+4)=3\neq4=\log_2 4+\log_2 4$ (la suma no tiene propiedad).
+
+\begin{center}
+\small
+\begin{tabular}{c|c|c|c}
+  \toprule
+  $a$ & $\log_2 a$ & $\log_{10} a$ & $\dfrac{\log_2 a}{\log_{10} a}$ \\
+  \midrule
+  2 & 1 & 0,3010 & 3,3219 \\
+  8 & 3 & 0,9031 & 3,3219 \\
+  10 & 3,3219 & 1 & 3,3219 \\
+  1024 & 10 & 3,0103 & 3,3219 \\
+  0,5 & $-1$ & $-0{,}3010$ & 3,3219 \\
+  \bottomrule
+\end{tabular}
+\end{center}
+El cociente es constante ($= \log_2 10 = 1/\log_{10}2 \approx 3{,}3219$; las filas $a=2$ y $a=10$ lo muestran directamente), luego $\log_b a = \dfrac{\log_c a}{\log_c b}$.
+
+\subsection*{Sesión 2 (55 min) --- aula TIC: GeoGebra entera + aplicación}
+\begin{center}
+\small
+\begin{tabular}{c p{5.6cm} p{3.2cm} c}
+  \toprule
+  \textbf{Fase} & \textbf{¿Qué ocurre?} & \textbf{Modalidad} & \textbf{Tiempo} \\
+  \midrule
+  9 & Arranque: sentarse con el ordenador, entrar en GeoGebra, organizar el equipo & TIC & 5 min \\
+  10 & T1: caso de las reliquias I — leer los informes y calcular las 9 edades (fórmula del C-14, con el cambio de base de la sesión 1) & Equipos & 18 min \\
+  11 & T2: caso II — gráfico en eje lineal (¿se distinguen X, Y y la reliquia?) & Equipos & 10 min \\
+  12 & T3: caso III — el mismo gráfico en escala logarítmica (recta; la reliquia queda con la fase más antigua de X) & Equipos & 12 min \\
+  13 & Conclusión escrita del caso + entrega de capturas & Individual & 10 min \\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+La sesión 2 (55 min justos, incluido el arranque) es \textbf{enteramente el caso de las
+reliquias}. La motivación de manipular el gráfico es real: un periodista ha pasado los
+datos a un gráfico lineal y ``apenas se perciben las distancias'' entre los hallazgos;
+el alumnado debe reproducir ese gráfico, comprobar que no vale, y mejorarlo (cambio a
+escala logarítmica y/o zoom) hasta que se distingan los yacimientos y la reliquia (en log
+sale la recta y la reliquia queda con la fase más antigua del monasterio). Tras la sesión 2
+puede quedar, como tarea opcional, alguna ecuación logarítmica sencilla.
+
+\begin{caja}
+\textbf{Nota de diseño sobre la historia (fase 5).} En el recurso de referencia consultado (\emph{Descubriendo los logaritmos}, de S.~Martín Sánchez) la historia iba después de la definición. Aquí se coloca \textbf{antes de la definición} (3 min), justo después de ver el truco de la tabla de potencias: ``multiplicar números grandes se reducía a sumar en una tabla; de ahí vienen los logaritmos''. Así la definición de logaritmo aterriza como el nombre de ese truco, y Napier/Brgs/ la regla de cálculo dan contexto de para qué se inventaron. Si el tiempo aprieta, se puede dejar como lectura para casa sin que se rompa la secuencia.
+\end{caja}
+
+\subsection*{¿Por qué se desarrollan así las propiedades y el cambio de base?}
+Las \textbf{propiedades no se enuncian primero}: se descubren traduciendo a logaritmos lo ya visto en la fase 3 (``multiplicar = sumar exponentes'' $\Rightarrow$ $\log_b(xy)=\log_b x+\log_b y$, etc.), se comprueban con ejemplos numéricos (tabla de potencias de 2 y calculadora) y se dejan por escrito; se incluye el caso trampa $\log_b(x+y)$ (no tiene propiedad: $\log_2(4+4)=3\neq 4=\log_2 4+\log_2 4$).
+
+El \textbf{cambio de base} se motiva con una necesidad real: la calculadora solo ofrece $\log$ (base 10) y $\ln$ (base $e$). Para calcular, p.\ ej., $\log_2 3$, partimos de $2^x=3$, tomamos logaritmos en ambos lados: $x\log 2=\log 3$, de donde $x=\frac{\log 3}{\log 2}$. En general:
+\[
+\boxed{\;\log_b a = \frac{\log_c a}{\log_c b}\;}
+\]
+que en GeoGebra se comprueba comparando \texttt{Logaritmo(3,2)} con \texttt{log(3)/log(2)}. Se trabaja ya en la sesión 1 (fase 8) porque la sesión 2 lo necesita. La aplicación estrella es la fórmula del C-14: $t = 5730\cdot\frac{\log(d/13{,}6)}{\log(0{,}5)}$, que es exactamente un cambio de base a $0{,}5$.
+
+% ---------------- 5 ----------------
+\section{Justificación didáctica}
+\textbf{¿Por qué este tipo de actividad?} Se apuesta por el \emph{aprendizaje por descubrimiento guiado y visualización}: el logaritmo es abstracto (``el exponente inverso''), pero viéndolo como recta en escala logarítmica y como simetría exponencial-logarítmica respecto a $y=x$, el concepto aterriza. La motivación de la sesión 1 es histórica y práctica (Napier y las tablas para multiplicar rápido); el C-14 entra en la sesión 2 como aplicación real donde hay que ``deshacer'' una exponencial. La sesión 2 es además un \textbf{caso con narrativa} (el caso de las reliquias del monasterio de Santa Brígida): comparar informes de laboratorio y decidir de dónde viene un hallazgo polémico da un propósito real al cálculo con logaritmos, más allá del ejercicio suelto. La sesión TIC no introduce conceptos nuevos: \textbf{profundiza con GeoGebra los conceptos ya trabajados en la sesión 1} (listados en el apartado 4), haciéndolos manipulables.
+
+\textbf{¿Qué aporta GeoGebra (uso significativo del software)?} Sin TIC, el efecto de la escala logarítmica solo se puede describir en la pizarra; con GeoGebra el alumnado \emph{lo manipula en vivo}:
+\begin{itemize}
+  \item calcula las 9 edades del caso con la hoja de cálculo (\texttt{=5730*log(A2/13.6)/log(0.5)}) y pinta los puntos desde ella (\texttt{ListaDePuntos});
+  \item representa los datos del caso y comprueba que en eje \emph{lineal} quedan todos juntos y no se distinguen los yacimientos (están a solo 500 años); transformando con $\log$ (ver $(t,\log(d/13{,}6))$ en ejes lineales equivale a poner el eje $Y$ en escala logarítmica) sale la recta del decaimiento (Figura~\ref{fig:escala}), donde la reliquia polémica (~1174 a) queda con la fase más antigua del monasterio X, no con el poblado Y;
+  \item lee logaritmos con \texttt{Logaritmo[a,b]} y comprueba en segundos el cambio de base visto en la sesión 1.
+\end{itemize}
+El software no es accesorio: es la herramienta que hace visible lo que en papel no se puede mostrar bien. Esto responde al criterio de \emph{uso significativo del software} (15\,\%) y a la \emph{justificación metodológica} (15\,\%) de la rúbrica de la tarea.
+
+% ---------------- 6 ----------------
+\section{Instrucciones para el alumnado (fase TIC, paso a paso)}
+\begin{enumerate}[label=\textbf{Paso} \arabic*.]
+  \item \textbf{Arranque (5 min):} enciende el ordenador, entra en \url{https://www.geogebra.org/classic}, crea un documento nuevo y acordad en el equipo quién maneja el teclado y quién anota las conclusiones.
+  \item \textbf{Caso de las reliquias I — leer los informes y calcular las edades (18 min).} En el monasterio de Santa Brígida (yacimiento X, unos 1000 a) aparecen en la cripta unas reliquias. El laboratorio no da porcentajes: mide la actividad y llamamos $d$ al valor obtenido (en dpm/g; estándar moderno = 13,6 dpm/g = 100\,\%). Informes: X = pergamino 12,20, viga del altar 12,05, comida 11,91; Y (poblado del Turó, a 40 km, unos 1500 a — a solo 500 años de X) = fauna 11,48, carbón 11,34, sepultura 11,21, carbón de la capa basal (suelo, con aviso del laboratorio de posible contaminación) 9,46; hallazgo polémico = huesos de las reliquias 11,80, madera del ataúd 13,44. La prensa discute: ¿reliquias traídas de Y, del propio monasterio, o falsas? El modelo del C-14 es $d=13{,}6\cdot(1/2)^{t/5730}$ (decae a la mitad cada 5730 años); la pregunta es la inversa (¿qué edad $t$ corresponde a un valor $d$ medido?) y se resuelve deshaciendo la exponencial con logaritmos — un cambio de base, visto en la sesión 1: \verb|t=5730*log(d/13.6)/log(0.5)|. En la hoja de cálculo: A2:A10 los 9 valores $d$ (en dpm/g); B2 \verb|=5730*log(A2/13.6)/log(0.5)| (A2 es $d$) y arrastrar. Calculad las 9 edades. ¿Qué edad tiene X? ¿Y Y? ¿Y la reliquia? ¿Y el ataúd? ¿Y la muestra de suelo de Y (unos 3000 a)? \emph{Captura 1.}
+  \item \textbf{Caso II — reproducid el gráfico del periodista (10 min).} Un periodista ha pasado los datos a un gráfico lineal y ``apenas se perciben las distancias''; nos pide ayuda. Reproducid su gráfico: ejes lineales con eje completo (X 0--20000, Y 0--14), puntos (edad, $d$) con \verb|=ListaDePuntos(B2:B10; A2:A10)|. ¿Se perciben las distancias? ¿Se distinguen X, Y y la reliquia? Escribid una nota de 2 líneas para el periodista. \emph{Captura 2.}
+  \item \textbf{Caso III — mejorad el gráfico del periodista (12 min).} Pista: id probando (i) escala logarítmica en el eje Y si GeoGebra lo permite (Propiedades del eje), (ii) transformar los datos con $\log$, (iii) ajustar los ejes (zoom 0--2000). Con la transformación: C2 \verb|=log(A2/13.6)| y arrastrar; pintad $(t,\log(d/13{,}6))$ con \verb|=ListaDePuntos(B2:B10; C2:C10)| y \verb|=AjusteLineal(B2:B10; C2:C10)|. ¿Qué sale? ¿Qué pendiente tiene la recta? Atención: $(t,\log(d/13{,}6))$ \emph{no es una parametrización}: $t$ sigue siendo la variable; se compone $d$ con $\log$ (por $\log(x^k)=k\log x$, $\log(d/13{,}6)=\frac{t}{5730}\log(1/2)$). Ver $(t,\log(d/13{,}6))$ en ejes lineales equivale a ver $(t,d)$ con el eje Y en escala logarítmica. ¿Qué se ve ahora que no se veía en lineal? ¿Con quién queda la reliquia: con X o con Y? (¿Por qué en log cada vida media resta $\log_{10}2\approx-0{,}301$: 13,6, 6,8, 3,4\ldots $\to$ 0, $-0{,}3$, $-0{,}6$, $-0{,}9$?) \emph{Captura 3.}
+  \item \textbf{Conclusión del caso y entrega (10 min).} Conclusión escrita (3--4 líneas): ¿de dónde vienen las reliquias y qué consecuencias tiene para la historia del monasterio? ¿Qué significa que el ataúd sea mucho más reciente que los huesos? (Pista: al ataúd le salen unos 100 años.) Entrega: un documento con las 3 capturas y, debajo de cada una, una frase (¿qué has visto y por qué pasa?), más la conclusión del caso y la autoevaluación.
+\end{enumerate}
+
+% ---------------- 7 ----------------
+\section{Evaluación del alumnado}
+Se usa una \textbf{rúbrica 4$\times$4} (estilo la del recurso de referencia), con pesos, más una autoevaluación breve. Cada criterio se puntúa de 4 (sobresaliente) a 1 (insuficiente).
+
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{l X c}
+  \toprule
+  \textbf{Criterio} & \textbf{Descriptores (4 / 3 / 2 / 1)} & \textbf{Peso} \\
+  \midrule
+  C1. Cálculo de edades con la hoja de cálculo (O1) &
+  4: calcula las 9 edades con \texttt{=5730*log(A2/13.6)/log(0.5)} y explica de dónde sale la fórmula (cambio de base);
+  3: lo anterior con algún error menor;
+  2: solo algunas edades o fórmula mal aplicada;
+  1: no calcula edades. & 25\,\% \\
+  C2. Gráficas lineal vs.\ log en GeoGebra (O2, O3) &
+  4: las 3 capturas correctas (edades, lineal, log), el gráfico ajustado para que si se vea y la recta bien leída (vidas medias equiespaciadas);
+  3: 3 capturas con conclusiones leves;
+  2: faltan capturas o conclusiones copiadas;
+  1: no se entiende el gráfico. & 30\,\% \\
+  C3. Conclusión del caso de las reliquias (O4) &
+  4: concluye con datos que la reliquia (~1174 a) es de la fase más antigua del monasterio — no del poblado ni falsa —, detecta que el ataúd es reciente (~100 a), descarta la muestra de suelo de Y (~3000 a) como contaminación con carbono antiguo y argumenta las consecuencias para la historia;
+  3: lo anterior con algún error menor en la conclusión;
+  2: solo nombra edades sin concluir de dónde viene la reliquia;
+  1: no aborda el caso. & 30\,\% \\
+  C4. Comunicación y entrega digital (O5) &
+  4: documento con las 3 capturas, frase propia debajo de cada una y autoevaluación completa;
+  3: entrega completa con alguna frase copiadas;
+  2: faltan capturas o frases;
+  1: no hay entrega comprensible. & 15\,\% \\
+  \bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{Autoevaluación} (cuestionario breve al final de la sesión TIC): ¿por qué en eje lineal no se distinguían los yacimientos y en log sí? · ¿qué edad le calculaste a la reliquia y cómo lo leíste en la gráfica? · ¿de dónde concluiste que era la reliquia y por qué descartaste que fuera del poblado o falsa? · ¿qué has aprendido con GeoGebra que no se veía en papel? · ¿cómo has trabajado en el equipo?
+
+% ---------------- 8 ----------------
+\section{Bibliografía y fuentes}
+\begin{itemize}
+  \item Martín Sánchez, S. \emph{Descubriendo los logaritmos} (recurso educativo eXeLearning, 4.\textordfeminine{} ESO). Procomun (INTEC), recurso ODE \texttt{es\_2025012412\_9011112}: \url{https://procomun.intef.es/ode/view/es_2025012412_9011112}. Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0). [Recurso de inspiración principal: estructura, tareas GeoGebra con problemas de escala y rúbrica 4$\times$4. De él se ha tomado lo que se describe en \texttt{guion.tex}.]
+  \item Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas de la ESO (currículo LOMLOE). \emph{BOE}, n.\textordmasculine{} 79, de 5 de abril de 2022. [Saberes básicos citados en el apartado 3.]
+  \item GeoGebra — \url{https://www.geogebra.org} (herramienta TIC utilizada).
+  \item González Fernández, J. L. \emph{Actividad TIC: diseño de una actividad matemática con TIC} (enunciado, guion orientativo y rúbrica del curso).
+  \item Materiales propios del proyecto: \texttt{guion.tex} (apuntes e ideas de las sesiones 1 y 2, con los ejercicios recogidos en su anexo) e \emph{introduccion\_al\_logaritmo.pdf} (documento de las dos sesiones que se imparte al alumnado).
+\end{itemize}
+
+\appendix
+\section{Figuras de apoyo}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.95\textwidth]{assets/fig_caso_grafico.png}
+  \caption{El caso de las reliquias (pasos T2--T3 de la sesión 2; X e Y a solo 500 años): en eje lineal con eje completo (izq.) los hallazgos de X, Y y la reliquia quedan apelotonados y no se distinguen; en escala log (centro) la curva es recta y las vidas medias equiespaciadas; con zoom en log (dcha.) si se ve que la reliquia (~1174 a) queda con la fase más antigua del monasterio X (~900--1100 a), no con el poblado Y (~1400--1600 a). Justifica las tareas TIC T2 y T3.}
+  \label{fig:escala}
+\end{figure}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.92\textwidth]{assets/fig_caso.png}
+  \caption{La narrativa del caso (paso T1 de la sesión 2): ¿de qué yacimiento vienen las reliquias del monasterio de Santa Brígida?}
+\end{figure}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.72\textwidth]{assets/fig_2x.png}
+  \caption{La función $2^x$: la tabla de potencias de 2 es leer esta curva.}
+\end{figure}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.95\textwidth]{assets/fig_anillos_c14.png}
+  \caption{¿De dónde sale el 100\,\%? El mismo árbol en 1000 a.C. (todo $f_0$) y hoy: interior $m\cdot f_0$, borde en equilibrio con la atmósfera actual $f_{hoy}$.}
+\end{figure}
+
+\section{Mapeo con la rúbrica de la tarea (Actividad TIC)}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{l l X}
+  \toprule
+  \textbf{Aspecto (peso)} & \textbf{Dónde se aborda} & \textbf{Evidencia} \\
+  \midrule
+  Adecuación curricular (15\,\%) & Apartado 3 & Saberes básicos LOMLOE citados explícitamente \\
+  Originalidad y pertinencia (15\,\%) & Apartados 1, 4 & Secuencia propia (C-14 + potencias de 2 + GeoGebra) \\
+  Uso significativo del software (15\,\%) & Apartados 5, 6 & GeoGebra esencial: escala logarítmica, hoja de cálculo, \texttt{Logaritmo[a,b]} \\
+  Claridad del informe (10\,\%) & Todo el documento & Estructura según guion de 8 apartados \\
+  Instrucciones para el alumnado (10\,\%) & Apartado 6 & 7 pasos numerados con capturas de evidencia \\
+  Justificación metodológica (15\,\%) & Apartado 5 & Descubrimiento guiado + visualización; qué aporta el software \\
+  Evaluación del alumnado (15\,\%) & Apartado 7 & Rúbrica 4$\times$4 con pesos + autoevaluación \\
+  Fuentes y referencias (5\,\%) & Apartado 8 & Recurso CC BY-SA, BOE, GeoGebra, enunciado \\
+  \bottomrule
+\end{tabularx}
+\end{center}
+
+\end{document}

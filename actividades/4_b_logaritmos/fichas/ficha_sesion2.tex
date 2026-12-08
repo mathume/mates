@@ -1,0 +1,176 @@
+% ficha_sesion2.tex — Ficha del ALUMNADO, sesión 2 (autocontenida)
+% Para compilarla:  pdflatex ficha_sesion2.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2cm]{geometry}
+\usepackage{graphicx,booktabs,array,enumitem}
+\usepackage[most]{tcolorbox}
+
+% Caja "Pista" amarilla
+\newtcolorbox{pista}{
+  colback=yellow!12, colframe=orange!70!black, boxrule=0.8pt, arc=1.5mm,
+  left=3mm, right=3mm, top=2mm, bottom=2mm,
+  title={Pista}, fonttitle=\bfseries}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{Ficha 2 — Sesión 2: el caso de las reliquias}}\\[3pt]
+  {\large 55 min · aula TIC · equipos de 2--3 con GeoGebra}
+\end{center}
+
+\textbf{Cómo trabajar:} un ordenador por equipo; dentro del equipo, una persona maneja
+GeoGebra y otra anota las conclusiones. Al final cada uno entrega \textbf{un documento con
+las 3 capturas} y, debajo de cada una, una frase con lo que ha visto y por qué pasa, más la
+conclusión del caso. \textbf{Leed «El caso» con calma antes de empezar} y preguntad las dudas.
+
+\section*{El caso}
+En el \textbf{monasterio de Santa Brígida} (yacimiento X) hay varias pruebas de que el
+edificio tiene unos 1000 años. Pero en la cripta aparecen unas \textbf{reliquias}: los
+\textbf{huesos de un santo local} dentro de un \textbf{ataúd de madera}, venerados desde
+antiguo. Hay polémica en la prensa: ¿las reliquias son del monasterio, traídas de otro
+yacimiento, o falsas?
+
+A 40 km está el \textbf{poblado del Turó} (yacimiento Y, unos 1500 años). El laboratorio no
+da porcentajes: mide la \textbf{actividad} de cada muestra. Llamamos \textbf{$d$} al valor
+medido (en dpm/g, desintegraciones por minuto y por gramo).
+
+\begin{center}
+  \includegraphics[width=0.95\textwidth]{fig_caso.png}
+\end{center}
+
+\textbf{El decaimiento del C-14:} la actividad se reduce a la mitad cada 5730 años (vida
+media):
+\begin{center}
+\small
+\begin{tabular}{c|c|c}
+  \toprule
+  tiempo transcurrido & porcentaje de C-14 & actividad \\
+  \midrule
+  0 (hoy)      & 100\,\%  & 13,6 dpm/g \\
+  5730 años    & 50\,\%   & 6,8 dpm/g \\
+  11460 años   & 25\,\%   & 3,4 dpm/g \\
+  17190 años   & 12,5\,\% & 1,7 dpm/g \\
+  \bottomrule
+\end{tabular}
+\end{center}
+El \textbf{logaritmo} es la función inversa de la exponencial: nos permite calcular el
+tiempo transcurrido a partir de la actividad medida.
+
+\section*{Los informes del laboratorio (valores de $d$, en dpm/g)}
+\begin{center}
+\small
+\begin{tabular}{l l c}
+  \toprule
+  \textbf{Informe} & \textbf{Muestra} & \textbf{$d$ (dpm/g)} \\
+  \midrule
+  1 — monasterio (X) & pergamino & 12,20 \\
+  1 — monasterio (X) & viga del altar & 12,05 \\
+  1 — monasterio (X) & restos de comida en una vasija & 11,91 \\
+  2 — poblado del Turó (Y) & fauna doméstica & 11,48 \\
+  2 — poblado del Turó (Y) & carbón de hogar & 11,34 \\
+  2 — poblado del Turó (Y) & sepultura, restos humanos & 11,21 \\
+  2 — poblado del Turó (Y) & suelo de la capa basal\textsuperscript{*} & 9,46 \\
+  3 — \emph{hallazgo polémico} (cripta) & huesos del santo & 11,80 \\
+  3 — \emph{hallazgo polémico} (cripta) & fibra moderna adherida a los huesos\textsuperscript{**} & 13,58 \\
+  3 — \emph{hallazgo polémico} (cripta) & ataúd de las reliquias & 13,1 \\
+  \bottomrule
+\end{tabular}
+
+\small *El laboratorio avisa: posible contaminación con carbono antiguo (suelo).\quad
+**Posible contaminación moderna (carbono reciente: fibras, raíces).
+\end{center}
+
+\section*{Paso 1 (18 min) — Calcular las edades \emph{(Captura 1)}}
+El C-14 decae a la mitad cada 5730 años (vida media), así que la actividad sigue el modelo
+$d = 13{,}6\cdot(1/2)^{t/5730}$.
+
+\begin{pista}
+La pregunta es la inversa: ¿qué edad $t$ corresponde a un $d$ medido? Aplica logaritmos a
+los dos lados y despeja (fíjate: es un cambio de base, el de la sesión 1):
+\[
+t = 5730\cdot\frac{\log(d/13{,}6)}{\log(0{,}5)}
+\]
+En la hoja de cálculo de GeoGebra (Vista $\to$ Hoja de cálculo): en A2:A11 los 10 valores $d$
+de la tabla; en B2 escribe \verb|=5730*log(A2/13.6)/log(0.5)| (A2 es el valor $d$) y arrastra.
+\end{pista}
+
+\textbf{Preguntas:} ¿qué edad tiene el yacimiento X (unos 1000 a)? ¿Y el Y (unos 1500 a, a solo
+500 años de X)? ¿Y los huesos del santo? ¿Y el ataúd? ¿Y el suelo de la capa basal de Y?
+¿Qué edad sale (unos 3000 a)? ¿Y la fibra moderna (unos 10 años)? ¿Por qué estas dos no cuadran
+con sus sitios?
+
+\textbf{Apunta:} la fórmula que has usado en la hoja de cálculo y qué logaritmo has elegido
+(\texttt{log}, \texttt{ln}, \texttt{Logaritmo(x;b)}) y por qué.
+
+\section*{El correo del periodista}
+Un periodista nos ha escrito: quiere publicar un artículo sobre el caso y ha pasado nuestros
+datos a un gráfico, pero «apenas se perciben las distancias entre los hallazgos». Nos pide
+ayuda para mejorarlo. Este es el gráfico que ha hecho (lineal, sin escala log):
+
+\begin{center}
+  \includegraphics[width=0.9\textwidth]{fig_periodista.png}
+\end{center}
+
+\section*{Paso 2 (10 min) — Reproducir el gráfico del periodista \emph{(Captura 2)}}
+Ejes \textbf{lineales} con el eje completo (X: 0--20000 años, Y: 0--14 dpm/g). Pinta los 10
+puntos (edad $t$, actividad $d$): selecciona las columnas B y A $\to$ «Crear lista de
+puntos», o escribe \verb|=ListaDePuntos(B2:B11; A2:A11)|. Para poner etiquetas a los puntos:
+\verb|=Texto("pergamino"; (B2; A2))|, o selecciona las columnas etiqueta, B y A $\to$
+«Crear lista de puntos».
+
+\textbf{Preguntas:} ¿se perciben las distancias? ¿se distinguen a ojo los dos yacimientos y la
+reliquia? Escribe una nota de 2 líneas para el periodista diciendo por qué su gráfico no vale.
+
+\section*{Paso 3 (12 min) — Un gráfico mejor para el periodista \emph{(Captura 3)}}
+Vamos a darle al periodista \textbf{un gráfico con todos los datos y sus etiquetas}.
+\begin{pista}
+Como los datos siguen una exponencial, a lo mejor no se ven bien en lineal. Prueba a
+transformar el eje: sustituye el valor del eje por otra función de los datos (p. ej. en C2
+escribe \verb|=log(A2/13.6)| y arrastra; pinta $(t,\log(d/13{,}6))$ con
+\verb|=ListaDePuntos(B2:B11; C2:C11)| y \verb|=AjusteLineal(B2:B11; C2:C11)| — tendrás que
+adaptar la lista de puntos). Prueba con diferentes funciones (\texttt{log}, \texttt{ln},
+raíz cuadrada, \texttt{1/x}…) y \textbf{decide y razona cuál escogerías}. También puedes
+ajustar los ejes (zoom a 0--2000 años). Para separar el texto de la curva, prefija la
+etiqueta con espacios: \verb|="   " + Texto("pergamino"; (B2; A2))|.
+\end{pista}
+
+\textbf{Preguntas:} ¿qué ves ahora que no se veía en lineal? ¿Con quién queda la reliquia: con
+el monasterio X o con el poblado Y? ¿Qué pendiente tiene la recta? (Por $\log(x^k)=k\log x$
+sale $\log(d/13{,}6)=\frac{t}{5730}\log(1/2)$; cada vida media resta $\log_{10}2\approx 0{,}301$
+en escala log: 13,6, 6,8, 3,4… $\to$ 0, $-0{,}301$, $-0{,}602$…)
+
+\section*{Paso 4 (10 min) — Conclusión del caso y entrega}
+Escribe la conclusión del caso (3--4 líneas):
+\begin{itemize}
+  \item ¿De dónde son las reliquias: del monasterio X, del poblado Y, o falsas?
+  \item ¿Qué edad tienen los huesos del santo? ¿Y el ataúd? ¿Qué significa que el ataúd sea
+        mucho más reciente (unos 300 años) que los huesos?
+  \item ¿Qué edad sale en el suelo de Y (unos 3000 a) y en la fibra moderna (unos 10 años)?
+        ¿Las usáis o las descartáis? ¿Por qué (contaminación con carbono antiguo / moderno)?
+  \item ¿Qué consecuencias tiene todo esto para la historia del monasterio?
+\end{itemize}
+
+\textbf{Entrega:} documento con las 3 capturas + una frase debajo de cada una + la conclusión.
+
+\textbf{Autoevaluación:} ¿por qué en eje lineal no se distinguían los yacimientos y al
+transformar sí? ¿Qué edad le calculaste a la reliquia y cómo lo leíste en la gráfica? ¿De
+dónde concluiste que era la reliquia y por qué descartaste que fuera del poblado o falsa?
+¿Qué has aprendido con GeoGebra que no se veía en papel?
+
+\section*{Nota}
+El número 13,6 dpm/g de la fórmula es el \textbf{estándar moderno}: la actividad de la
+atmósfera de hoy, tomada como el 100\,\% de C-14. El modelo supone que, cuando murió el
+organismo, su actividad era 13,6 dpm/g y desde entonces solo decae (vida media: 5730 años).
+
+\emph{Para mentes curiosas:} ¿qué pasaría si una muestra midiera \emph{más} de 13,6 dpm/g? La
+fórmula daría una edad \emph{negativa}: sería una muestra posterior a 1950 (el «pulso de
+bomba» de las pruebas nucleares aumentó el C-14 de la atmósfera). Por eso el ataúd de nuestro
+caso mide 13,1 dpm/g, no más que el estándar.
+
+\end{document}
