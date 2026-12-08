@@ -1,0 +1,93 @@
+% ficha_sesion1.tex — Ficha del ALUMNADO, sesión 1
+% Para compilarla:  pdflatex ficha_sesion1.tex   (dos veces si hay referencias)
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2cm]{geometry}
+\usepackage{graphicx,booktabs,array}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{Ficha 1 — Sesión 1: de la tabla de potencias al logaritmo}}\\[3pt]
+  {\large 55 min · papel y pizarra · 4.º ESO Matemáticas B}
+\end{center}
+
+\section*{T1 · Sin calculadora: la tabla de potencias de 2}
+\begin{center}
+\small
+\begin{tabular}{c|r@{\hskip 2em}c|r}
+  \toprule
+  $n$ & $2^n$ & $n$ & $2^n$ \\
+  \midrule
+   0 & 1          & 11 & 2.048 \\
+   1 & 2          & 12 & 4.096 \\
+   2 & 4          & 13 & 8.192 \\
+   3 & 8          & 14 & 16.384 \\
+   4 & 16         & 15 & 32.768 \\
+   5 & 32         & 16 & 65.536 \\
+   6 & 64         & 17 & 131.072 \\
+   7 & 128        & 18 & 262.144 \\
+   8 & 256        & 19 & 524.288 \\
+   9 & 512        & 20 & 1.048.576 \\
+  10 & 1.024      &    & \\
+  \bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}
+  \item Calcula \textbf{sin calculadora}, usando la tabla: $512\cdot 2048$, $1024/4$, $512^2$.
+  \item \textbf{Apunta el algoritmo}: ¿qué pasos hay que seguir para multiplicar/dividir
+        con la tabla de potencias?
+\end{enumerate}
+
+\section*{T2 · Las propiedades, descubiertas de una tabla}
+Completa la tabla en base 2. Líder: \textbf{¿hay algún patrón?}
+\begin{center}
+\small
+\begin{tabular}{c|c|c|c|c|c|c|c|c|c}
+  \toprule
+  $x$ & $y$ & $x{\cdot}y$ & $x/y$ & $x^3$ & $\log_2 x$ & $\log_2 y$ & $\log_2(x{\cdot}y)$ & $\log_2(x/y)$ & $\log_2(x^3)$ \\
+  \midrule
+  4 & 8 & 32 & 0,5 & 64 & 2 & 3 & & & \\
+  256 & 4 & 1024 & 64 & 16.777.216 & 8 & 2 & & & \\
+  \bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}
+  \item[(a)] ¿Qué números de la fila son potencias de 2? ¿Cuáles son sus exponentes?
+  \item[(b)] ¿Cómo sale el exponente de $x\cdot y$ (32), de $x/y$ (0,5) y de $x^3$ (64) a partir de los de $x$ (4) e $y$ (8)?
+  \item[(c)] ¿Se repite en la segunda fila (256 y 4)?
+  \item[(d)] ¿Podemos expresar $\log(x\cdot y)$, $\log(x/y)$ y $\log(x^k)$ con $\log_b x$ y $\log_b y$? Escribe las fórmulas.
+  \item[(e)] \emph{(opcional)} ¿Y con la suma: $\log_2(4+4) = \log_2 4 + \log_2 4$?
+\end{enumerate}
+
+\section*{T3 · ¿Qué relación hay entre $\log_2 a$ y $\log_{10} a$?}
+Algunas calculadoras solo dan $\log$ y $\ln$: los logaritmos en base 10 y en base $e$
+(el neperiano). Es común dar los números solo en una de esas bases: ¿cómo calculamos el
+logaritmo en \emph{otra} base? Mira la tabla (con huecos):
+\begin{center}
+\small
+\begin{tabular}{c|c|c}
+  \toprule
+  $a$ & $\log_2 a$ & $\log_{10} a$ \\
+  \midrule
+       & 1,00  & \\
+  8    & 3,00  & \\
+  10   & 3,32  & 1,00 \\
+  0,50 & $-1{,}00$ & $-0{,}30$ \\
+  \bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}
+  \item Calcula con la calculadora el $\log_{10}$ de la primera fila.
+  \item Observa los valores para $a=2$, $a=10$ y $a=0{,}5$: ¿qué relación hay entre
+        $\log_2 a$ y $\log_{10} a$? Úsala para calcular la segunda fila y explicarla.
+  \item Sabiendo que $\log_{10}(e) = 0{,}4343$, calcula $\ln 2$. Compruébalo con la
+        calculadora (tecla \texttt{ln}) y describe el resultado.
+\end{enumerate}
+
+\end{document}

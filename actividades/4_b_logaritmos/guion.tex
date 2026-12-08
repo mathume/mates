@@ -1,0 +1,219 @@
+% guion.tex — Notas del guion (documento sencillo para tomar apuntes)
+% Compilar con:  pdflatex guion.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\title{Guion — Introducción al logaritmo (4.º ESO, Matemáticas B)}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Entrega (qué hay en esta carpeta)}
+\begin{itemize}
+  \item \texttt{introduccion\_al\_logaritmo.pdf} / \texttt{.tex} — \textbf{docente}:
+        documento de las dos sesiones (sesión 1: guion del docente + tareas del alumnado;
+        sesión 2: instrucciones del alumnado en equipos con GeoGebra), con anexos de
+        gráficos (Anexo A) y tablas (Anexo B). Figuras en \texttt{assets/}.
+  \item \texttt{Informe\_actividad\_TIC\_logaritmos.pdf} / \texttt{informe\_actividad\_TIC.tex}
+        — \textbf{docente}: informe para José Luis (8 apartados + mapeo con la rúbrica).
+  \item \texttt{Actividad TIC.pdf} — enunciado de la tarea (José Luis González Fernández).
+  \item \texttt{guion.tex} — este archivo: notas, ideas e inspiración.
+  \item \texttt{fichas/} — \textbf{alumnado}: \texttt{ficha\_sesion1.tex/.pdf} (sesión 1) y
+        \texttt{ficha\_sesion2.tex/.pdf} (sesión 2, autocontenida), con sus figuras.
+\end{itemize}
+
+\section{Inspiración y atribución (licencia)}
+Nos inspiramos en: \textbf{Martín Sánchez, S., «Descubriendo los logaritmos»}, Procomun
+(INTEC), recurso ODE \texttt{es\_2025012412\_9011112},
+\url{https://procomun.intef.es/ode/view/es_2025012412_9011112} — licencia \textbf{CC BY-SA 4.0}.
+
+La carpeta \texttt{desarrollo\_html/} (ya borrada) era una descarga de ese recurso
+eXeLearning. Contenía: intro con 4 tareas y podcast como producto final; relación
+potencias-logaritmo; historia (Napier 1614, Bürgi 1618, Briggs base 10, regla de cálculo
+hasta Apolo); propiedades; ecuaciones logarítmicas; Tarea 1 (tabla de 16 potencias de 2,
+cálculos mentales); Tarea 2 GeoGebra (problemas de escala); Tarea 3 práctica individual;
+Tarea 4 terremotos Richter; rúbrica 4$\times$4; guía didáctica; padlet; créditos CC BY-SA 4.0.
+
+\textbf{Qué usamos de él:} (1) la tarea GeoGebra de cambio de escala de ejes (→ gráficos
+lineal vs log del caso de la sesión 2); (2) la tabla de potencias de 2 (→ fase 3 de la sesión
+1); (3) la estructura historia $\to$ definición $\to$ propiedades (fases 4--6); (4) la
+rúbrica 4$\times$4 (→ apartado 7 del informe).
+
+Nuestros documentos se comparten con la misma licencia \textbf{CC BY-SA 4.0}.
+
+\section{Apuntes e ideas — Sesión 1 (55 min, papel y pizarra)}
+\textbf{Supuesto:} conocen $b^x$ y las propiedades del exponente; aun así, los primeros
+5 min se repasan en la pizarra y se dejan escritos:
+$2^3\cdot2^2=2^5$ ($b^{x+y}=b^x b^y$); \ $2^{-3}=(1/2)^3$ ($b^{-x}=(1/b)^x$);
+$(2^3)^2=2^6$ ($(b^x)^y=b^{xy}$).
+
+Fases (min): 0 repaso 5 · 1 cálculos mentales base 10 (Tabla 4, ej. 1--5) 10 · 2 puesta en
+común (multiplicar = sumar exponentes, dividir = restar) 4 · 3 tabla de potencias de 2
+(512$\cdot$2048, 1024/4, $2^{20}/2^8$\ldots) 7 · 4 nota histórica (Napier, regla de cálculo)
+3 · 5 definición $\log_b a=x \iff b^x=a$ (ej. 6--7) 9 · 6 propiedades vía Tabla 2 9 ·
+7 cambio de base vía Tabla 3 8. \textbf{Total: 55.}
+
+\begin{itemize}
+  \item \textbf{Motivación = el truco de cálculo, no el C-14}: «multiplicar números grandes
+        se reducía a sumar en una tabla; de ahí vienen los logaritmos». El C-14 queda solo
+        para la sesión 2.
+  \item Los cálculos mentales en base 10 van \emph{antes} de la tabla de 2. En la fase 3 los
+        alumnos \textbf{apuntan el algoritmo} (1. cada número como $2^k$ con la tabla; 2.
+        sumar/restar exponentes; 3. leer el resultado) — recogido en
+        \texttt{fichas/ficha\_sesion1.tex}.
+  \item \textbf{Historia (3 min) antes de la definición}: Napier 1614, Briggs, regla de
+        cálculo hasta Apolo; hoy, donde hay que deshacer una exponencial (C-14, pH, Richter).
+  \item \textbf{Definición:} $2^x=32 \Rightarrow x=5$; $2^x=1/8 \Rightarrow x=-3$; $2^x=3$ no
+        está en la tabla y necesita nombre.
+  \item \textbf{Propiedades (fase 6), descubrimiento con preguntas guía} (Tabla 2):
+        (a) ¿qué números son potencias de 2 y cuáles sus exponentes?; (b) ¿cómo sale el
+        exponente de $x\cdot y$, $x/y$, $x^3$ de los de $x$ e $y$?; (c) ¿se repite en la
+        segunda fila?; (d) ¿$\log_2(4+4)=\log_2 4+\log_2 4$? (no: $3\neq4$); (e) escribe las
+        tres propiedades. Frase resumen: \emph{productos $\to$ sumas, cocientes $\to$ restas,
+        potencias $\to$ productos}.
+  \item \textbf{Cambio de base (fase 7), también descubrimiento} (Tabla 3, con las filas
+        $a=2$ y $a=10$ de pista): (a) ¿la última columna da siempre lo mismo? ¿de qué no
+        depende?; (b) en $a=10$ da directamente $\log_2 10$; ¿qué relación hay con
+        $\log_{10}2$? (inversos); (c) despeja $\log_2 a=\log_{10}a/\log_{10}2$; (d) comprueba
+        con la calculadora; (e) generaliza y calcula $\log_3 50$. Se da ya en la sesión 1
+        porque la sesión 2 lo necesita para el C-14.
+  \item \textbf{Sin tarea para casa.}
+\end{itemize}
+
+\section{Apuntes e ideas — Sesión 2 (55 min, aula TIC): el caso de las reliquias}
+Pasos (min): 0 arranque 5 · 1 caso I: leer los 3 informes y calcular las 8 edades con
+\texttt{=5730*log(A2/13.6)/log(0.5)} 18 · 2 caso II: reproducir el gráfico del periodista
+(lineal, eje completo) 10 · 3 caso III: mejorarlo (escala log y/o zoom) 12 · 4 conclusión +
+entrega (3 capturas) 10. \textbf{Total: 55.} Capturas: C1 edades · C2 lineal · C3 log.
+
+\subsection{El caso}
+Monasterio de Santa Brígida (X, $\sim$1000 a); en la cripta, unas \textbf{reliquias} con un
+paño que el laboratorio mide en \textbf{11,80 dpm/g} — cerca de la edad más antigua
+atestiguada del monasterio ($\sim$1100 a), no del poblado del Turó (Y, 40 km, $\sim$1500 a).
+¿Del monasterio, traídas de Y, o falsas? El ataúd mide 14,2 dpm/g.
+
+\textbf{Diseño de los datos:} los informes dan la actividad medida $d$ (en dpm/g; estándar
+moderno 13,6 dpm/g = 100\,\%), no el porcentaje. X e Y están a solo 500 años, con hallazgos
+$\pm$100 años dentro de cada uno: los porcentajes quedan juntos ($\approx$ 82--90\,\%) y solo
+calculando edades con logaritmos se distinguen. Modelo: $d=13{,}6\cdot(1/2)^{t/5730}$;
+despajando: $t=5730\cdot\log(d/13{,}6)/\log(0{,}5)$.
+
+Informes ($d$ en dpm/g): X = pergamino 12,20, viga 12,05, comida 11,91. Y = fauna 11,48,
+carbón 11,34, sepultura 11,21. Polémico = paño 11,80, ataúd 14,2.
+
+\textbf{Motivación del gráfico (correo del periodista):} pasó los datos a un gráfico lineal
+y «apenas se perciben las distancias» (panel izquierdo de \texttt{fig\_caso\_grafico.png}). Los
+alumnos lo reproducen, escriben por qué no vale y luego lo mejoran probando escala log del
+eje, transformación con \texttt{log} (\texttt{C2 = =log(A2/13.6)}, \texttt{ListaDePuntos},
+\texttt{AjusteLineal}) y zoom 0--2000 a.
+
+\textbf{Solucionario} ($t=5730\cdot\log_{10}(d/13{,}6)/\log_{10}(0{,}5)$):
+\begin{itemize}
+  \item X: 12,20 $\to$ $\sim$898 a; 12,05 $\to$ $\sim$1000 a; 11,91 $\to$ $\sim$1097 a.
+  \item Y: 11,48 $\to$ $\sim$1401 a; 11,34 $\to$ $\sim$1502 a; 11,21 $\to$ $\sim$1598 a.
+  \item \textbf{Paño: 11,80 $\to$ $\sim$1174 a} — con la fase más antigua del monasterio, no
+        con Y ni falsa. \textbf{Consecuencia: el monasterio es más antiguo de lo documentado.}
+  \item Tela moderna: $d\approx 13{,}6$ (o $>$ 13,6 si post-1950, pulso de bomba).
+  \item \textbf{Ataúd: 14,2 $\to$ edad negativa ($\sim -357$ a)} $\to$ moderna (post-1950), el
+        único «fake».
+  \item En la gráfica (3 paneles): lineal con eje completo = curva doblada y puntos
+        apelotonados; log = recta con vidas medias equiespaciadas; zoom log 0--2000 a = se ve
+        la reliquia ($\sim$1174 a) con X, no con Y.
+\end{itemize}
+
+\section{Ejercicios usados (antigua Hoja de problemas 1)}
+El «puente» en base 10 (ej. 1--5) y los primeros logaritmos (ej. 6--7), en el Anexo B (Tabla 4)
+de \texttt{introduccion\_al\_logaritmo.pdf}. Los de C-14 quedan dentro del caso (sesión 2).
+
+\section{Notas sueltas (dudas resueltas)}
+\begin{itemize}
+  \item \textbf{¿De dónde sale el 100\,\%?} Referencia = atmósfera de hoy; en el laboratorio,
+        estándar moderno 13,6 dpm/g. Árbol vivo en equilibrio; al morir, interior $m\cdot f_0$.
+  \item \textbf{$(t,\log(d/13{,}6))$ no es una parametrización}: $t$ sigue siendo la variable;
+        se compone $d$ con $\log$. Sale $g(t)=\frac{t}{5730}\log(1/2)$: recta de pendiente
+        $\log_{10}(0{,}5)/5730\approx -5{,}25\cdot10^{-5}$.
+  \item \textbf{¿Por qué C da 0, $-$0,3, $-$0,6, $-$0,9 en vidas medias?} $C=\log_{10}(d/13{,}6)$
+        y $\log_{10}(1/2)\approx-0{,}301$: cada vida media resta 0,301 en log.
+  \item \textbf{¿Por qué C-14 para logaritmos?} La fórmula es exponencial de base 1/2:
+        $d=13{,}6(1/2)^{t/5730}$. La pregunta real es la inversa (dado $d$, ¿qué $t$?), y
+        deshacer una exponencial es el logaritmo: $t=5730\log(d/13{,}6)/\log(1/2)$, un cambio
+        de base a 1/2.
+  \item \textbf{Escala log del eje $\equiv$ transformar con $\log$:} ver $(t,\log d)$ en ejes
+        lineales = ver $(t,d)$ con el eje Y en log. GeoGebra 2D a veces no permite eje log;
+        transformar siempre se puede.
+  \item \textbf{Hoja de cálculo:} columnas adyacentes pintan solas; para no adyacentes,
+        \texttt{=ListaDePuntos(B2:B9; A2:A9)}. Los comandos usan separador \texttt{;}.
+  \item \textbf{La historia va antes de la definición}, tras el truco de la tabla: «de ahí
+        vienen los logaritmos».
+\end{itemize}
+
+\section{Apuntes de repaso}
+
+Sesión 1
+\begin{itemize}
+
+\item en la pizarra el docente $2^3 = 8, 2^2 = 4$, luego la pregunta "¿Qué propiedad?"
+\subitem Los ejemplos son $2^5 = 2^{3+2} = 2^3 \cdot 2^2 = 8 \cdot 4 = 32$ con la propiedad $b^{x+y} = b^x \cdot b^y$.
+\subitem $2^{-3} = (1/2)^3$ con la propiedad $b^{-x} = (1/b)^x$.
+\subitem $2^6 = (2^3)^2$ con la propiedad $(b^x)^y = b^{xy}$.
+\item ahora reparte las fichas, la primera tarea T1 de la ficha actual la omitimos
+ porque no está bien motivada, en cambio la segunda lidera con la tabla y luego dos subtareas
+ (1) Calcula sin calculadora: ... (2) Apunta el algoritmo: ¿qué pasos hay que seguir?
+ El título debería indicar "sin calculadora". Y los ejemplos serían $512 \cdot 2048$, $1024/4$, $512^2$.
+\item El docente pregunta qué tal, si alguien no ha podido solucionarlo y pide ayuda a los que supieran
+Luego pregunta cómo se hace y apunta: "multiplicar números = sumar exponentes, dividir = restar exponentes, potencias = multiplicar exponentes".
+Luego pone la definición en la pizarra: este exponente se llama logaritmo: $\log_b a = x \iff b^x = a$.
+Como ejemplo $\log_2 32 = 5$ porque $2^5 = 32$.
+Luego también "Y lo que habéis visto antes: $\log_b(a_1 + a_2) = \log_b a_1 + \log_b a_2$ y $\log_b(a_1 - a_2) = \log_b a_1 - \log_b a_2$".
+\item Ahora el profesor cuenta brevemente la historia de Napier, Briggs y la regla de cálculo. (debe estar bien escrita en los apuntes del docente, lo mejor sería un ejemplo un cálculo de astronomía real con indicación de error tolerable y real)
+\item Ahora vamos a ver qué propiedades tienen los logaritmos: tarea "Las pripiedades, descubiertos" - lidera con "¿Hay algún patrón?"
+La pregunta (d) debe ir al final y salir como (opcional) y la (e) debe preguntar podemos expresar estas expresiones con
+$\log_b(x), \log_b(y)$?
+\item seguimos con la ficha y la tarea "Cambio de base" pero la llamamos "¿Qué relación hay entre $\log_2 a$ y $\log_{10} a$?"
+Algunas calculadoras solo dan $\log$ y $\ln$ que son los logaritmos en base $10$ y $e$ (llamado logaritmo neperiano).
+Es común solo dar números en una de esas bases, ¿Cómo podemos calcular de ahí el logaritmo de otra base?
+Presentamos la tabla, 
+a     Log 2 Log 10
+      1,00	
+      8,00  3,00	
+10,00 3,32  1,00
+0,50  -1,00 -0,30
+
+Tarea 1: pedimos calulen Log 10 para la primera fila
+Tarea 2: observen los valores para a = 2, a = 10, a = 0,5 y vean que relación hay entre Log 2 y Log 10; calculen la segunda fila con eso
+Tarea 3: Sabiendo que $\log_10 (e) = 0,4343$ calculen $\ln(2)$ comprueben con la calculadora (la tecla) y describan los resultados.
+
+El profesor resume en la pizarra las propiedades de cálculo con logaritmos y el cambio de base en la pizarra,
+al lado de la definicón del algoritmo y las propiedades de los exponentes.
+
+
+\end{itemize}
+
+Sesión 2
+\begin{itemize}
+\item Se reparte la ficha, se da tiempo para leer "El caso" y se pregunta si alguien tiene dudas
+\subitem el texto del caso debe mencionar también el ataúd, entiendo que es donde se encuentra el paño con los huesos, la cuestión es si el paño hace falta si los huesos no se pueden medir directamente.
+\subitem el caso debe explicar con un gráfico y en palabras el decaemiento de la radioactividad y la relación con el logaritmo, para que los alumnos puedan entenderlo sin necesidad de leer la historia de Napier.
+esta parte que explica el modelo, debe acompañarse con un gráfico esquemático "100% de radioactividad cuando 13,6 dpm/g, 50% cuando 6,8 dpm/g, 25% cuando 3,4 dpm/g, 12,5% cuando 1,7 dpm/g" y una explicación de que el logaritmo es la función inversa de la exponencial y que nos permite calcular el tiempo transcurrido a partir de la radioactividad medida."
+\subitem el objeto "sepultura" debe ser "sepultura, restos humanos"
+\subitem después de la explicación del caso y del decaimiento debe venir directamente las tareas lo del correo del periodista después de hacer las tareas
+\subitem podría valer la pena pedirles que apunten la fórmula con la que han creado la hoja de cálculo y qué logaritmo han escogido y por qué
+\subitem hay que escoger 13,1 para el ataúd para evitar confusión con el estándar dpm/g, se puede dejar una nota al final para las mentes curiosas (o una tarea extra para los rápidos)
+\subitem debemos añadir una muestra contaminada que data como 10 años atrás
+\item la pregunta del periodista debe tener solo el gráfico sin ESCALA LOG, debemos explicarles a los alumnos que pueden hacer una transformación del eje; que prueben con diferentes funciones y que decidan
+y razonen cuál escogerían
+\subitem en esta tarea se les puede dar pistas de cómo pintarlo a los alumnos: elegir valores y "Lista" o "ListaPuntos", luego podemos asignar a un punto un texto con "Texto(etiqueta, punto)"
+\subitem la tarea se va a reducir a "proporcionamos un gráfico al periodista con todos los datos y etiquetas" y pistas como "como es una exponencial es posible que los datos no se vean bien"
+"se puede transformar el eje al sustituir el x del eje por otro valor, prueba" tendrás que adaptar tu lista de puntos también, "para separar el texto de la curva puedes prefijar con espacios $"    " + Texto(...)$
+se han añadido gráficos no para la ficha pero para el informe y la introducción \texttt{el\_caso\_...} con la descripción de su contenido en el filename. Añádelos como referencia de cómo podría ser una solución
+
+\end{itemize}
+\end{document}
