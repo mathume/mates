@@ -1,0 +1,321 @@
+% introduccion_al_logaritmo.tex — Introducción al logaritmo (trabajo final)
+% Para compilar:  pdflatex introduccion_al_logaritmo.tex  (dos veces, por el índice)
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{mathptmx}                 % Times New Roman (APA 7)
+\usepackage[margin=2.54cm,headheight=16pt]{geometry}  % márgenes de 1 pulgada (APA 7)
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{setspace}
+\PassOptionsToPackage{hyphens}{url}    % las URL largas pueden partirse
+\usepackage[hidelinks,bookmarks=true]{hyperref}
+\usepackage{pdfpages}
+
+\doublespacing                        % interlineado doble (APA 7)
+\setlength{\parindent}{1.27cm}        % sangría de primera línea de 0.5" (APA 7)
+\emergencystretch=3em                 % evita que las URL desborden la margen
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\MakeUppercase{Introducción al logaritmo}}  % running head (APA 7)
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+% APA 7: nivel 1 centrado y en negrita; nivel 2 a la izquierda en negrita
+\titleformat{\section}{\Large\bfseries\centering}{}{0pt}{}
+\titlespacing{\section}{0pt}{14pt}{6pt}
+\titleformat{\subsection}{\large\bfseries}{}{0pt}{}
+
+% sangría francesa para las referencias (APA 7)
+\newenvironment{refsapa}{\begin{list}{}{\setlength{\leftmargin}{1.27cm}\setlength{\itemindent}{-1.27cm}}}{\end{list}}
+
+\begin{document}
+
+% ================= PORTADA =================
+\begin{titlepage}
+\thispagestyle{fancy}
+\centering
+\vspace*{2.5cm}
+{\Large\bfseries Introducción al logaritmo}\\[1.5cm]
+Sebastian Mitterle\\
+sebastian.mitterle1@alu.uclm.es\\[1cm]
+Departamento de Educación, Universidad de Castilla-La Mancha\\[1cm]
+\textbf{Bases, Fundamentos y Aplicación del Currículo de las Matemáticas}\\
+Docente: Gema García Valentín\\[1cm]
+Curso 2026/2027\\[1.5cm]
+\includegraphics[width=0.42\textwidth]{assets/fig_caso.png}
+\end{titlepage}
+
+% ================= ÍNDICE =================
+\newpage
+\tableofcontents
+\newpage
+
+% ================= 1. INTRODUCCIÓN =================
+\section{Introducción}
+He elegido el logaritmo porque el logaritmo surgió en una tarea para otra asignatura del máster. Me pareció un tema interesante, también porque no me acordaba bien y así me sirvió para repasar. La propuesta son
+\textbf{dos sesiones de 55 minutos}: en la primera el alumnado \textbf{descubre el
+logaritmo y sus propiedades} (con una breve nota histórica); en la segunda realiza una
+\textbf{tarea TIC con GeoGebra para aplicar ese conocimiento}: Debe ayudar a aclarar un caso de
+datación de unas reliquias con la datación C-14.
+El caso sirve también de motivación para la introducción de la sesión 1.\footnote{Me he
+orientado por el recurso de Martín Sánchez (2025), \emph{Descubriendo los logaritmos}
+(Procomun, INTEF; v. Referencias): de él he tomado la tarea de ajustar el gráfico en
+GeoGebra, la idea de introducir primero las propiedades del logaritmo en la sesión 1 para
+trabajarlas en la sesión 2 y parte de la nota histórica (la referencia a las misiones Apolo
+de la NASA). El caso del C-14 y el resto de contenidos son elaboración propia.}
+
+% ================= 2. NIVEL, CURSO Y CURRÍCULO =================
+\section{Nivel, curso y currículo}
+Etapa y Curso: \textbf{4.\textordfeminine{} ESO, Matemáticas B}.
+Se supone que el alumnado ya conoce las potencias $b^x$ y sus propiedades.
+
+Saberes básicos del currículo (Decreto 82/2022, de 14 de julio, Matemáticas B de cuarto
+curso) en los que se apoya la propuesta:
+\begin{itemize}
+  \item \emph{Sentido numérico — sentido de las operaciones:} «Potencias, raíces y
+        logaritmos: comprensión y utilización de sus relaciones para simplificar y resolver
+        problemas».
+  \item \emph{Sentido algebraico — relaciones y funciones:} identificación y comparación de
+        modos de representación (tablas, gráficas, expresiones algebraicas) y representación
+        e interpretación de funciones.
+  \item \emph{Competencia específica (socioafectiva):} trabajo en equipo heterogéneo con reparto de roles.
+\end{itemize}
+
+Se espera que el alumnado aprenda
+\begin{itemize}
+  \item a manejar la notación logarítmica,
+  \item a deducir y usar las propiedades del logaritmo y el cambio de base,
+  \item a aplicarlos en la datación con C-14, y
+  \item a leer y mejorar gráficas con GeoGebra (eje lineal frente a logarítmico).
+\end{itemize}
+
+% ================= 3. DESARROLLO Y TEMPORALIZACIÓN =================
+\section{Desarrollo y temporalización}
+
+\subsection{Sesión 1: Descubrir el logaritmo y sus propiedades}
+
+\begin{center}
+\textbf{Tabla 1}\\
+\emph{Desarrollo y temporalización de la sesión 1}\\[4pt]
+\small
+\begin{tabular}{|p{7.2cm}|c|p{4.6cm}|}
+  \hline
+  \textbf{¿Qué ocurre?} & \textbf{Tiempo est.} & \textbf{¿Quién?} \\ \hline
+  \hline
+  Se presenta brevemente el caso de la sesión 2 (las reliquias, datación
+  C-14), dice que para eso hará falta un tema nuevo (el logaritmo) y repasa en pizarra las
+  tres propiedades del exponente & 8 min & Docente \\ \hline
+  Tarea 1 (\hyperref[anexo:ficha1]{Anexo B, ficha 1}): tabla de potencias de 2 sin calculadora (512$\cdot$2048, 1024/4, $512^2$) y
+  apuntar el algoritmo; las hojas se entregan antes del resumen en pizarra & 12 min & Parejas \\ \hline
+  Nota histórica del docente (texto ampliado en el Anexo A) & 3 min & Docente \\ \hline
+  Tareas 2 y 3: propiedades del logaritmo y cambio de base, descubiertas como patrones en
+  tablas con huecos & 24 min & Parejas \\ \hline
+  Resumen en clase entre todos: definición, reglas, propiedades y cambio de base en la
+  pizarra. Asignación de grupos. & 8 min & Todos \\ \hline
+  \hline
+\end{tabular}
+\end{center}
+
+\textbf{Qué observa/experimenta el alumnado y cómo guía el docente:}
+\begin{itemize}
+  \item En la Tarea 1 el alumno experimenta que multiplicar o dividir números grandes se reduce a
+        sumar o restar exponentes con la tabla; el docente no da el algoritmo, solo pregunta
+        «¿cómo lo has hecho?» y recoge los algoritmos escritos por las parejas.
+  \item En las Tareas 2 y 3 el alumno descubre las propiedades del logaritmo como patrones en las tablas; el
+        docente anota en la pizarra las propiedades que deberían haber encontrado: la definición
+        $\log_b a = x \iff b^x = a$, las reglas (multiplicar = sumar exponentes, dividir =
+        restar, potencias = multiplicar) y, al final, las propiedades del logaritmo y la
+        fórmula de cambio de base $\log_b a = \frac{\log_c a}{\log_c b}$.
+\end{itemize}
+
+Al final de esta sesión (o al principio de la sesión 2) el docente compone los
+\textbf{grupos cooperativos heterogéneos} con roles: organización del tiempo, creación del
+portafolio y revisión de resultados. Durante la sesión, el docente llevará un
+\textbf{registro informal de observaciones} para usarlo en las rúbricas (Tablas 3 y 4) y en el
+saber básico socioafectivo (trabajo en equipo, CE 10).
+
+\begin{center}
+\textbf{Tabla 3}\\
+\emph{Rúbrica de evaluación de la sesión 1}\\[4pt]
+\small
+\begin{tabular}{|p{4.6cm}|p{2.6cm}|p{2.6cm}|p{2.6cm}|}
+  \hline
+  \textbf{Indicador} & \textbf{0 puntos} & \textbf{1 punto} & \textbf{2 puntos} \\ \hline
+  \hline
+  Desarrollo del algoritmo de la tabla & No lo desarrolla & Algoritmo incompleto & Algoritmo claro y justificado \\ \hline
+  Participación en las Tareas 2 y 3 & No participa & Participa en las tareas & --- \\ \hline
+  Notación logarítmica & No la usa & La usa con errores & Correcta y explica la definición \\ \hline
+  Propiedades y cambio de base & No llega & No llega, pero desarrolla parte de las tareas (rellenar las tablas) & Llega a propiedades y cambio de base y los expresa \\ \hline
+  \hline
+\end{tabular}
+\end{center}
+
+\subsection{Sesión 2: Aplicar a problema arqueológico (TIC)}
+
+\begin{center}
+\textbf{Tabla 2}\\
+\emph{Desarrollo y temporalización de la sesión 2}\\[4pt]
+\small
+\begin{tabular}{|p{7.2cm}|c|p{4.6cm}|}
+  \hline
+  \textbf{¿Qué ocurre?} & \textbf{Tiempo est.} & \textbf{¿Quién?} \\ \hline
+  \hline
+  Abrir GeoGebra, organizar el grupo con sus roles y leer «El caso» del
+  \hyperref[anexo:ficha2]{Anexo B, ficha 2} (dudas) & 10 min & Grupos \\ \hline
+  1) Averiguar de dónde provienen las reliquias: leer los informes, calcular las edades
+  en la hoja de cálculo (apuntando la fórmula usada y el logaritmo elegido) & 22 min & Grupos \\ \hline
+  2) Proporcionar un gráfico al periodista: reproducir su gráfico lineal y mejorarlo
+  (transformación del eje razonada, con etiquetas) & 13 min & Grupos \\ \hline
+  Conclusión del caso y entrega del portafolio & 10 min & Grupos \\ \hline
+  \hline
+\end{tabular}
+\end{center}
+
+\textbf{Qué observa/experimenta el alumnado y cómo guía el docente:} Para determinar la edad, los alumnos tienen que aplicar el logaritmo para calcular las
+edades con la fórmula $t = 5730\cdot\frac{\log(d/13{,}6)}{\log(0{,}5)}$ en la hoja de cálculo y decidir la edad de la reliquia y así escribir una conclusión.
+ Luego construye un gráfico e intenta encontrar un gráfico donde se vean mejor. Tiene pistas para experimentar transformaciones de los ejes; no están obligados a llegar a escala logarítmica pero sí deberían entregar un gráfico legible. El profesor aquí tiene que hacer especial hincapié observar para echar una mano y ayudar con pistas, por ejemplo, preguntando
+«¿qué habéis probado? ¿por qué habéis elegido esta transformación?».
+
+\textbf{Entrega:} un \textbf{portafolio informal del grupo} con las 3 capturas de pantalla
+y, debajo de cada una, una frase con lo que se ha visto y por qué pasa, más la conclusión
+escrita del caso. Antes de la entrega, el rol de \emph{revisión} autoevalúa al grupo con la
+rúbrica incluida en la ficha 2 y entrega la rúbrica rellena junto con el portafolio. Según los portafolios recibidos, el profesor decide si conviene
+profundizar más sobre la escala logarítmica en la clase posterior; los portafolios sirven
+para preparar esa clase de revisión.
+
+\begin{center}
+\textbf{Tabla 4}\\
+\emph{Rúbrica de evaluación del portafolio (sesión 2)}\\[4pt]
+\small
+\begin{tabular}{|p{4.6cm}|p{2.6cm}|p{2.6cm}|p{2.6cm}|}
+  \hline
+  \textbf{Indicador} & \textbf{0 puntos} & \textbf{1 punto} & \textbf{2 puntos} \\ \hline
+  \hline
+  Participación en el grupo & No participa & Participa activamente en la solución de las tareas & --- \\ \hline
+  Cálculo de las edades en la hoja de cálculo & Menos de la mitad calculadas o sin apuntar la fórmula & La mitad bien, o todas pero con la fórmula mal apuntada & Todas bien calculadas y bien apuntada la fórmula \\ \hline
+  Resolución del caso: reliquia, ataúd y muestras contaminadas & No concluye & Conclusión parcial & Conclusión correcta con datos y consecuencias \\ \hline
+  Gráfico lineal del periodista reproducido y problema explicado & No lo reproduce & Lo reproduce sin explicar el problema & Lo reproduce y explica por qué no se distinguen los hallazgos \\ \hline
+  Gráfico mejorado para el periodista y portafolio entregado & Sin mejorar o sin entregar & Mejora sin razonar, o portafolio incompleto & Mejora razonada, con etiquetas y portafolio completo \\ \hline
+  \hline
+\end{tabular}
+\end{center}
+
+% ================= 4. ADAPTACIÓN =================
+\section{Adaptación al alumnado}
+Grupo previsto: 4.\textordfeminine{} ESO, unos 25--30 alumnos.
+Describo aquí brevemente dos adaptaciones posibles a alumnado ACNEAE como ejemplos. En la prática colaboraría con el orientador para determinar qué otras adaptaciones serían recomendables.
+\begin{itemize}
+  \item \textbf{Atención y organización (p. ej., TDAH):} Un alumno con
+        dificultades de atención y organización se beneficia de una estructura externa y
+        previsible ---pasos acotados en el tiempo, roles explícitos y lo esencial siempre
+        visible--- que reduce la carga de planificar y organizar por su cuenta y le ayuda a
+        sostener la atención en la tarea.
+
+Por eso las fichas son autocontenidas y
+        dividen el trabajo en pasos con tiempo acotado; en la sesión 2 cada grupo tiene
+        roles claros (tiempo, portafolio, revisión); en la sesión 1 lo esencial queda
+        escrito en la pizarra durante toda la clase. 
+  \item \textbf{Tareas extra (ampliación para casos de AACC):}
+        \begin{itemize}
+          \item \emph{Sesión 1:} en tiempos de Napier las observaciones astronómicas tenían
+                un error relativo de $\sim 10^{-4}$. Si los logaritmos se redondean a $k$
+                decimales, el error relativo al multiplicar dos valores sale del orden de
+                $\ln(10)\cdot 10^{-k}\approx 2{,}3\cdot 10^{-k}$. ¿Cuántos decimales harían
+                falta para que el error del producto quede por debajo del error observacional?
+                (Napier publicó sus tablas con 7 decimales).
+          \item \emph{Sesión 2:} que dibujen en GeoGebra una exponencial $y=b^x$ y su inversa
+                $y=\log_b x$ y las describan: ¿tienen asíntotas? (la exponencial, la horizontal
+                $y=0$; la logarítmica, la vertical $x=0$); ¿hay simetría? (son simétricas
+                respecto a la recta $y=x$). Y que anoten ejemplos donde la escala logarítmica
+                de un gráfico es más útil que la lineal (magnitud de terremotos, decibelios,
+                pH, datación C-14, datos con rangos muy grandes).
+        \end{itemize}
+\end{itemize}
+
+% ================= 5. REFLEXIÓN PERSONAL =================
+\section{Reflexión personal}
+
+Durante la elaboración de esta propuesta me he econtrado con diferente retos:
+
+\begin{itemize}
+\item Secuenciación: No era fácil decidir en qué momento mencionar la historia y si liderar con un problema o con partes de instrucción por el docente. He decidido por permitir que los alumnos aprovechen el tiempo para descubrir por sí solos los contenidos al máximo. Tengo curiosidad por comprobar cuántas pistas les hacen falta y mejorar el material.
+\item Anticipación: Para presentarles los retos como los he diseñado hacía falta anticipar en qué partes podrían necesitar ayuda. No puedo anticiparlo todo pero espero que al haber trabajado las fichas por mi cuenta he podido anticipar algo. Aquí también creo que la práctica ayudará.
+\item Temporalización: Aunque he intentado estimar el tiempo para las tareas, no me sorpendería que en realidad los tiempos podrían variar bastante.
+\item Elaboración del informe: He dedicado mucho tiempo a pensar en los detalles. Pero al final, ejecutar las fichas es una de las cosas  que más me han ayudado en la elaboración, por ejemplo, para decidir qué conocimientos tratar en qué orden y qué pistas dar.
+\item Agrupamientos: Durante el diseño he visto que cambiar de agrupamientos es lioso y he decidido que por eso es mejor solo haya un tipo de agrupamiento por sesión.
+\item El uso de la IAG en algunos casos es útil pero en otros no tanto: Cuando le pedía ayuda con el diseño de las actividades tendía a añadir demasiada información, aparentemente con el afán de facilitar la tarea lo más posible. Hay que tener un ojo en esto porque si no, los problemas quedan demasiado cerrados y restringen la investigación del alumno.
+\end{itemize}
+
+% ================= REFERENCIAS (APA 7) =================
+\section{Referencias}
+\begin{refsapa}
+\item Martín Sánchez, S. (2025). \emph{Descubriendo los logaritmos} [Recurso educativo digital]. Procomun (INTEF). \url{https://procomun.intef.es/ode/view/es_2025012412_9011112}
+\item Ministerio de Educación y Formación Profesional. (2022, 17 de enero). \emph{Real Decreto 82/2022, de 17 de enero, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria}. \emph{Boletín Oficial del Estado}, 164. \url{https://www.boe.es/eli/es/rd/2022/01/17/82}
+\end{refsapa}
+
+\emph{Nota de licencia:} este documento se comparte con licencia Creative Commons
+Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0); el recurso citado de Procomun
+se utiliza según su propia licencia CC BY-SA 4.0.
+
+% ================= ANEXOS =================
+\appendix
+
+\section{Anexo A --- Nota histórica (para la sesión 1)}
+
+John Napier publicó en 1614 las primeras tablas de logaritmos
+(\emph{Mirifici Logarithmorum Canonis Descriptio}) para simplificar los cálculos
+astronómicos y de navegación: multiplicar números grandes se reducía a sumar en la tabla
+(un ejemplo real: un cálculo astronómico cuyo error era tolerable). Henry Briggs estableció
+la base 10 (1617) y durante siglos la \textbf{regla de cálculo} — inventada por Gunter y
+perfeccionada por Oughtred — funcionó con logaritmos, hasta en las misiones Apolo. La tabla
+de potencias de 2 de la ficha 1 es precisamente leer la curva $y = 2^x$
+(Figura~\ref{fig:2x}): el exponente es el logaritmo.
+
+Hoy usamos los logaritmos allí donde hay que «deshacer» una exponencial: datación con C-14
+(sesión 2), pH, decibelios, escala Richter.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.55\textwidth]{assets/fig_2x.png}
+  \caption{La función $y=2^x$: la tabla de potencias de 2 es leer esta curva.}
+  \label{fig:2x}
+\end{figure}
+
+\section{Anexo B --- Fichas del alumnado}
+
+\phantomsection\label{anexo:ficha1}
+\includepdf[pages=-]{fichas/ficha_sesion1.pdf}
+\phantomsection\label{anexo:ficha2}
+\includepdf[pages=-]{fichas/ficha_sesion2.pdf}
+
+\section{Anexo C --- Pantallazos de soluciones (sesión 2)}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.75\textwidth]{assets/el_caso_hoja_de_calculo_solucion.png}
+  \caption{Solución real con GeoGebra: la hoja de cálculo con \texttt{t = 5730*(log(d)-log(13,6))/log(0,5)}.}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{assets/el_caso_grafico_apelmazado.png}
+  \caption{Solución real con GeoGebra: el gráfico lineal del periodista, con los puntos apelmazados.}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{assets/el_caso_grafico_legible.png}
+  \caption{Solución real con GeoGebra: la misma nube con zoom y etiquetas; ya se distinguen los grupos.}
+\end{figure}
+
+\end{document}
