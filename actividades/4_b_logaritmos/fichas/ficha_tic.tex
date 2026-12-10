@@ -16,6 +16,12 @@
   left=3mm, right=3mm, top=2mm, bottom=2mm,
   title={Pista}, fonttitle=\bfseries}
 
+% Caja "Preguntas que podrían ayudar" azul
+\newtcolorbox{ayuda}{
+  colback=blue!8, colframe=blue!50!black, boxrule=0.8pt, arc=1.5mm,
+  left=3mm, right=3mm, top=2mm, bottom=2mm,
+  title={Preguntas que podrían ayudar}, fonttitle=\bfseries}
+
 \pagestyle{empty}
 
 \begin{document}
@@ -25,26 +31,49 @@
   {\large Actividad TIC con GeoGebra · equipos de 2--3}
 \end{center}
 
-\textbf{Leed con calma antes de empezar} y preguntad las dudas.
+\section*{El trabajo de hoy}
+\begin{center}
+\small
+\begin{tabular}{|l|p{5.4cm}|p{5.4cm}|}
+  \hline
+  \textbf{Paso} & \textbf{Qué haréis} & \textbf{Qué se recoge} \\ \hline
+  1. El caso & Leer el caso y los informes del laboratorio; preguntar las dudas & --- \\ \hline
+  2. Las edades & Calcular las edades en la hoja de cálculo de GeoGebra & Captura 1 \\ \hline
+  3. El gráfico del periodista & Reproducir su gráfico y después mejorarlo & Capturas 2 y 3 \\ \hline
+  4. Conclusión & Escribir la conclusión del caso & Portafolio completo \\ \hline
+\end{tabular}
 
-El miembro del grupo con el rol de \emph{revisión} evalúa continuamente el trabajo del grupo
-con la rúbrica del final de esta ficha.
+\end{center}
 
-\section*{El caso}
-En el \textbf{monasterio de Santa Brígida} (yacimiento X) hay varias pruebas de que el
-edificio tiene unos 1000 años. Pero en la cripta aparecen unas \textbf{reliquias}: los
-\textbf{huesos de un santo local} dentro de un \textbf{ataúd de madera}, venerados desde
-antiguo. Se dice que son de \textbf{San Marcos}, el santo que —según la tradición— empezó la
-construcción del monasterio.
- Hay polémica en la prensa: ¿las reliquias son del monasterio, traídas de otro
-yacimiento, o falsas?
+Se recomienda usar la rúbrica al final de esta ficha a lo largo de la actividad.
 
-A 40 km está el \textbf{poblado del Turó} (yacimiento Y, unos 1500 años). ¿Podrían haberse movido de aquí al monasterio?
+
+\section*{El caso: leed con calma antes de empezar y preguntad las dudas}
+
+En el monasterio de Santa Brígida hay pruebas de que el edificio
+tiene unos 1000 años. Pero en la cripta aparecen unas reliquias: los
+huesos de un santo local dentro de un ataúd de madera, venerados desde
+antiguo. Se dice que son de San Marcos, el santo que —según la tradición— empezó la
+construcción del monasterio. Hay polémica en la prensa y la comunidad del monasterio no sabe
+qué responder: ¿las reliquias son del propio monasterio, traídas de otro sitio, o falsas?
+De la respuesta depende la historia del lugar: si son de San Marcos, el fundador
+descansa en su cripta; si vienen de otro sitio —o no son lo que parecen—, la tradición se
+resquebraja y habrá que reescribirla.
+
+A 40 km está el poblado del Turó (unos 1500 años). Allí se dice que San
+Marcos no empezó el monasterio, sino que fue el fundador del propio Turó, y que sus restos
+acabaron en Santa Brígida llevados de allí en algún momento. ¿Podrían haberse movido las
+reliquias del Turó al monasterio, o no es más que un rumor para atraer visitantes?
+
+Para zanjar la discusión se han tomado muestras de los hallazgos: el laboratorio ha medido
+su actividad de C-14 para determinar sus edades (los valores $d$ de la tabla de más abajo).
+Necesitamos ayuda para interpretarlos y publicar nuestras conclusiones en el periódico local.
 
 \begin{center}
   \includegraphics[width=0.95\textwidth]{../assets/fig_caso.png}
 \end{center}
 
+\newpage
 \textbf{El decaimiento del C-14:}
 
 Para determinar la edad de material orgánico un laboratorio determina la radioactividad relacionada con el isotopo de carbón C-14 de una muestra.
@@ -74,13 +103,13 @@ medido (en dpm/g, desintegraciones por minuto y por gramo).
   \toprule
   \textbf{Informe} & \textbf{Muestra} & \textbf{$d$ (dpm/g)} \\
   \midrule
-  1 — monasterio (X) & pergamino & 12,20 \\
-  1 — monasterio (X) & viga del altar & 12,05 \\
-  1 — monasterio (X) & restos de comida en una vasija & 11,91 \\
-  2 — poblado del Turó (Y) & fauna doméstica & 11,48 \\
-  2 — poblado del Turó (Y) & carbón de hogar & 11,34 \\
-  2 — poblado del Turó (Y) & sepultura, restos humanos & 11,21 \\
-  2 — poblado del Turó (Y) & suelo de la capa basal\textsuperscript{*} & 9,46 \\
+  1 — monasterio & pergamino & 12,20 \\
+  1 — monasterio & viga del altar & 12,05 \\
+  1 — monasterio & restos de comida en una vasija & 11,91 \\
+  2 — poblado del Turó & fauna doméstica & 11,48 \\
+  2 — poblado del Turó & carbón de hogar & 11,34 \\
+  2 — poblado del Turó & sepultura, restos humanos & 11,21 \\
+  2 — poblado del Turó & suelo de la capa basal\textsuperscript{*} & 9,46 \\
   3 — \emph{hallazgo polémico} (cripta) & huesos del santo & 11,80 \\
   3 — \emph{hallazgo polémico} (cripta) & fibra moderna adherida a los huesos\textsuperscript{**} & 13,58 \\
   3 — \emph{hallazgo polémico} (cripta) & ataúd de las reliquias & 13,1 \\
@@ -91,21 +120,20 @@ medido (en dpm/g, desintegraciones por minuto y por gramo).
 **Posible contaminación moderna (carbono reciente: fibras, raíces).
 \end{center}
 
-\section*{1) Averiguar de dónde provienen las reliquias \emph{(Captura 1)}}
+\section*{Actividad: Averiguar de dónde provienen las reliquias}
 El C-14 decae a la mitad cada 5730 años (vida media), así que la actividad sigue el modelo
-$d = 13{,}6\cdot(1/2)^{t/5730}$.
+$d = 13{,}6\cdot(1/2)^{t/5730}$. Para determinar la edad $t$ tenemos que despejar la variable.
+Luego, usad la Hoja de Cálculo de GeoGebra para determinar las edades y concluir cuál es la
+historia de las reliquias.
 
-\begin{pista}
-La pregunta es la inversa: ¿qué edad $t$ corresponde a un $d$ medido? Aplica logaritmos a
-los dos lados y despeja (necesitarás las propiedades del logaritmo para llegar a una
-expresión para $t = \ldots$).
-Usad la hoja de cálculo de GeoGebra para determinar las edades.
-\end{pista}
+A vuestra conclusión añadid una captura de pantalla a vuestro portafolio de la hoja de cálculo
+con las edades y la fórmula.
 
-\textbf{Preguntas:} ¿La reliquia es del monasterio? ¿Cómo explicas las diferencias de edades? ¿Cuadran todos?
-
-\textbf{Apunta:} la fórmula que has usado en la hoja de cálculo y qué logaritmo has elegido
-(\texttt{log}, \texttt{ln}, \texttt{Logaritmo(x;b)}) y por qué.
+\begin{ayuda}
+¿Qué edad correspondería a una muestra con $d = 13{,}6$? ¿Y con $d = 6{,}8$? ¿Coincide con la tabla del principio?\\
+¿Darían todas las bases del logaritmo el mismo resultado?\\
+¿Hay muestras que no cuadran con el modelo? ¿Por qué?
+\end{ayuda}
 
 \section*{El correo del periodista}
 Un periodista nos ha escrito: quiere publicar un artículo sobre el caso y ha pasado nuestros
@@ -116,45 +144,61 @@ ayuda para mejorarlo. Este es el gráfico que ha hecho:
   \includegraphics[width=0.9\textwidth]{../assets/fig_periodista.png}
 \end{center}
 
-\section*{2) Proporcionar un gráfico al periodista \emph{(Capturas 2 y 3)}}
-Primero reproducid su gráfico: ejes \textbf{lineales} con el eje completo (X: 0--14 dpm/g,
-Y: 0--20000 años; los puntos son (actividad $d$, edad $t$)).
+\section*{Actividad: Proporcionar un gráfico al periodista}
+\textbf{La tarea:} entregar al periodista \textbf{un gráfico mejor}, con todos los datos y sus
+etiquetas, donde los hallazgos se distingan bien. Para ello, primero \textbf{recread su
+gráfico} (ejes completos: X 0--14 dpm/g, Y 0--20000 años; los puntos son (actividad $d$, edad
+$t$)) y comprobad que en él apenas se perciben las distancias; después \textbf{modificadlo}
+hasta conseguir el gráfico mejorado.
 
-Para eso, reutilizad la hoja de cálculo. GeoGebra ofrece crear listas de puntos y listas con celdas seleccionadas (por ej. \texttt{ListaPuntos} = «Crear lista de puntos»). Para poner
-etiquetas a los puntos, GeoGebra tiene la función \texttt{Texto} (consultad su uso en la
-ayuda de GeoGebra).
-
-\textbf{Preguntas:} ¿se perciben las distancias? ¿se distinguen a ojo los dos yacimientos y la
-reliquia?
-
-Después, dadle al periodista \textbf{un gráfico mejor, con todos los datos y sus etiquetas,
-donde se vean bien diferenciados los años y las etiquetas de cada hallazgo}.
 \begin{pista}
-Como los datos siguen una exponencial, a lo mejor no se ven bien en lineal. Prueba a
-cambiar la escala sustituyendo la $x$ por otra expresión de $x$: p. ej. donde vaya la $x$
-escribid \texttt{log(x)} (probad también con \texttt{ln(x)}, la raíz cuadrada de $x$,
-\texttt{1/x}…) y \textbf{decidid y razonad qué expresión escogeríais}. 
-También podéis ajustar los ejes (zoom a 0--2000 años). Para separar el texto de la curva,
-prefijad la etiqueta con espacios.
+\textbf{Crear los puntos en GeoGebra:} reutilizad la hoja de cálculo. Con las celdas de las
+coordenadas seleccionadas, \texttt{ListaPuntos} («Crear lista de puntos») crea la lista en la
+vista algebraica y los puntos en la vista gráfica; con \texttt{Lista} creáis una lista con los
+valores de las celdas seleccionadas. Para etiquetar los puntos usad la función \texttt{Texto}
+(consultad su uso en la ayuda de GeoGebra). Recordad también \texttt{Secuencia(expresión,
+variable, inicio, fin)}, que genera una lista de valores a partir de una expresión.
 \end{pista}
 
-\textbf{Preguntas:} ¿qué ves ahora que no se veía con el anterior gráfico? 
+\textbf{Cambiar la escala de un eje} es cambiar lo que valen sus marcas: en un mapa, pasar de
+escala 1:100 a 1:1000 comprime los valores grandes y separa los pequeños. En un gráfico pasa
+lo mismo: si transformamos los valores de un eje, la forma de la nube de puntos cambia y hay
+distancias que se hacen visibles y otras que no. Fijaos en el gráfico del periodista: el eje X
+muestra valores mucho más pequeños que el de Y (en el dibujo, una unidad de X equivale a unas
+2500 de Y; una escala de $y = 2500x$), así que en horizontal apenas se distinguen los hallazgos.
+
+\begin{pista}
+\textbf{Cambiar la escala en GeoGebra:} en vez de mover los ejes a mano, transformad los propios
+datos: donde vaya la $x$, escribid otra expresión de $x$ — p. ej. \texttt{log(x)},
+\texttt{ln(x)}, la raíz cuadrada de $x$, \texttt{1/x}… — y probad con varias. También podéis
+ajustar los ejes (zoom a 0--2000 años). \textbf{Decidid y razonad qué expresión escogeréis}.
+Para separar el texto de la curva, prefijad la etiqueta con espacios.
+\end{pista}
+
+\begin{ayuda}
+¿Se distinguen a ojo el monasterio, el poblado y la reliquia?
+¿Qué ves ahora que no se veía en el gráfico del periodista? \\
+¿Qué hace falta para leer cada gráfico: solo ver los puntos, interpretar las distancias
+entre ellos, o agrupar los hallazgos por origen y edad?
+\end{ayuda}
 
 \section*{Entrega: conclusión del caso y portafolio}
 Escribe la conclusión del caso (máximo 300 palabras):
 \begin{itemize}
-  \item ¿De dónde son las reliquias: del monasterio X, del poblado Y, o falsas?
+  \item ¿De dónde son las reliquias: del monasterio, del poblado, o falsas?
   \item ¿Qué edad tienen los huesos del santo? ¿Y el ataúd? ¿Qué significa que el ataúd sea
         mucho más reciente que los huesos?
   \item ¿Qué materiales son las más antiguas y las más recientes? ¿Puedes explicar por qué tendrán esas edades?
         ¿Qué datos os son útiles para decidir sobre la edad de la reliquia y la historia del santo y cuáles no? ¿Por qué?
   \item ¿Qué consecuencias tiene todo esto para la historia del monasterio?
+  \item ¿Qué habéis cambiado en el gráfico del periodista y por qué? ¿Qué ha cambiado entre su
+        gráfico y el vuestro?
 \end{itemize}
 
 \textbf{Entrega:} documento con las 3 capturas + una frase debajo de cada una + la conclusión.
 
-\textbf{Rúbrica de autoevaluación} (la utiliza el rol de \emph{revisión} para evaluar el
-trabajo del grupo; 0, 1 o 2 puntos por indicador):
+\bigskip
+\textbf{Rúbrica de autoevaluación} (0, 1 o 2 puntos por indicador):
 
 \begin{center}
 \small
@@ -164,9 +208,10 @@ trabajo del grupo; 0, 1 o 2 puntos por indicador):
   \textbf{Indicador} & \textbf{0 puntos} & \textbf{1 punto} & \textbf{2 puntos} \\ \hline
   Participación en el grupo & No participa & Participa activamente en la solución de las tareas & --- \\ \hline
   Cálculo de las edades en la hoja de cálculo & Menos de la mitad calculadas o sin apuntar la fórmula & La mitad bien, o todas pero con la fórmula mal apuntada & Todas bien calculadas y bien apuntada la fórmula \\ \hline
+  Comprobación de los resultados & No comprueba & Comprueba alguna edad con la tabla de porcentajes & Comprueba con la tabla y detecta las muestras contaminadas, explicando por qué no cuadran \\ \hline
   Resolución del caso & No concluye & Conclusión parcial & Conclusión correcta con datos y consecuencias \\ \hline
-  Gráfico lineal del periodista reproducido y problema explicado & No lo reproduce & Lo reproduce sin explicar el problema & Lo reproduce y explica por qué no se distinguen los hallazgos \\ \hline
-  Gráfico mejorado para el periodista y portafolio entregado & Sin mejorar o sin entregar & Mejora sin razonar, o portafolio incompleto & Mejora razonada, con etiquetas y portafolio completo \\ \hline
+  Gráfico del periodista reproducido y problema explicado & No lo reproduce & Lo reproduce & --- \\ \hline
+  Gráfico mejorado para el periodista y portafolio entregado & Sin mejorar o sin entregar & Mejora sin razonar & Mejora razonada, con etiquetas \\ \hline
 \end{tabular}
 \end{center}
 
@@ -176,8 +221,10 @@ atmósfera de hoy, tomada como el 100\,\% de C-14. El modelo supone que, cuando 
 organismo, su actividad era 13,6 dpm/g y desde entonces solo decae (vida media: 5730 años).
 
 \emph{Para mentes curiosas:} ¿qué pasaría si una muestra midiera \emph{más} de 13,6 dpm/g? La
-fórmula daría una edad \emph{negativa}: sería una muestra posterior a 1950 (el «pulso de
-bomba» de las pruebas nucleares aumentó el C-14 de la atmósfera). Por eso el ataúd de nuestro
-caso mide 13,1 dpm/g, no más que el estándar.
+fórmula daría una edad \emph{negativa}: sería una muestra posterior a 1950. Ese año se fijó el
+estándar de 13,6 dpm/g, antes de las pruebas nucleares (el «pulso de bomba» aumentó entonces
+el C-14 de la atmósfera); hoy el valor atmosférico sería otro, algo menor — en torno a
+13 dpm/g, porque la quema de combustibles fósiles diluye el C-14 de la atmósfera. Por eso el
+ataúd de nuestro caso mide 13,1 dpm/g, no más que el estándar.
 
 \end{document}
