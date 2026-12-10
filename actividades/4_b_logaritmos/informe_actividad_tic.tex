@@ -1,0 +1,288 @@
+% informe_actividad_tic.tex — BORRADOR del informe de la actividad TIC (formato APA 7)
+% Para compilar: primero compilar fichas/ficha_tic.tex y luego
+%   pdflatex -interaction=nonstopmode informe_actividad_tic.tex  (dos veces, por el índice)
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{mathptmx}                 % Times New Roman (APA 7)
+\usepackage[margin=2.54cm,headheight=16pt]{geometry}  % márgenes de 1 pulgada (APA 7)
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{setspace}
+\PassOptionsToPackage{hyphens}{url}    % las URL largas pueden partirse
+\usepackage[hidelinks,bookmarks=true]{hyperref}
+\usepackage{pdfpages}
+
+\doublespacing                        % interlineado doble (APA 7)
+\setlength{\parindent}{1.27cm}        % sangría de primera línea de 0.5" (APA 7)
+\emergencystretch=3em                 % evita que las URL desborden la margen
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\MakeUppercase{Informe de la actividad TIC}}  % running head (APA 7)
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+% APA 7: nivel 1 centrado y en negrita; nivel 2 a la izquierda en negrita
+\titleformat{\section}{\Large\bfseries\centering}{}{0pt}{}
+\titlespacing{\section}{0pt}{14pt}{6pt}
+\titleformat{\subsection}{\large\bfseries}{}{0pt}{}
+
+% sangría francesa para las referencias (APA 7)
+\newenvironment{refsapa}{\begin{list}{}{\setlength{\leftmargin}{1.27cm}\setlength{\itemindent}{-1.27cm}}}{\end{list}}
+
+\begin{document}
+
+% ================= PORTADA =================
+\begin{titlepage}
+\thispagestyle{fancy}
+\centering
+\vspace*{2.5cm}
+{\Large\bfseries Informe de la actividad TIC: El caso de las reliquias}\\[1.5cm]
+Sebastian Mitterle\\
+sebastian.mitterle1@alu.uclm.es\\[1cm]
+Departamento de Educación, Universidad de Castilla-La Mancha\\[1cm]
+\textbf{Diseño y Desarrollo Curricular de Matemáticas I. Planificación}\\
+Docente: José Luis González Fernández\\[1cm]
+Curso 2026/2027\\[1.5cm]
+\includegraphics[width=0.42\textwidth]{assets/fig_caso.png}
+\end{titlepage}
+
+% ================= ÍNDICE =================
+\newpage
+\tableofcontents
+\newpage
+
+% ================= 1. TÍTULO Y NIVEL =================
+\section{Título y nivel educativo}
+\textbf{Actividad:} El caso de las reliquias — datación con C-14 y mejora de un gráfico
+con GeoGebra.
+
+\textbf{Etapa y curso:} 4.\textordfeminine{} ESO, Matemáticas B. Supone que los alumnos ya
+hayan conocido las propiedades de los logaritmos, esp. el cambio de base, el logaritmo neperiano.
+
+% ================= 2. OBJETIVOS =================
+\section{Objetivos didácticos}
+\begin{itemize}
+  \item Aplicar logaritmos y el cambio de base para despejar la edad en el modelo de
+        decaimiento del C-14: $d = 13{,}6\cdot(1/2)^{t/5730}$.
+  \item Implementar la fórmula en la hoja de cálculo de GeoGebra y leer y comparar gráficas
+        (eje con escala cambiada frente al eje original).
+  \item Validar los resultados con los datos del caso y detectar las muestras contaminadas.
+  \item Trabajar en equipo con roles y documentar el proceso (portafolio con capturas).
+\end{itemize}
+
+% ================= 3. CONTENIDOS =================
+\section{Contenidos matemáticos y saberes básicos}
+Logaritmo: propiedades y cambio de base; modelo exponencial (decaimiento radioactivo);
+representación e interpretación de gráficas.
+
+La actividad se vincula con los siguientes
+saberes básicos del Decreto 82/2022 (Matemáticas B, 4.\textordfeminine{} ESO; DOCM 134,
+pp.~24655--24657):
+
+\textbf{A. Sentido numérico.} 1. Cantidad: Expresión de cantidades mediante números reales
+con la precisión requerida. 2. Sentido de las operaciones: Operaciones con números reales en
+la resolución de situaciones contextualizadas; Potencias, raíces y logaritmos: comprensión y
+utilización de sus relaciones para simplificar y resolver problemas; Propiedades y
+relaciones inversas de las operaciones: cálculos con números reales, incluyendo con
+herramientas digitales.
+
+\textbf{B. Sentido de la medida.} 2. Cambio: Estudio gráfico del crecimiento y decrecimiento de
+funciones en contextos de la vida cotidiana con el apoyo de herramientas tecnológicas: tasas de
+variación absoluta, relativa y media.
+
+\textbf{D. Sentido algebraico.} 2. Modelo matemático: Modelización y resolución de problemas de
+la vida cotidiana mediante representaciones matemáticas y lenguaje algebraico, haciendo uso de
+distintos tipos de funciones; Estrategias de deducción y análisis de conclusiones razonables
+de una situación de la vida cotidiana a partir de un modelo. 3. Variable: Variables: asociación
+de expresiones simbólicas al contexto del problema y diferentes usos; Relaciones entre
+cantidades y sus tasas de cambio. 4. Igualdad y desigualdad: Álgebra simbólica: representación
+de relaciones funcionales en contextos diversos; Formas equivalentes de expresiones
+algebraicas en la resolución de ecuaciones, sistemas de ecuaciones e inecuaciones lineales y no
+lineales sencillas; Estrategias de discusión y búsqueda de soluciones en ecuaciones lineales y
+no lineales sencillas en situaciones de la vida cotidiana; Ecuaciones, sistemas e inecuaciones:
+resolución mediante el uso de la tecnología. 5. Relaciones y funciones: Relaciones cuantitativas
+en situaciones de la vida cotidiana y las clases de funciones que las modelizan; Relaciones
+lineales y no lineales: identificación y comparación de diferentes modos de representación,
+tablas, gráficas o expresiones algebraicas, y sus propiedades a partir de ellas; Representación
+de funciones: interpretación de sus propiedades en situaciones de la vida cotidiana y otros
+contextos.
+
+\textbf{F. Sentido socioafectivo.} 1. Creencias, actitudes y emociones: Gestión emocional:
+emociones que intervienen en el aprendizaje de las matemáticas. Autoconciencia y
+autorregulación; Estrategias de fomento de la curiosidad, la iniciativa, la perseverancia y la
+resiliencia en el aprendizaje de las matemáticas; Estrategias de fomento de la flexibilidad
+cognitiva: apertura a cambios de estrategia y transformación del error en oportunidad de
+aprendizaje. 2. Trabajo en equipo y toma de decisiones: Asunción de responsabilidades y
+participación activa, optimizando el trabajo en equipo. Estrategias de gestión de conflictos:
+pedir, dar y gestionar ayuda; Métodos para la gestión y la toma de decisiones adecuadas en la
+resolución de situaciones propias del quehacer matemático en el trabajo en equipo. 3. Inclusión,
+respeto y diversidad: Actitudes inclusivas y aceptación de la diversidad presente en el aula y
+en la sociedad; La contribución de las matemáticas al desarrollo de los distintos ámbitos del
+conocimiento humano desde una perspectiva de género.
+
+
+% ================= 4. DESCRIPCIÓN =================
+\section{Descripción de la actividad}
+Equipos heterogéneos de 2--3 con roles (organización del tiempo, portafolio, revisión). El
+caso: unas reliquias polémicas de la cripta del monasterio de Santa Brígida (unos 1000 años) y
+un poblado a 40 km (el Turó, unos 1500 años); con los datos de C-14 del laboratorio hay que
+decidir de dónde son las reliquias.
+\begin{itemize}
+  \item \textbf{Tarea 1:} calcular las edades de las muestras en la hoja de cálculo de
+        GeoGebra, apuntando la fórmula usada y el logaritmo elegido (Captura 1).
+  \item \textbf{Tarea 2:} reproducir el gráfico del periodista (apenas se distinguen los
+        hallazgos) y entregarle un gráfico mejorado, con etiquetas, eligiendo y razonando la
+        transformación (Capturas 2 y 3).\footnote{Para esta parte me he inspirado en
+        Martín Sánchez, S. (2025), \emph{Descubriendo los logaritmos} (Procomun, INTEF); los
+        materiales son de elaboración propia.}
+  \item \textbf{Entrega:} portafolio con las 3 capturas (una frase debajo de cada una) y la
+        conclusión del caso (máx. 300 palabras).
+\end{itemize}
+La ficha completa del alumnado está en el \hyperref[anexo:ficha]{Anexo A}; en el
+\hyperref[anexo:capturas]{Anexo B} hay capturas de una solución de ejemplo.
+
+% ================= 5. JUSTIFICACIÓN =================
+\section{Justificación didáctica}
+\subsection{¿Por qué este tipo de actividad?}
+La actividad se orienta de metodologías inductivas y activas. El alumno tendrá conocimiento previo de logaritmos,
+experimenta con las herramientas para resolver un problema y de esa manera construye el conocimiento
+(cognitivismo).
+
+Por ejemplo, el alumnado debe
+mejorar un gráfico e interpretar datos con desviaciones atípicas. Esto requiere que el alumno
+se adapte a un medio con desequilibrios y recorre las fases de acción (el alumno explora y ensaya con el problema),
+formulación (comunica y contrasta sus estrategias con los compañeros), validación (defiende o discute sus soluciones)
+e institucionalización (el profesor provee pasos importantes y resume)
+según la Teoría de las Situaciones Didácticas de Brousseau que vimos en clase.
+
+El currículo apoya esta elección: resolver problemas
+es una de las principales formas de aprender matemáticas (Decreto 82/2022).
+
+El caso recorre
+las cuatro fases de Pólya (comprender $\to$ plan $\to$ ejecutar $\to$ reflexionar).
+
+\subsection{¿Qué aporta GeoGebra?}
+Sin TIC, crear la función y cambiar la escala de un eje requieren mucho tiempo;
+con GeoGebra el alumnado la manipula en vivo: calcula las edades con
+una única fórmula en la hoja de cálculo (feedback inmediato, el error es barato), crea la
+lista de puntos desde las celdas (\texttt{ListaPuntos}), prueba transformaciones
+(\texttt{log(x)}, \texttt{ln(x)}, raíz, \texttt{1/x}, zoom) y elige una razonando.
+Es decir, aquí se usa porque
+permite visualizar y manipular lo que en papel no se muestra tan fácilmente y liberando
+tiempo para la lectura e interpretación de los datos.
+
+\subsection{Adaptación al alumnado (DUA)}
+Dos pinceladas de cosas que he visto que se pueden tener en cuenta:
+
+\begin{itemize}
+\item \textbf{Falta de atención, por ej. TDAH:}
+Los alumnos tendrán roles asignados.
+Además las instrucciones intentan ser claras: esquema inicial,
+pasos acotados, roles, rúbrica visible al final, figuras de apoyo y preguntas graduadas.
+Además, beneficia a todo el alumnado.
+
+\item \textbf{Discapacidad visual:} Elijo este caso como un reto específico ya que la actividad requiere
+visualizaciones. En Orientaciones de la Organización Nacional de Ciegos Españoles (ONCE,
+2026, apartado Representaciones gráficas) se indica que se puede usar papel punteado de cuatro cuadrantes (o papel
+laminado) para que el propio alumno ciego dibuje el resultado final de lo descrito en clase —
+aquí, el gráfico mejorado con sus puntos y etiquetas—; los otros alumnos deberían explicarle sus
+experimentos con GeoGebra y así mejorar su competencia comunicativa de las matemáticas.
+Para el papel punteado se ve muy fácil el reto de hacer caber las
+diferentes escalas, es justo lo que trabaja la tarea del gráfico.
+También se le podría animar al alumno que contribuya al portafolio escribiendo un titular sobre los
+hallazgos o que asuma desde el principio el rol de escriba en el grupo.
+\end{itemize}
+
+% ================= 6. INSTRUCCIONES =================
+\section{Instrucciones para el alumnado}
+La ficha del \hyperref[anexo:ficha]{Anexo A} es la única instrucción escrita: está redactada
+para leerse con calma al principio de la sesión, es autocontenida y visualmente apoyada
+(esquema inicial de los cuatro pasos, figura del caso, tabla de datos, gráfico del
+periodista). Las preguntas que incluye la ficha (preguntas que podrían ayudar) son solo
+las ligadas a la tarea y a la auto-validación del grupo: ¿qué edad correspondería a
+$d=13{,}6$ o $6{,}8$? ¿coincide con la tabla? ¿todas las bases dan el mismo resultado?
+¿hay muestras que no cuadran y por qué? ¿qué hace falta para leer cada gráfico (ver,
+interpretar, clasificar)?
+
+\subsection{Guía para el docente}
+Las preguntas heurísticas de proceso se
+hacen en vivo, según vaya cada grupo — ¿cómo lo has hecho?, ¿qué habéis probado?,
+¿por qué habéis elegido esta transformación?, ¿qué esperabais antes de mirar el
+resultado? — junto con un registro informal de observaciones para la evaluación.
+
+Cuando el docente vea que todos los grupos han llegado a la transformación de la fórmula,
+conviene hacer una breve interrupción para aclarar lo que se espera (qué se entiende por un
+gráfico mejorado y por una solución válida). Al final de la actividad, explica en la pizarra
+una buena transformación: en GeoGebra, donde vaya la $x$ de los puntos, escribir
+\texttt{log(x)} (sustituir la $x$ por \texttt{log(x)}), con lo que la exponencial se endereza
+en recta y los hallazgos se distinguen bien.
+
+% ================= 7. EVALUACIÓN =================
+\section{Evaluación del alumnado}
+La \textbf{rúbrica de autoevaluación va dentro de la propia ficha}: el grupo se autoevalúa con
+ella (0, 1 o 2 puntos por indicador; la participación solo 0 o 1) y entrega la rúbrica rellena
+junto con el portafolio. Además, el docente observa el comportamiento del grupo durante la
+actividad —especialmente la participación— y lleva un \textbf{registro informal de
+observaciones} que usa después en la evaluación (indicador de participación y sentido
+socioafectivo). La columna de 2 puntos define lo que se considera una
+\textbf{solución válida}: edades bien calculadas con la fórmula apuntada, resultados
+comprobados con la tabla de porcentajes y muestras contaminadas detectadas y explicadas,
+conclusión correcta del caso con datos y consecuencias, gráfico del periodista reproducido y
+gráfico mejorado de forma razonada con etiquetas.
+
+% ================= 8. BIBLIOGRAFÍA =================
+\section{Referencias}
+\begin{refsapa}
+\item Consejería de Educación, Cultura y Deportes. (2022). \emph{Decreto 82/2022, de 12 de
+      julio, por el que se establece la ordenación y el currículo de la Educación Secundaria
+      Obligatoria en la Comunidad Autónoma de Castilla-La Mancha}. \emph{Diario Oficial de
+      Castilla-La Mancha}, 134, 24462. \url{https://docm.jccm.es/docm/eli/es-cm/d/2022/07/12/82}
+\item Martín Sánchez, S. (2025). \emph{Descubriendo los logaritmos} [Recurso educativo
+      digital]. Procomun (INTEF).
+      \url{https://procomun.intef.es/ode/view/es_2025012412_9011112}
+\item ONCE. (2026). \emph{Orientaciones para la intervención en el área de matemáticas}
+      (apartado Representaciones gráficas). ONCE — Educación inclusiva, áreas de especial
+      dificultad.
+      \url{https://educacion.once.es/areas-de-especial-dificultad/matematicas/documentacion-matematicas/2026-orientaciones-intervencion-area-matematicas-1.pdf}
+\end{refsapa}
+
+% ================= ANEXOS =================
+\appendix
+
+\section{Anexo A --- Ficha de la actividad (alumnado)}
+\label{anexo:ficha}
+\phantomsection
+\includepdf[pages=-]{fichas/ficha_tic.pdf}
+
+\section{Anexo B --- Capturas de pantalla de una solución de ejemplo}
+\label{anexo:capturas}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.75\textwidth]{assets/el_caso_hoja_de_calculo_solucion.png}
+  \caption{Solución de ejemplo: la hoja de cálculo de GeoGebra con la fórmula de la edad.}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\textwidth]{assets/el_caso_grafico_apelmazado.png}
+  \caption{Solución de ejemplo: el gráfico del periodista, con los puntos apelmazados.}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.45\textwidth]{assets/el_caso_grafico_legible.png}
+  \caption{Solución de ejemplo: zoom, escala logarítmica y etiquetas; ya se distinguen los grupos.}
+\end{figure}
+
+\end{document}
