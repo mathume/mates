@@ -511,7 +511,13 @@ En la sesión 3 encontramos P(A)=1/2,
 \begin_layout Standard
 Completa la tabla.
  Recuerda que (1/2)ⁿ = p y que 
-\begin_inset Formula $n=\log_{1/2}p$
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$I(p) = log_(1/2)(p) = n$
+\end_layout
+
 \end_inset
 
 .
@@ -712,6 +718,7 @@ Espacio para la representación:
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \end_layout
 
 \end_inset
@@ -729,13 +736,31 @@ Calcula la información media o entropía (H):
 \end_layout
 
 \begin_layout Standard
-H = (8/16) · I(A) + (6/16) · I(D) + (2/16) · I(I) = __________ bits/orden
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$H = (8/16) · I(A) + (6/16) · I(D) + (2/16) · I(I) = $
+\end_layout
+
+\end_inset
+
+__________ bits/orden
 \end_layout
 
 \begin_layout Standard
 El código variable de la sesión 3 necesitaba 24 bits para 16 órdenes:
- 24/16 = 1,5 bits por orden.
- ¿Es lo mismo la información media H que la longitud media de ese código?
+ 24/16 = 1,5 bits por orden,
+ es decir,
+ su 
+\series bold
+longitud media era 1,5 bits/orden
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+¿Es lo mismo la información media H que la longitud media de ese código?
  Explícalo.
 \end_layout
 
@@ -767,7 +792,6 @@ ________________________________________________________________________________
 ________________________________________________________________________________
 \end_layout
 
-
 \begin_layout Subparagraph
 Notas para el docente
 \end_layout
@@ -778,11 +802,24 @@ Notas para el docente
 Hilo conductor.
 
 \series default
- De los recorridos del coche se pasa a medir cuánta información aporta cada orden:
+ De los recorridos del coche se pasa a 
+\series bold
+medir cuánta información aporta cada orden
+\series default
+:
  se comparan una recta y un circuito,
  se prueba un mando equiprobable y el juego de las cuatro tarjetas,
- se deduce p = (1/2)ⁿ y la información en bits de A, D e I,
- y se cierra con la información media H y en qué se distingue de la longitud media del código de la sesión 3.
+ se deduce p = (1/2)ⁿ y la información en bits de A,
+ D e I,
+ y se cierra con 
+\series bold
+la información media H
+\series default
+ y en qué se distingue de 
+\series bold
+la longitud media del código
+\series default
+ de la sesión 3.
  (Vinculación curricular:
  CE2,
  criterio 2.1;
@@ -794,31 +831,32 @@ Hilo conductor.
  E.1 y E.2.)
 \end_layout
 
-
 \begin_layout Enumerate
-Comparar recorridos: esbozar las barras de A, D e I en una recta y en un circuito rectangular.
+Comparar recorridos:
+ esbozar las barras de A,
+ D e I en una recta y en un circuito rectangular.
 \end_layout
 
-
 \begin_layout Enumerate
-Un mando equiprobable: cuándo importa qué orden recibe el código más corto.
+Un mando equiprobable:
+ cuándo importa qué orden recibe el código más corto.
 \end_layout
 
-
 \begin_layout Enumerate
-Cuatro tarjetas y preguntas de sí/no: deducir la regularidad p = (1/2)ⁿ.
+Cuatro tarjetas y preguntas de sí/no:
+ deducir la regularidad p = (1/2)ⁿ.
 \end_layout
 
-
 \begin_layout Enumerate
-Medir la información de las órdenes: la tabla de I(p) y el exponente n = log de p en base 1/2.
+Medir la información de las órdenes:
+ la tabla de I(p) y el exponente n = log de p en base 1/2.
 \end_layout
 
-
 \begin_layout Enumerate
-Información media de una orden: la tira de 16 casillas, el cálculo de H y la comparación con los 1,5 bits/orden del código.
+Información media de una orden:
+ la tira de 16 casillas,
+ el cálculo de H y la comparación con los 1,5 bits/orden del código.
 \end_layout
-
 
 \begin_layout Standard
 
@@ -826,294 +864,41 @@ Información media de una orden: la tira de 16 casillas, el cálculo de H y la c
 Información y probabilidad.
 
 \series default
- De las barras de probabilidad a los bits:
- con p = (1/2)ⁿ a cada orden le corresponden n bits de información,
- y la media H (suma de p·I(p)) se interpreta como suma de áreas sobre la tira de 16 casillas.
- Después se compara H con la longitud media del código de la sesión 3.
-\end_layout
-
-
-\begin_layout Standard
-Se recoge el patrón en una tabla.
- Cada fila parte de un conjunto inicial distinto de tarjetas equiprobables.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="4" columns="3">
-<features tabularvalignment="middle">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Preguntas necesarias
-\end_layout
-
+ Un bit es una unidad de información:
+ lo averiguamos con una pregunta de sí/no bien hecha,
+ que divide las posibilidades a la mitad.
+ Si un resultado tiene probabilidad \begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
 \end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Tarjetas que podemos distinguir
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Probabilidad de cada tarjeta
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-0
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $1$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-2
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\nicefrac{1}{2}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-2
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-4
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\nicefrac{1}{4}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Se pregunta cómo escribir la última columna usando potencias de 
-\begin_inset Formula $\nicefrac{1}{2}$
-\end_inset
-
-.
- El docente relaciona las respuestas con la expresión
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\[
-p=\left(\frac{1}{2}\right)^{n},
-\]
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-donde 
-\begin_inset Formula $n$
-\end_inset
-
- indica cuántas veces se dividen por igual las posibilidades y 
-\begin_inset Formula $p$
-\end_inset
-
- es la probabilidad inicial de la tarjeta elegida.
-\end_layout
-
-\begin_layout Standard
-Se dibuja una barra de altura 1,
- que representa la certeza total,
- y se recuperan las tres barras del coche.
- Ahora se procede al revés que en el juego.
- Se conoce la altura de cada barra y se busca el exponente que permite llegar a ella.
-
-
-\end_layout
-
-\begin_layout Standard
-Para A,
- con probabilidad 
-\begin_inset Formula $\nicefrac{1}{2}$
-\end_inset
-
 ,
- basta una reducción a la mitad.
- Para el giro a la izquierda,
- con probabilidad 
-\begin_inset Formula $\nicefrac{1}{8}$
+ para identificarlo hacen falta n preguntas,
+ así que su información es \begin_inset Formula $I(p)=n=\log_{1/2}p$
 \end_inset
-
-,
- hacen falta tres.
- Se deja D para el final.
- Su barra mide 
-\begin_inset Formula $\nicefrac{3}{8}$
-\end_inset
-
- y queda entre las de 
-\begin_inset Formula $\nicefrac{1}{2}$
-\end_inset
-
- y 
-\begin_inset Formula $\nicefrac{1}{4}$
-\end_inset
-
-,
- así que el exponente está entre 1 y 2.
- Se recuerda que el logaritmo recupera ese exponente.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\[
-p=\left(\frac{1}{2}\right)^{n}\qquad\Longrightarrow\qquad n=\log_{1/2}p.
-\]
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Para D resulta 
-\begin_inset Formula $n\approx1{,}415$
-\end_inset
-
 .
- Si la calculadora no admite esa base directamente,
- el docente puede facilitar el valor después de que las parejas lo hayan acotado.
- Cada pareja comprueba con apoyo que la potencia con el exponente aproximado devuelve un valor cercano a la probabilidad de partida.
- El decimal indica dónde queda la barra en la escala de las potencias de 
-\begin_inset Formula $\nicefrac{1}{2}$
+ En el juego de las cuatro tarjetas (1: 11, 2: 10, 3: 01, 4: 00) cada una pesa 1/4 y aporta 2 bits.
+ Aplicado al coche:
+ \begin_inset Formula $I(A)=\log_{1/2}\nicefrac{1}{2}=1$
 \end_inset
-
-.
- En el juego,
- cada pregunta se hacía entera.
-\end_layout
-
-\begin_layout Standard
-Una vez obtenidos los valores,
- se llama 
-\begin_inset Formula $I(p)$
-\end_inset
-
- a la información que aporta enterarnos de que ha ocurrido un resultado cuya probabilidad era 
-\begin_inset Formula $p$
-\end_inset
-
-.
- La palabra 
-\begin_inset Quotes fld
-\end_inset
-
-bit
-\begin_inset Quotes frd
-\end_inset
-
- viene de 
-\begin_inset Quotes fld
-\end_inset
-
-binary digit
-\begin_inset Quotes frd
-\end_inset
-
 ,
- dígito binario.
- Como símbolo,
- un bit es un 0 o un 1.
- Como unidad de información,
- un bit es lo que averiguamos cuando una respuesta resuelve una elección entre dos posibilidades igual de probables.
+ \begin_inset Formula $I(D)=\log_{1/2}\nicefrac{3}{8}\approx1{,}42$
+\end_inset
+ e
+ \begin_inset Formula $I(I)=\log_{1/2}\nicefrac{1}{8}=3$
+\end_inset
+ bits;
+ la orden más frecuente aporta menos información.
+ Por eso el código más corto debe asignarse a la orden más frecuente:
+ con A = 0, D = 10, I = 11 el coste medio es \begin_inset Formula $L=1\cdot\nicefrac{1}{2}+2\cdot\nicefrac{3}{8}+2\cdot\nicefrac{1}{8}=1{,}5$
+\end_inset
+ bits/orden,
+ mientras que códigos largos para todas las órdenes (p. ej. A = 00000, D = 0000010, I = 000011)
+ añaden preguntas innecesarias.
+ La entropía \begin_inset Formula $H=\sum p\,I(p)\approx1{,}41$
+\end_inset
+ bits/orden es la media ponderada de las informaciones
+ y el límite teórico mínimo:
+ la longitud media de cualquier código cumple L < H + 1.
+ Sobre la tira de 16 casillas (8 A, 6 D, 2 I),
+ cada rectángulo de anchura p y altura I(p) aporta su área p·I(p) a la media.
 \begin_inset Foot
 status collapsed
 
@@ -1134,33 +919,6 @@ key "Shannon1948"
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-Se vuelve al ejemplo de la recta.
- Si ya sabemos que la siguiente orden será A,
- entonces 
-\begin_inset Formula $p(\mathrm{A})=1$
-\end_inset
-
- y 
-\begin_inset Formula $I(p(\mathrm{A}))=I(1)=0$
-\end_inset
-
- bits.
- En el registro de la sesión 3,
- A tenía probabilidad 
-\begin_inset Formula $\nicefrac{1}{2}$
-\end_inset
-
-,
- de modo que 
-\begin_inset Formula $I(p(\mathrm{A}))=I(\nicefrac{1}{2})=1$
-\end_inset
-
- bit.
- La orden es la misma.
- Lo que cambia es cuánto podíamos anticiparla.
 \begin_inset Foot
 status collapsed
 
@@ -1183,81 +941,21 @@ key "3Blue1Brown"
 \end_layout
 
 \begin_layout Standard
-Se plantea la pregunta 
-\begin_inset Quotes fld
+\align center
+\begin_inset Graphics
+	filename arbol_tarjetas.png
+	width 32text%
+
 \end_inset
-
-Si elegimos al azar una de las dieciséis posiciones del registro,
- ¿cuánta información aporta por término medio conocer la orden que hay en ella?
-\begin_inset Quotes frd
+\begin_inset space \hspace*{2em}
 \end_inset
-
-.
- Se dibuja una tira de dieciséis casillas.
- Ocho corresponden a A,
- seis a D y dos al giro a la izquierda.
- Las dieciséis posiciones cuentan por igual,
- de modo que cada tipo de orden pesa en la media según cuántas casillas ocupa.
-
-
-\end_layout
-
-\begin_layout Standard
-Se toma la longitud total de la tira como una unidad.
- Sobre cada tramo se dibuja un rectángulo cuya altura es la información asociada a esa orden.
- El área de cada rectángulo,
- anchura 
-\begin_inset Formula $p$
-\end_inset
-
- por altura 
-\begin_inset Formula $I(p)$
-\end_inset
-
-,
- representa su contribución al promedio.
- Se pide comparar las áreas de A y del giro a la izquierda.
- El giro tiene más altura,
- pero A tiene suficiente anchura para contribuir más a la media.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\[
-H\approx\underbrace{\frac{8}{16}\cdot1}_{\text{avance recto}}+\underbrace{\frac{6}{16}\cdot1{,}415}_{\text{giro a la derecha}}+\underbrace{\frac{2}{16}\cdot3}_{\text{giro a la izquierda}}\approx1{,}406\ \text{bits por orden}.
-\]
+\begin_inset Graphics
+	filename barras_información.png
+	width 32text%
 
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-Se llama entropía a esta información media.
- Para cualquier reparto,
- se multiplica la información de cada posibilidad por su probabilidad y se suman los productos,
- 
-\begin_inset Formula $H=\sum p\,I(p)$
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-Cada estudiante compara el resultado con los 
-\begin_inset Formula $\nicefrac{24}{16}=1{,}5$
-\end_inset
-
- bits por orden que ocupa,
- en promedio,
- el código de longitud variable de la sesión 3.
- Ambas medias utilizan las mismas probabilidades como pesos,
- pero representan magnitudes diferentes:
- la primera expresa la información media asociada a las órdenes,
- mientras que la segunda representa la longitud media de los códigos utilizados para transmitirlas.
- En la orden de giro a la izquierda,
- la información asociada a recibirla es de 3 bits,
- mientras que su código 11 ocupa 2.
 \end_layout
 
 \begin_layout Standard
@@ -1272,8 +970,6 @@ Se retoma la pregunta con la que terminó la sesión 3.
  Las parejas comparan una recta con un circuito rectangular de rectas largas y cuatro curvas suavizadas.
  Esbozan cómo serían las barras de A,
  D e I en cada caso y justifican qué orden predominaría.
-
-
 \end_layout
 
 \begin_layout Itemize
@@ -1299,8 +995,6 @@ Se pide que imaginen un trazado muy irregular.
  Primero se eligen las órdenes y,
  a partir de ellas,
  se imagina qué trayectoria dibujaría el coche.
-
-
 \end_layout
 
 \begin_layout Itemize
@@ -1329,8 +1023,6 @@ Se recuerda que el primer bit del código del coche separaba ocho avances rectos
  El receptor puede hacer preguntas de sí o no y cada respuesta se transmite con un dígito binario,
  0 o 1.
  Se busca garantizar que pueda identificar cualquier tarjeta con el menor número de respuestas posible.
-
-
 \end_layout
 
 \begin_layout Itemize
