@@ -733,6 +733,7 @@ Espacio para la representación:
 
 \begin_layout Standard
 Calcula la información media o entropía (H):
+ Interpretamos las probabilidades como pesos da la información y calculamos de media ponderada.
 \end_layout
 
 \begin_layout Standard
@@ -867,38 +868,84 @@ Información y probabilidad.
  Un bit es una unidad de información:
  lo averiguamos con una pregunta de sí/no bien hecha,
  que divide las posibilidades a la mitad.
- Si un resultado tiene probabilidad \begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
+ Si un resultado tiene probabilidad 
+\begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
 \end_inset
+
 ,
  para identificarlo hacen falta n preguntas,
- así que su información es \begin_inset Formula $I(p)=n=\log_{1/2}p$
+ así que su información es 
+\begin_inset Formula $I(p)=n=\log_{1/2}p$
 \end_inset
+
 .
- En el juego de las cuatro tarjetas (1: 11, 2: 10, 3: 01, 4: 00) cada una pesa 1/4 y aporta 2 bits.
+ En el juego de las cuatro tarjetas (1:
+ 11,
+ 2:
+ 10,
+ 3:
+ 01,
+ 4:
+ 00) cada una pesa 1/4 y aporta 2 bits.
  Aplicado al coche:
- \begin_inset Formula $I(A)=\log_{1/2}\nicefrac{1}{2}=1$
+ 
+\begin_inset Formula $I(A)=\log_{1/2}\nicefrac{1}{2}=1$
 \end_inset
+
 ,
- \begin_inset Formula $I(D)=\log_{1/2}\nicefrac{3}{8}\approx1{,}42$
+ 
+\begin_inset Formula $I(D)=\log_{1/2}\nicefrac{3}{8}\approx1{,}42$
 \end_inset
- e
- \begin_inset Formula $I(I)=\log_{1/2}\nicefrac{1}{8}=3$
+
+ e 
+\begin_inset Formula $I(I)=\log_{1/2}\nicefrac{1}{8}=3$
 \end_inset
+
  bits;
  la orden más frecuente aporta menos información.
  Por eso el código más corto debe asignarse a la orden más frecuente:
- con A = 0, D = 10, I = 11 el coste medio es \begin_inset Formula $L=1\cdot\nicefrac{1}{2}+2\cdot\nicefrac{3}{8}+2\cdot\nicefrac{1}{8}=1{,}5$
+ con A = 0,
+ D = 10,
+ I = 11 el coste medio es 
+\begin_inset Formula $L=1\cdot\nicefrac{1}{2}+2\cdot\nicefrac{3}{8}+2\cdot\nicefrac{1}{8}=1{,}5$
 \end_inset
+
  bits/orden,
- mientras que códigos largos para todas las órdenes (p. ej. A = 00000, D = 0000010, I = 000011)
- añaden preguntas innecesarias.
- La entropía \begin_inset Formula $H=\sum p\,I(p)\approx1{,}41$
+ mientras que códigos largos para todas las órdenes (p.
+ ej.
+ A = 00000,
+ D = 0000010,
+ I = 000011) añaden preguntas innecesarias.
+ La entropía 
+\begin_inset Formula $H=\sum p\,I(p)\approx1{,}41$
 \end_inset
- bits/orden es la media ponderada de las informaciones
- y el límite teórico mínimo:
+
+ bits/orden es la media ponderada de las informaciones y el límite teórico mínimo:
  la longitud media de cualquier código cumple L < H + 1.
- Sobre la tira de 16 casillas (8 A, 6 D, 2 I),
+ Sobre la tira de 16 casillas (8 A,
+ 6 D,
+ 2 I),
  cada rectángulo de anchura p y altura I(p) aporta su área p·I(p) a la media.
+ Distinguimos:
+ entropía
+\begin_inset Formula $H$
+\end_inset
+
+ (límite teórico mínimo),
+ longitud media
+\begin_inset Formula $L$
+\end_inset
+
+ (lo que gasta el código),
+ eficiencia
+\begin_inset Formula $H/L\approx0{,}94$
+\end_inset
+
+ y redundancia
+\begin_inset Formula $L-H\approx0{,}09$
+\end_inset
+
+ bits/orden.
 \begin_inset Foot
 status collapsed
 
@@ -947,8 +994,12 @@ key "3Blue1Brown"
 	width 32text%
 
 \end_inset
-\begin_inset space \hspace*{2em}
+
+
+\begin_inset space \space{}
 \end_inset
+
+
 \begin_inset Graphics
 	filename barras_información.png
 	width 32text%
@@ -965,95 +1016,130 @@ Pistas para avanzar:
 \end_layout
 
 \begin_layout Itemize
-Se retoma la pregunta con la que terminó la sesión 3.
- ¿Esperaríamos las mismas frecuencias en cualquier recorrido?
- Las parejas comparan una recta con un circuito rectangular de rectas largas y cuatro curvas suavizadas.
- Esbozan cómo serían las barras de A,
- D e I en cada caso y justifican qué orden predominaría.
-\end_layout
+Se comparan dos recorridos (recta y circuito) para ver que la información de una orden depende de lo esperable que sea en ese contexto,
+ no de la orden en sí.
+ Para guiar a los alumnos,
+ observar y preguntar qué sabían antes de recibir la orden en cada recorrido y comparar los esbozos con el diagrama previo del registro de órdenes:
+\begin_inset Graphics
+	filename diagrama_registro_sesion3.pdf
+	width 30text%
 
-\begin_layout Itemize
-Si el receptor sabe que el coche va a recorrer una recta,
- puede anticipar que todas las órdenes de movimiento serán A.
- Recibir la siguiente A no añade información sobre qué orden toca.
- En el circuito rectangular,
- recorrido en el sentido de las agujas del reloj,
- cabe esperar sobre todo A,
- después D para tomar las curvas y,
- ocasionalmente,
- I para iniciar un adelantamiento.
- Se espera que el alumnado reconozca en este segundo caso un reparto parecido al del registro de la sesión 3.
- Se compara con el diagrama del registro de la sesión 3.
-\end_layout
-
-\begin_layout Itemize
-Se pide que imaginen un trazado muy irregular.
- ¿Qué tendría que ocurrir para que las tres órdenes fueran igual de probables?
- Un recorrido puede ser sinuoso y acumular más giros en un sentido.
- Para construir un caso equiprobable,
- se invierte el procedimiento.
- Primero se eligen las órdenes y,
- a partir de ellas,
- se imagina qué trayectoria dibujaría el coche.
-\end_layout
-
-\begin_layout Itemize
-Se considera un mando que elige A,
- D o I al azar,
- con la misma probabilidad en cada paso.
- Las parejas pueden imaginar que sacan una de tres tarjetas y la devuelven antes de la siguiente elección.
- Basta esbozar en la pizarra el efecto de unas pocas órdenes.
- La trayectoria puede cruzarse o quedar abierta.
-\end_layout
-
-\begin_layout Itemize
-Se pregunta qué orden elegirían para darle el código más corto.
- Si se mantiene un código de un bit y dos de dos bits,
- el coste medio es el mismo se reserve el código corto para A,
- D o I,
- porque las tres órdenes son igual de probables.
- En el registro de la sesión 3,
- en cambio,
- A era la orden más frecuente y asignarle el código más corto reducía más el coste.
-\end_layout
-
-\begin_layout Itemize
-Se recuerda que el primer bit del código del coche separaba ocho avances rectos de ocho giros.
- Se plantea ahora un experimento mental para encontrar la manera más eficiente de comunicar cuál de cuatro tarjetas numeradas del 1 al 4 se ha elegido al azar.
- El receptor puede hacer preguntas de sí o no y cada respuesta se transmite con un dígito binario,
- 0 o 1.
- Se busca garantizar que pueda identificar cualquier tarjeta con el menor número de respuestas posible.
-\end_layout
-
-\begin_layout Itemize
-Las parejas proponen una primera pregunta y comprueban qué opciones quedarían con cada respuesta.
- Una posibilidad es 
-\begin_inset Quotes fld
 \end_inset
 
-¿La tarjeta es la 1 o la 2?
-\begin_inset Quotes frd
+
+\end_layout
+
+\begin_layout Itemize
+Se construye un caso equiprobable para mostrar que,
+ cuando las tres órdenes pesan igual,
+ da igual a cuál le toque el código corto (el coste medio no cambia);
+ en el diagrama arriba,
+ con A muy frecuente,
+ sí importaba.
+ Sin embargo,
+ puede que los alumnos crean que asignar el código corto "siempre mejora".
+ Si observamos eso,
+ que calculen el coste medio con el código corto en cada orden,
+ comprueben que da igual y lo contrasten el diagrama.
+\end_layout
+
+\begin_layout Itemize
+Hacemos el juego de las cuatro tarjetas para deducir 
+\begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
+\end_inset
+
+ con preguntas de sí/no que dividen las posibilidades a la mitad (sí es 1,
+ no es 0 - 1:
+ 11,
+ 2:
+ 10,
+ 3:
+ 01,
+ 4:
+ 00).
+ Si los alumnos no diseñan el diagrama como equiparable (por ejemplo '¿Es 1?') que cuenten las secuencias de dos respuestas y vean que solo repartiendo en dos grupos de dos se aprovechan las cuatro.
+\end_layout
+
+\begin_layout Itemize
+Pasamos del diagrama de barras a la tabla de información medida para obtener los bits de cada orden,
+ 
+\begin_inset Formula $I(p)=\log_{1/2}p$
+\end_inset
+
+ (A:
+ 1 bit,
+ D:
+ entre 1 y 2,
+ aproximadamente 1,42,
+ I:
+ 3 bits),
+ y ver que la orden más frecuente aporta menos información.
+ Tener un ojo en que no confundan probabilidad con información.
+ También es facilitar n = 1,415 o recordar el cambio de base 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$log_b(a) = log_c(a)/log_c(b)$
+\end_layout
+
+\end_inset
+
+,
+ es decir,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$log_{1/2} (p(D)) = log_10(p(D))/log_10(1/2)$
+\end_layout
+
 \end_inset
 
 .
- Si la respuesta es sí,
- quedan la 1 y la 2.
- Si es no,
- quedan la 3 y la 4.
- En cualquiera de los dos casos,
- una segunda pregunta identifica la tarjeta.
 \end_layout
 
 \begin_layout Itemize
-Se explica por qué la estrategia es óptima para ese objetivo.
- Una sola respuesta ofrece dos resultados posibles.
- Con dos respuestas podemos distinguir cuatro secuencias,
- 00,
- 01,
- 10 y 11.
- Repartir las candidatas en dos grupos de dos permite aprovechar las cuatro secuencias.
- Si la primera pregunta separara una tarjeta de las otras tres,
- todavía quedaría una rama con tres candidatas que una sola respuesta no podría distinguir.
+Pedimos que dibujen la información con 16 casillas para que vean la entropía (media ponderada) 
+\begin_inset Formula $H=\sum p\,I(p)$
+\end_inset
+
+ como suma de áreas (anchura p,
+ altura I(p)).
+ Si los alumnos se confunden,
+ se puede recordar como calcular la media ponderada de una urna con 3 bolas blancas y 2 bolas negras.
+\end_layout
+
+\begin_layout Itemize
+Cierre de la sesión:
+ el docente hace un pequeño resumen final sobre información,
+ longitud,
+ eficiencia y redundancia:
+ la información de una orden es 
+\begin_inset Formula $I(p)$
+\end_inset
+
+ (la más frecuente aporta menos),
+ la entropía 
+\begin_inset Formula $H\approx1{,}41$
+\end_inset
+
+ bits/orden es el límite teórico mínimo,
+ la longitud media del código es 
+\begin_inset Formula $L=1{,}5$
+\end_inset
+
+ bits/orden,
+ la eficiencia es 
+\begin_inset Formula $H/L\approx0{,}94$
+\end_inset
+
+ y la redundancia 
+\begin_inset Formula $L-H\approx0{,}09$
+\end_inset
+
+ bits/orden.
 \end_layout
 
 \begin_layout Standard
