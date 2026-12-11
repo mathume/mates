@@ -126,17 +126,21 @@ NUESTRO RETO
  la longitud de los mensajes y los modelos matemáticos?
 \end_layout
 
-\end_layout
-
 \begin_layout Subparagraph
-Del coche al texto
+Del código de vuelta al texto
 \end_layout
 
 \begin_layout Standard
-Recupera la relación p = (1/2)ⁿ de la sesión 4.
- Observa las dos gráficas:
- una relaciona probabilidad e información de las órdenes;
- la otra representa frecuencia relativa y rango de las palabras del texto A.
+Mira la siguiente gráfica y compárala con la del ranking de la sesión 1.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Graphics
+	filename Graficas_actividad_5_1.pdf
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -151,7 +155,8 @@ Recupera la relación p = (1/2)ⁿ de la sesión 4.
 \end_layout
 
 \begin_layout Standard
-¿Qué representa el eje horizontal en cada una de las dos gráficas?
+Recuerda que cuánto más probable un código menos información aporta.
+ ¿Qué representa el eje horizontal en cada una de las dos gráficas?
 \end_layout
 
 \begin_layout Standard
@@ -162,8 +167,7 @@ Recupera la relación p = (1/2)ⁿ de la sesión 4.
 \end_layout
 
 \begin_layout Standard
-Consulta la tabla del texto A.
- ¿En qué rangos abundan palabras cortas?
+¿En qué rangos abundan palabras cortas?
  Busca también ejemplos que no sigan la tendencia.
 \end_layout
 
@@ -186,7 +190,128 @@ Un vocabulario binario ficticio
 \end_layout
 
 \begin_layout Standard
-Construye todas las palabras posibles con 0 y 1 que tengan una,
+El texto de Cervantes está sometido a muchas cosas,
+ como gramática,
+ significado y otras,
+ que determinan sus palabras.
+\end_layout
+
+\begin_layout Standard
+Vamos a trabajar con un modelo más simple para 
+\series bold
+ver si podemos relacionar los datos de información con las frecuencias de las palabras
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+En el modelo queremos que valga lo que vimos en la sesión sobre la información:
+ si una orden necesita n bits (n preguntas sí/no),
+ su probabilidad es p = (1/2)ⁿ:
+ cada bit de más divide la probabilidad a la mitad.
+\end_layout
+
+\begin_layout Standard
+Por eso usaremos como modelo un alfabeto de solo dos símbolos:
+ 
+\series bold
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$a$
+\end_layout
+
+\end_inset
+
+
+\series default
+ y 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$b$
+\end_layout
+
+\end_inset
+
+.
+ Una palabra de longitud 1,
+ es decir,
+ de una posición sería por ejemplo 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$a$
+\end_layout
+
+\end_inset
+
+,
+ una de 2 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$ab$
+\end_layout
+
+\end_inset
+
+,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$aa$
+\end_layout
+
+\end_inset
+
+,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$ba$
+\end_layout
+
+\end_inset
+
+ y otras.
+\end_layout
+
+\begin_layout Standard
+Construye todas las palabras posibles con 
+\series bold
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$a$
+\end_layout
+
+\end_inset
+
+
+\series default
+ y 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$b$
+\end_layout
+
+\end_inset
+
+ que tengan una,
  dos o tres posiciones.
  Escribe las de una y dos posiciones y explica cómo obtener las de tres.
 \end_layout
@@ -197,7 +322,11 @@ Una posición:
 \begin_inset space \hrulefill{}
 \end_inset
 
-   Dos posiciones:
+ 
+\end_layout
+
+\begin_layout Standard
+Dos posiciones:
  
 \begin_inset space \hrulefill{}
 \end_inset
@@ -217,13 +346,34 @@ Una posición:
 \end_layout
 
 \begin_layout Standard
-Imaginamos un texto de 24 apariciones:
+Para conseguir que nuestro vocabulario siga la regla de que cada bit divida la probabilidad (aquí frecuencia) a la mitad,
+ imaginamos un texto de 24 apariciones:
  cada palabra de una posición aparece 4 veces;
  cada palabra de dos,
  2 veces;
  cada palabra de tres,
  1 vez.
- Completa la tabla.
+ Contesta estas preguntas y luego completa la tabla.
+\end_layout
+
+\begin_layout Standard
+Antes de calcular:
+ ¿qué grupo crees que aportará más apariciones?
+ ¿Qué observas después?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -242,8 +392,6 @@ Imaginamos un texto de 24 apariciones:
 
 \series bold
 Posiciones
-\series default
-
 \end_layout
 
 \end_inset
@@ -255,8 +403,6 @@ Posiciones
 
 \series bold
 Palabras distintas
-\series default
-
 \end_layout
 
 \end_inset
@@ -268,8 +414,6 @@ Palabras distintas
 
 \series bold
 Recuento por palabra
-\series default
-
 \end_layout
 
 \end_inset
@@ -281,8 +425,6 @@ Recuento por palabra
 
 \series bold
 Total del grupo
-\series default
-
 \end_layout
 
 \end_inset
@@ -409,39 +551,13 @@ Total del grupo
 
 \end_layout
 
-\begin_layout Standard
-Antes de calcular:
- ¿qué grupo crees que aportará más apariciones?
- ¿Qué observas después?
-\end_layout
-
-\begin_layout Standard
-\begin_inset space \hrulefill{}
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset space \hrulefill{}
-\end_inset
-
-
-\end_layout
-
 \begin_layout Subparagraph
-¿Por qué aparece un 2 sumado al rango?
+¿Qué rangos tienen las palabras ficticias?
 \end_layout
 
 \begin_layout Standard
-Ordena las 14 palabras por frecuencia.
+Ordena las 14 palabras por frecuencia en el texto de 24 apariciones en una gráfica.
  Representa rango (horizontal) y recuento (vertical).
- Identifica los finales de los tres escalones:
- (2,
- 4),
- (6,
- 2) y (14,
- 1).
 \end_layout
 
 \begin_layout Standard
@@ -485,8 +601,6 @@ Suma 2 a cada rango final.
 
 \series bold
 Rango final r
-\series default
-
 \end_layout
 
 \end_inset
@@ -498,8 +612,6 @@ Rango final r
 
 \series bold
 r + 2
-\series default
-
 \end_layout
 
 \end_inset
@@ -510,9 +622,7 @@ r + 2
 \begin_layout Plain Layout
 
 \series bold
-Recuento
-\series default
-
+Recuento n(r)
 \end_layout
 
 \end_inset
@@ -524,8 +634,6 @@ Recuento
 
 \series bold
 (r + 2) × recuento
-\series default
-
 \end_layout
 
 \end_inset
@@ -653,11 +761,30 @@ Recuento
 \end_layout
 
 \begin_layout Standard
-Escribe la fórmula deducida para los finales de los escalones:
+Rellena la tabla y deduce la fórmula para los finales el recuento del rango final 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$n(r)$
+\end_layout
+
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
-Recuento = 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$n(r)$
+\end_layout
+
+\end_inset
+
+ = 
 \begin_inset space \hrulefill{}
 \end_inset
 
@@ -690,8 +817,62 @@ Compruébala en el rango 1.
 
 \begin_layout Standard
 Volvemos al texto A.
- Compara los modelos 87,6/r y 159,2/(r + 2) con los datos observados.
- Calcula el error absoluto de cada predicción.
+ En sesión 2 determinamos una aproximación para el valor de 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$C$
+\end_layout
+
+\end_inset
+
+ para la relación entre rango y frecuencia:
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$
+\backslash
+hat(n) = C/r,
+ C 
+\backslash
+in 
+\backslash
+{87,6
+\backslash
+}$.
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Vamos a comparar los modelos uno con 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$87,6/r$
+\end_layout
+
+\end_inset
+
+y el otro de esta sesión con 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$159,2/(r + 2)$
+\end_layout
+
+\end_inset
+
+ con los datos observados.
+ ¿Qué error tiene la predicción?
 \end_layout
 
 \begin_layout Standard
@@ -712,8 +893,6 @@ Volvemos al texto A.
 
 \series bold
 Rango
-\series default
-
 \end_layout
 
 \end_inset
@@ -725,8 +904,6 @@ Rango
 
 \series bold
 Observado
-\series default
-
 \end_layout
 
 \end_inset
@@ -738,8 +915,6 @@ Observado
 
 \series bold
 87,6/r
-\series default
-
 \end_layout
 
 \end_inset
@@ -751,8 +926,6 @@ Observado
 
 \series bold
 Error absoluto
-\series default
-
 \end_layout
 
 \end_inset
@@ -764,8 +937,6 @@ Error absoluto
 
 \series bold
 159,2/(r + 2)
-\series default
-
 \end_layout
 
 \end_inset
@@ -777,8 +948,6 @@ Error absoluto
 
 \series bold
 Error absoluto
-\series default
-
 \end_layout
 
 \end_inset
@@ -915,10 +1084,15 @@ Error absoluto
 
 \end_layout
 
+\begin_layout Subparagraph
+La ley ajustada
+\end_layout
+
 \begin_layout Standard
 La ley de Zipf-Mandelbrot tiene la forma
 \begin_inset Formula $f(r)=C/(r+\beta)^{\gamma}$
 \end_inset
+
 .
  Relaciona los parámetros con su función.
 \end_layout
@@ -938,8 +1112,6 @@ La ley de Zipf-Mandelbrot tiene la forma
 
 \series bold
 Parámetro
-\series default
-
 \end_layout
 
 \end_inset
@@ -951,8 +1123,6 @@ Parámetro
 
 \series bold
 ¿Qué modifica?
-\series default
-
 \end_layout
 
 \end_inset
@@ -964,8 +1134,6 @@ Parámetro
 
 \series bold
 En el vocabulario ficticio
-\series default
-
 \end_layout
 
 \end_inset
@@ -1007,6 +1175,8 @@ _____________________
 \begin_layout Plain Layout
 \begin_inset Formula $β$
 \end_inset
+
+
 \end_layout
 
 \end_inset
@@ -1037,6 +1207,8 @@ _____________________
 \begin_layout Plain Layout
 \begin_inset Formula $γ$
 \end_inset
+
+
 \end_layout
 
 \end_inset
@@ -1071,10 +1243,23 @@ _____________________
 ¿Qué valores de
 \begin_inset Formula $β$
 \end_inset
+
  y
 \begin_inset Formula $γ$
 \end_inset
+
  recuperan el modelo sencillo C/r?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+¿Cómo hemos llegado al primer modelo y cómo al segundo?
 \end_layout
 
 \begin_layout Standard
@@ -1095,11 +1280,17 @@ Explica qué regla impusimos al vocabulario ficticio,
  gráfico o cálculo.
 \end_layout
 
-\begin_layout Standard
-\begin_inset space \hrulefill{}
+\begin_layout Subparagraph*
+
+\series bold
+¿Existe un modelo «mejor» entre 
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
 \end_inset
-
-
+ y 
+\begin_inset Formula $\nicefrac{159{,}2}{r+2}$
+\end_inset
+?
+ ¿Qué fórmula general los reúne a ambos?
 \end_layout
 
 \begin_layout Standard
@@ -1116,6 +1307,12 @@ Explica qué regla impusimos al vocabulario ficticio,
 
 \end_layout
 
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
 
 \begin_layout Subparagraph
 Notas para el docente
@@ -1127,12 +1324,13 @@ Notas para el docente
 Hilo conductor.
 
 \series default
- Del coche de la sesión 4 al texto real:
- se leen las gráficas de probabilidad e información de las órdenes y de rango y frecuencia del texto A,
- se impone una regla en un vocabulario binario ficticio (cada posición añade un bit y divide la probabilidad a la mitad),
- se deduce la ley recuento = 16/(r+2),
- se contrasta con los modelos 87,6/r y 159,2/(r+2) calculando errores,
- y se cierra con la forma general de Zipf–Mandelbrot y la reflexión individual del portafolio.
+ Aplicamos lo aprendido sobre medida de información y longitud al lenguaje natural para justificar la ley de Zipf-Mandelbrot:
+ se leen las gráficas de probabilidad e información de las órdenes y de rango y frecuencia del texto A para buscar similitudes.
+ Para deducir una fórmula que relacione rango y recuento,
+ trabajaremos un modelo más simple,
+ un vocabulario binario ficticio;
+ después deducir la fórmula (el model) se contrasta con la de la segunda sesión (la empirica) calculando errores.
+ Se cierra con la forma general de Zipf–Mandelbrot y la reflexión individual del portafolio.
  (Vinculación curricular:
  CE2,
  criterio 2.1;
@@ -1151,489 +1349,65 @@ Hilo conductor.
  E.1 y E.2.)
 \end_layout
 
-
 \begin_layout Enumerate
-Del coche al texto: leer las dos gráficas y consultar la tabla del texto A.
+Del coche al texto:
+ leer las dos gráficas y consultar la tabla del texto A.
 \end_layout
 
-
 \begin_layout Enumerate
-Vocabulario binario ficticio: las palabras de una, dos y tres posiciones y su tabla.
+Vocabulario binario ficticio:
+ las palabras de una,
+ dos y tres posiciones y su tabla.
 \end_layout
 
-
 \begin_layout Enumerate
-¿Por qué un 2 sumado al rango? Los escalones (2,4), (6,2) y (14,1) y la fórmula del recuento.
+¿Por qué un 2 sumado al rango?
+ Los escalones en los recuentos por rango y la fórmula del recuento.
 \end_layout
 
-
 \begin_layout Enumerate
-¿Mejora el ajuste en un texto real? Comparar 87,6/r con 159,2/(r+2), calcular los errores y presentar Zipf–Mandelbrot.
+¿Mejora el ajuste en un texto real?
+ Comparar los dos modelos (empírico y deducido) y presentar Zipf–Mandelbrot.
 \end_layout
-
 
 \begin_layout Standard
 
 \series bold
-Modelos de frecuencia: de Zipf a Zipf–Mandelbrot.
+Modelos de frecuencia:
+ de Zipf a Zipf–Mandelbrot.
 
 \series default
- En el vocabulario ficticio cada posición adicional reduce la probabilidad a la mitad,
- lo que produce la ley recuento = 16/(r+2);
- sobre el texto A se ajustan 87,6/r y 159,2/(r+2) y se comparan sus errores.
-\end_layout
-
-
-\begin_layout Standard
-\align center
-\begin_inset Graphics
-	filename Graficas_actividad_5_1.pdf
-	width 94text%
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Cada punto de la gráfica del texto representa una forma distinta.
- Se han dibujado los quince primeros rangos,
- con frecuencias relativas calculadas sobre las 800 palabras del fragmento.
-\end_layout
-
-\begin_layout Standard
-Se propone una hipótesis para el modelo.
- Cada posición adicional aumenta en un bit la información de la palabra.
- En la escala de mitades de la sesión anterior,
- añadir un bit equivale a reducir la probabilidad a la mitad.
- Se representa esta regla con un texto ficticio de 24 apariciones en el que cada palabra de una posición aparece cuatro veces,
- cada palabra de dos aparece dos veces y cada palabra de tres aparece una vez.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="4" columns="4">
-<features tabularvalignment="middle">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Posiciones
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Palabras distintas
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Recuento por palabra
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Recuento del grupo
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-2
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-4
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-8
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-2
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-4
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-2
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-8
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-3
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-8
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-8
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Se ordenan las catorce palabras por frecuencia y se representan los pares rango–recuento.
- Aparecen dos puntos de altura 4,
- cuatro de altura 2 y ocho de altura 1.
- Se marcan los finales de los escalones,
- 
-\begin_inset Formula $(2,4)$
-\end_inset
-
-,
- 
-\begin_inset Formula $(6,2)$
-\end_inset
-
- y 
-\begin_inset Formula $(14,1)$
+ En el vocabulario ficticio y se impone la regla de la sesión 4 (cada posición añade un bit y divide la probabilidad a la mitad):
+ con 2,
+ 4 y 8 palabras de una,
+ dos y tres posiciones y recuentos 4,
+ 2 y 1 y se observan las relaciones de rango y recuento en una gráfica.
+ Al sumar 2 al rango pasan a 4,
+ 8 y 16,
+ que se duplican,
+ así que 
+\begin_inset Formula $\text{recuento}=\nicefrac{16}{r+2}$
 \end_inset
 
 .
-
-
-\end_layout
-
-\begin_layout Standard
-Se observa que los recuentos se reducen a la mitad,
- como en el modelo 
-\begin_inset Formula $\nicefrac{C}{r}$
-\end_inset
-
- cuando se duplica el rango.
- Aquí los rangos van de 2 a 6 y de 6 a 14.
- Se pregunta qué operación permite pasar de un rango final al siguiente.
-\end_layout
-
-\begin_layout Standard
-Se busca una manera de escribir esa relación como una duplicación exacta.
- Al sumar 2 a los tres rangos se obtienen 4,
- 8 y 16.
- Se comprueba por qué funciona.
- Si el siguiente rango es 
-\begin_inset Formula $2r+2$
-\end_inset
-
-,
- al sumarle 2 se obtiene 
-\begin_inset Formula $2r+4=2(r+2)$
-\end_inset
-
-.
- Por tanto,
- al duplicarse el rango desplazado 
-\begin_inset Formula $r+2$
-\end_inset
-
-,
- el recuento por palabra se reduce a la mitad.
- Los productos 
-\begin_inset Formula $4\cdot4$
-\end_inset
-
-,
- 
-\begin_inset Formula $8\cdot2$
-\end_inset
-
- y 
-\begin_inset Formula $16\cdot1$
-\end_inset
-
- valen 16.
- Así se obtiene la relación para los finales de los escalones.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\[
-\text{Recuento}=\frac{16}{r+2}.
-\]
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Se recupera la gráfica rango–frecuencia del fragmento A,
- junto con el modelo 
+ Sobre el texto real (800 palabras del fragmento) se ajustan 
 \begin_inset Formula $\nicefrac{87{,}6}{r}$
 \end_inset
 
-,
- y se prueba la forma 
-\begin_inset Formula $\nicefrac{C}{(r+2)}$
+ y 
+\begin_inset Formula $\nicefrac{159{,}2}{r+2}$
 \end_inset
 
-.
- Para comparar las dos funciones se usan los mismos cinco rangos para ajustar 
-\begin_inset Formula $C$
+ y se comparan sus errores absolutos;
+ la forma general es 
+\begin_inset Formula $f(r)=\frac{C}{(r+\beta)^{\gamma}}$
 \end_inset
 
-.
- Esta vez se promedian los productos de cada recuento por 
-\begin_inset Formula $r+2$
+ (Zipf es 
+\begin_inset Formula $\beta=0,\ \gamma=1$
 \end_inset
 
- y sale 
-\begin_inset Formula $C=159{,}2$
-\end_inset
-
-.
- Después se comprueban dos rangos que quedaron fuera del ajuste.
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="3" columns="4">
-<features tabularvalignment="middle">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Rango
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Recuento observado
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\nicefrac{87{,}6}{r}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\nicefrac{159{,}2}{(r+2)}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-6
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-18
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-14,60
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-19,90
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-20
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-5
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-4,38
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-7,24
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Las parejas calculan los errores y explican en qué rango mejora la aproximación y en cuál empeora.
- Al terminar se presenta la ley de Zipf para la regularidad que exploraron con 
-\begin_inset Formula $\nicefrac{C}{r}$
-\end_inset
-
- y se muestra la forma más general de Zipf–Mandelbrot.
+).
 \begin_inset Foot
 status collapsed
 
@@ -1662,188 +1436,14 @@ key "Mandelbrot1953"
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula 
-\[
-f(r)=\frac{C}{(r+\beta)^{\gamma}}.
-\]
+\align center
+\begin_inset Graphics
+	filename diagrama_vocabulario_ley.pdf
+	width 32text%
 
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-\begin_inset Tabular
-<lyxtabular version="3" rows="4" columns="3">
-<features tabularvalignment="middle">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Parámetro
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Qué cambia
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Valor en el vocabulario ficticio
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $C$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Escala vertical de la gráfica
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $16$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\beta$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Desplazamiento del rango
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $2$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\gamma$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Ritmo de descenso de la función
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $1$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-El modelo 
-\begin_inset Formula $\nicefrac{C}{r}$
-\end_inset
-
- corresponde a 
-\begin_inset Formula $\beta=0$
-\end_inset
-
- y 
-\begin_inset Formula $\gamma=1$
-\end_inset
-
-.
- Si el rango desplazado 
-\begin_inset Formula $r+\beta$
-\end_inset
-
- se duplica,
- el valor de la función se divide por 
-\begin_inset Formula $2^{\gamma}$
-\end_inset
-
-.
 \end_layout
 
 \begin_layout Standard
@@ -1853,120 +1453,92 @@ Pistas para avanzar:
 \end_layout
 
 \begin_layout Itemize
-Se representa gráficamente la relación 
+Vuelven a mirar las gráficas del coche y del texto porque queremos unir la información de la sesión 4 (
 \begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
 \end_inset
 
- obtenida en la sesión 4 y se marcan las tres órdenes del coche.
- Las parejas explican qué pasa con la probabilidad cuando la información aumenta un bit.
- El eje horizontal mide información en bits.
- Al volver a la gráfica del texto,
- el eje horizontal indicará el rango de cada palabra.
-
-
+) con el rango y la frecuencia de las palabras del texto A.
+ Reforzamos la memoria y volvemos a explicar las gráficas si observamos que les cuesta.
 \end_layout
 
 \begin_layout Itemize
-Se recupera la decisión de asignar el código más corto a la orden más frecuente.
- Las parejas consultan la tabla del texto A para identificar las palabras de los primeros rangos y de algunos rangos más alejados y comparar sus longitudes.
- ¿Dónde abundan las palabras cortas?
- ¿Dónde empiezan a aparecer más palabras largas?
- Se ponen en común ejemplos de la tendencia y casos que muestran sus límites.
+Creamos un modelo más simple con el vocabulario binario ficticio porque el texto real depende de muchas cosas (gramática,
+ significado...) y así podemos imponer una regla clara —
+cada posición suma un bit y divide la probabilidad a la mitad—
+ para deducir qué ley de frecuencias produce.
+ Dirigimos aquí la construcción del modelo al pedirles que rellenen la tabla.
+\end_layout
+
+\begin_layout Itemize
+Buscan de dónde sale el 2 sumado al rango para ver que los finales de los escalones son 2,
+ 6 y 14 (el doble más 2),
+ y al sumar 2 pasan a 4,
+ 8 y 16,
+ que se duplican:
  
-\begin_inset Quotes fld
+\begin_inset Formula $\text{recuento}=\nicefrac{16}{r+2}$
 \end_inset
 
-De
-\begin_inset Quotes frd
+.
+ Aquí también guiamos con una tabla.
+\end_layout
+
+\begin_layout Itemize
+Contrastamos 
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
 \end_inset
 
  y 
-\begin_inset Quotes fld
+\begin_inset Formula $\nicefrac{159{,}2}{r+2}$
 \end_inset
 
-el
-\begin_inset Quotes frd
+ calculando el error absoluto.
+ Anticipar:
+ que ajusten C a ojo,
+ o que comprueben con los mismos rangos usados para ajustar.
+ Si ocurre:
+ sacar C promediando los productos recuento·(r+2) (sale 159,2) y comprobar en rangos fuera del ajuste (6 y 20).
+ Aclarar que no hay un modelo «mejor»: C/(r+2) ajusta mejor al principio del ranking y C/r en la cola;
+ Zipf–Mandelbrot
+\begin_inset Formula $f(r)=\frac{C}{(r+\beta)^{\gamma}}$
 \end_inset
-
-,
- por ejemplo,
- tienen dos letras y aparecen 61 y 18 veces,
- respectivamente.
+ generaliza ambos (Zipf es
+\begin_inset Formula $\beta=0,\ \gamma=1$
+\end_inset
+;
+ el del vocabulario ficticio,
+\begin_inset Formula $\beta=2,\ \gamma=1$
+\end_inset
+).
 \end_layout
 
 \begin_layout Itemize
-Se pregunta qué gráfica obtendríamos si la longitud determinara la frecuencia en un vocabulario ficticio.
- Se usan los signos 0 y 1 para escribir todas las palabras de una,
- dos o tres posiciones,
- separadas por espacios.
- Las parejas escriben las palabras de una y dos posiciones y explican cómo obtener las ocho de tres añadiendo un signo al final de cada palabra de dos posiciones.
-
-
-\end_layout
-
-\begin_layout Itemize
-Antes de completar la tabla,
- se pregunta qué grupo aportará más apariciones al texto.
- Cada palabra larga aparece menos veces,
- pero hay más palabras largas distintas.
- La tabla permite comprobar cómo se compensan ambos efectos.
-\end_layout
-
-\begin_layout Itemize
-Las parejas recuperan de dónde salen esos números.
- Hasta dos posiciones hay 
-\begin_inset Formula $2+4=6$
+Como cierre de la sesión hacemos un resumen de los pasos que hemos tomado:
+ creamos el vocabulario ficticio como modelo y deducimos 
+\begin_inset Formula $\text{recuento}=\nicefrac{16}{r+2}$
 \end_inset
 
- palabras.
- Al duplicar ese total se obtiene 
-\begin_inset Formula $4+8=12$
+;
+ contrastamos en el texto real 
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
 \end_inset
 
-,
- que cuenta las palabras de dos y tres posiciones.
- Para llegar a las 14 palabras de hasta tres posiciones todavía hay que incluir las dos palabras de una posición.
- Por eso,
- cada rango final es el doble del anterior más 2.
-\end_layout
-
-\begin_layout Itemize
-Las parejas prueban la fórmula en otro punto.
- En el rango 1,
- por ejemplo,
- el recuento es 4 y la fórmula da 
-\begin_inset Formula $\nicefrac{16}{3}\approx5{,}33$
+ con 
+\begin_inset Formula $\nicefrac{159{,}2}{r+2}$
 \end_inset
 
-.
- Se pide señalar en el dibujo dónde vale la igualdad y cómo se leen los demás puntos.
-\end_layout
-
-\begin_layout Itemize
-Se puede preguntar qué exponente haría falta si,
- con el mismo vocabulario,
- cada posición adicional redujera el recuento a la cuarta parte.
- Cuando el rango desplazado se duplica,
- dividir el recuento por 4 corresponde a 
-\begin_inset Formula $\gamma=2$
+ calculando errores;
+ y presentamos la forma general de Zipf–Mandelbrot 
+\begin_inset Formula $f(r)=\frac{C}{(r+\beta)^{\gamma}}$
 \end_inset
 
-,
- porque 
-\begin_inset Formula $2^{2}=4$
+ (Zipf es 
+\begin_inset Formula $\beta=0,\ \gamma=1$
 \end_inset
 
-.
- El desplazamiento sigue siendo 2 porque se cuentan las mismas palabras.
-\end_layout
-
-\begin_layout Itemize
-Como cierre del portafolio,
- cada estudiante escribe qué regla se impuso en el vocabulario,
- qué relación se dedujo de ella y qué ocurrió al probar una función de esa forma con el texto real.
- Después elige un dato,
- una gráfica o un cálculo del portafolio y explica qué idea sobre las frecuencias,
- el modelo o la codificación le ayudó a confirmar o revisar.
+).
+ Después,
+ la reflexión individual para el portafolio.
 \end_layout
 
 \begin_layout Standard

@@ -1092,7 +1092,7 @@ $log_b(a) = log_c(a)/log_c(b)$
 status open
 
 \begin_layout Plain Layout
-$log_{1/2} (p(D)) = log_10(p(D))/log_10(1/2)$
+$log_{1/2} (p(D)) = log_{10}(p(D))/log_{10}(1/2)$
 \end_layout
 
 \end_inset
