@@ -126,9 +126,7 @@ NUESTRO RETO
 \end_layout
 
 \begin_layout Subparagraph
-1.
- ¿Y en otro circuito?
-
+¿Y en otro circuito?
 \end_layout
 
 \begin_layout Standard
@@ -143,8 +141,7 @@ Compara dos recorridos:
 \end_layout
 
 \begin_layout Standard
-1.
- ¿Qué orden predominaría en cada recorrido?
+¿Qué orden predominaría en cada recorrido?
  Justifica tu respuesta.
 \end_layout
 
@@ -282,13 +279,11 @@ ________
 \end_layout
 
 \begin_layout Standard
-2.
- Dibuja en el espacio de tu cuaderno dos diagramas de barras y compara el segundo con el de la sesión 3.
+Dibuja en el espacio de tu cuaderno dos diagramas de barras y compara el segundo con el de la sesión 3.
 \end_layout
 
 \begin_layout Subparagraph
-2.
- Un mando que elige al azar
+Un mando que elige al azar
 \end_layout
 
 \begin_layout Standard
@@ -299,14 +294,12 @@ Imagina un mando que elige A,
 \end_layout
 
 \begin_layout Standard
-1.
- ¿Cuál sería la probabilidad de cada orden?
+¿Cuál sería la probabilidad de cada orden?
   P(A) = ______  P(D) = ______  P(I) = ______
 \end_layout
 
 \begin_layout Standard
-2.
- Si un código asigna 1 bit a una orden y 2 bits a cada una de las otras,
+Si un código asigna 1 bit a una orden y 2 bits a cada una de las otras,
  ¿importa cuál recibe el código más corto?
  ¿Por qué?
 \end_layout
@@ -320,8 +313,7 @@ ________________________________________________________________________________
 \end_layout
 
 \begin_layout Subparagraph
-3.
- Cuatro tarjetas y preguntas de sí/no
+Cuatro tarjetas y preguntas de sí/no
 \end_layout
 
 \begin_layout Standard
@@ -333,8 +325,7 @@ Se elige al azar una tarjeta entre 1,
 \end_layout
 
 \begin_layout Standard
-1.
- Escribe una primera pregunta que divida las cuatro tarjetas en dos grupos iguales.
+Escribe una primera pregunta que divida las cuatro tarjetas en dos grupos iguales.
 \end_layout
 
 \begin_layout Standard
@@ -342,8 +333,7 @@ ________________________________________________________________________________
 \end_layout
 
 \begin_layout Standard
-2.
- ¿Qué segunda pregunta harías según la primera respuesta?
+¿Qué segunda pregunta harías según la primera respuesta?
  Dibuja un pequeño árbol de decisiones.
 \end_layout
 
@@ -356,8 +346,7 @@ ________________________________________________________________________________
 \end_layout
 
 \begin_layout Standard
-3.
- ¿Por qué una sola pregunta no es suficiente?
+¿Por qué una sola pregunta no es suficiente?
  ¿Por qué dos sí pueden bastar?
 \end_layout
 
@@ -496,8 +485,7 @@ Probabilidad de cada tarjeta
 \end_layout
 
 \begin_layout Standard
-4.
- Completa la regularidad:
+Completa la regularidad:
  p = (1/2)ⁿ.
  ¿Qué representa n?
 \end_layout
@@ -511,8 +499,7 @@ ________________________________________________________________________________
 \end_layout
 
 \begin_layout Subparagraph
-4.
- Medir la información de las órdenes
+Medir la información de las órdenes
 \end_layout
 
 \begin_layout Standard
@@ -522,8 +509,7 @@ En la sesión 3 encontramos P(A)=1/2,
 \end_layout
 
 \begin_layout Standard
-1.
- Completa la tabla.
+Completa la tabla.
  Recuerda que (1/2)ⁿ = p y que 
 \begin_inset Formula $n=\log_{1/2}p$
 \end_inset
@@ -663,8 +649,7 @@ ________
 \end_layout
 
 \begin_layout Standard
-2.
- Para D,
+Para D,
  ¿por qué el valor de n está entre 1 y 2?
  Razona usando 1/2,
  3/8 y 1/4.
@@ -679,8 +664,7 @@ ________________________________________________________________________________
 \end_layout
 
 \begin_layout Standard
-3.
- Si sabes con certeza que el coche seguirá recto,
+Si sabes con certeza que el coche seguirá recto,
  P(A)=1.
  ¿Cuánta información aporta recibir A?
  ¿Por qué?
@@ -707,8 +691,7 @@ En nuestro registro había 16 órdenes:
 \end_layout
 
 \begin_layout Standard
-1.
- Imagina una tira de 16 casillas.
+Imagina una tira de 16 casillas.
  Divide la tira en tres partes (8,
  6 y 2 casillas).
  Sobre cada parte dibuja un rectángulo de altura I(p).
@@ -742,8 +725,7 @@ Espacio para la representación:
 \end_layout
 
 \begin_layout Standard
-2.
- Calcula la información media o entropía (H):
+Calcula la información media o entropía (H):
 \end_layout
 
 \begin_layout Standard
@@ -751,8 +733,7 @@ H = (8/16) · I(A) + (6/16) · I(D) + (2/16) · I(I) = __________ bits/orden
 \end_layout
 
 \begin_layout Standard
-3.
- El código variable de la sesión 3 necesitaba 24 bits para 16 órdenes:
+El código variable de la sesión 3 necesitaba 24 bits para 16 órdenes:
  24/16 = 1,5 bits por orden.
  ¿Es lo mismo la información media H que la longitud media de ese código?
  Explícalo.
@@ -786,176 +767,71 @@ ________________________________________________________________________________
 ________________________________________________________________________________
 \end_layout
 
-\begin_layout Standard
-
-\series bold
-Producto de la sesión:
- esbozos de frecuencias,
- árbol de decisiones,
- tabla de información y cálculo razonado de H.
-\series default
-
-\end_layout
 
 \begin_layout Subparagraph
 Notas para el docente
 \end_layout
 
 \begin_layout Standard
-Se retoma la pregunta con la que terminó la sesión 3.
- ¿Esperaríamos las mismas frecuencias en cualquier recorrido?
- Las parejas comparan una recta con un circuito rectangular de rectas largas y cuatro curvas suavizadas.
- Esbozan cómo serían las barras de A,
- D e I en cada caso y justifican qué orden predominaría.
-\begin_inset Foot
-status collapsed
 
-\begin_layout Plain Layout
-CE3,
- criterio 3.1,
- y CE7,
- criterio 7.1.
- E.1,
- interpretación de gráficos estadísticos.
- Se recupera el diagrama de barras del coche.
+\series bold
+Hilo conductor.
+
+\series default
+ De los recorridos del coche se pasa a medir cuánta información aporta cada orden:
+ se comparan una recta y un circuito,
+ se prueba un mando equiprobable y el juego de las cuatro tarjetas,
+ se deduce p = (1/2)ⁿ y la información en bits de A, D e I,
+ y se cierra con la información media H y en qué se distingue de la longitud media del código de la sesión 3.
+ (Vinculación curricular:
+ CE2,
+ criterio 2.1;
+ CE3,
+ criterio 3.1;
+ CE7,
+ criterio 7.1;
+ saberes A.2,
+ E.1 y E.2.)
 \end_layout
 
-\end_inset
 
-
+\begin_layout Enumerate
+Comparar recorridos: esbozar las barras de A, D e I en una recta y en un circuito rectangular.
 \end_layout
 
-\begin_layout Standard
-Si el receptor sabe que el coche va a recorrer una recta,
- puede anticipar que todas las órdenes de movimiento serán A.
- Recibir la siguiente A no añade información sobre qué orden toca.
- En el circuito rectangular,
- recorrido en el sentido de las agujas del reloj,
- cabe esperar sobre todo A,
- después D para tomar las curvas y,
- ocasionalmente,
- I para iniciar un adelantamiento.
- Se espera que el alumnado reconozca en este segundo caso un reparto parecido al del registro de la sesión 3.
- Se proyecta su diagrama para comparar los esbozos con los datos.
+
+\begin_layout Enumerate
+Un mando equiprobable: cuándo importa qué orden recibe el código más corto.
 \end_layout
+
+
+\begin_layout Enumerate
+Cuatro tarjetas y preguntas de sí/no: deducir la regularidad p = (1/2)ⁿ.
+\end_layout
+
+
+\begin_layout Enumerate
+Medir la información de las órdenes: la tabla de I(p) y el exponente n = log de p en base 1/2.
+\end_layout
+
+
+\begin_layout Enumerate
+Información media de una orden: la tira de 16 casillas, el cálculo de H y la comparación con los 1,5 bits/orden del código.
+\end_layout
+
 
 \begin_layout Standard
 
 \series bold
-Producto.
+Información y probabilidad.
 
 \series default
- Dos esbozos y una explicación de por qué cambiaría el reparto de órdenes.
+ De las barras de probabilidad a los bits:
+ con p = (1/2)ⁿ a cada orden le corresponden n bits de información,
+ y la media H (suma de p·I(p)) se interpreta como suma de áreas sobre la tira de 16 casillas.
+ Después se compara H con la longitud media del código de la sesión 3.
 \end_layout
 
-\begin_layout Standard
-Se pide que imaginen un trazado muy irregular.
- ¿Qué tendría que ocurrir para que las tres órdenes fueran igual de probables?
- Un recorrido puede ser sinuoso y acumular más giros en un sentido.
- Para construir un caso equiprobable,
- se invierte el procedimiento.
- Primero se eligen las órdenes y,
- a partir de ellas,
- se imagina qué trayectoria dibujaría el coche.
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-CE3,
- criterio 3.1.
- E.2,
- probabilidad y toma de decisiones.
- Se razona sobre un mando con elecciones equiprobables.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Se considera un mando que elige A,
- D o I al azar,
- con la misma probabilidad en cada paso.
- Las parejas pueden imaginar que sacan una de tres tarjetas y la devuelven antes de la siguiente elección.
- Basta esbozar en la pizarra el efecto de unas pocas órdenes.
- La trayectoria puede cruzarse o quedar abierta.
-\end_layout
-
-\begin_layout Standard
-Se pregunta qué orden elegirían para darle el código más corto.
- Si se mantiene un código de un bit y dos de dos bits,
- el coste medio es el mismo se reserve el código corto para A,
- D o I,
- porque las tres órdenes son igual de probables.
- En el registro de la sesión 3,
- en cambio,
- A era la orden más frecuente y asignarle el código más corto reducía más el coste.
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-Producto.
-
-\series default
- Una justificación de cuándo importa qué orden recibe el código más corto.
-\end_layout
-
-\begin_layout Standard
-Se recuerda que el primer bit del código del coche separaba ocho avances rectos de ocho giros.
- Se plantea ahora un experimento mental para encontrar la manera más eficiente de comunicar cuál de cuatro tarjetas numeradas del 1 al 4 se ha elegido al azar.
- El receptor puede hacer preguntas de sí o no y cada respuesta se transmite con un dígito binario,
- 0 o 1.
- Se busca garantizar que pueda identificar cualquier tarjeta con el menor número de respuestas posible.
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-CE2,
- criterio 2.1,
- y CE7,
- criterio 7.1.
- E.2,
- recuento y diagramas.
- Las tarjetas se usan como experimento mental.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Las parejas proponen una primera pregunta y comprueban qué opciones quedarían con cada respuesta.
- Una posibilidad es 
-\begin_inset Quotes fld
-\end_inset
-
-¿La tarjeta es la 1 o la 2?
-\begin_inset Quotes frd
-\end_inset
-
-.
- Si la respuesta es sí,
- quedan la 1 y la 2.
- Si es no,
- quedan la 3 y la 4.
- En cualquiera de los dos casos,
- una segunda pregunta identifica la tarjeta.
-\end_layout
-
-\begin_layout Standard
-Se explica por qué la estrategia es óptima para ese objetivo.
- Una sola respuesta ofrece dos resultados posibles.
- Con dos respuestas podemos distinguir cuatro secuencias,
- 00,
- 01,
- 10 y 11.
- Repartir las candidatas en dos grupos de dos permite aprovechar las cuatro secuencias.
- Si la primera pregunta separara una tarjeta de las otras tres,
- todavía quedaría una rama con tres candidatas que una sola respuesta no podría distinguir.
-\end_layout
 
 \begin_layout Standard
 Se recoge el patrón en una tabla.
@@ -1134,35 +1010,11 @@ donde
 \end_layout
 
 \begin_layout Standard
-
-\series bold
-Producto.
-
-\series default
- Un código para las cuatro tarjetas y una explicación de por qué dos respuestas son suficientes y una sola no basta.
-\end_layout
-
-\begin_layout Standard
 Se dibuja una barra de altura 1,
  que representa la certeza total,
  y se recuperan las tres barras del coche.
  Ahora se procede al revés que en el juego.
  Se conoce la altura de cada barra y se busca el exponente que permite llegar a ella.
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-CE2,
- criterio 2.1.
- A.2,
- relación entre potencias y logaritmos.
- Se acota y comprueba el exponente.
- Se usan las barras de probabilidad y,
- si hace falta,
- la calculadora.
-\end_layout
-
-\end_inset
 
 
 \end_layout
@@ -1331,15 +1183,6 @@ key "3Blue1Brown"
 \end_layout
 
 \begin_layout Standard
-
-\series bold
-Producto.
-
-\series default
- Los tres valores de información y una justificación visual de por qué el de D cae entre 1 y 2.
-\end_layout
-
-\begin_layout Standard
 Se plantea la pregunta 
 \begin_inset Quotes fld
 \end_inset
@@ -1355,23 +1198,6 @@ Si elegimos al azar una de las dieciséis posiciones del registro,
  seis a D y dos al giro a la izquierda.
  Las dieciséis posiciones cuentan por igual,
  de modo que cada tipo de orden pesa en la media según cuántas casillas ocupa.
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-CE2,
- criterio 2.1,
- y CE7,
- criterio 7.1.
- A.2,
- operaciones,
- y E.1,
- análisis gráfico.
- Se interpreta la media mediante áreas.
- La entropía es una aplicación contextualizada.
-\end_layout
-
-\end_inset
 
 
 \end_layout
@@ -1437,10 +1263,136 @@ Cada estudiante compara el resultado con los
 \begin_layout Standard
 
 \series bold
-Producto.
+Pistas para avanzar:
+\end_layout
+
+\begin_layout Itemize
+Se retoma la pregunta con la que terminó la sesión 3.
+ ¿Esperaríamos las mismas frecuencias en cualquier recorrido?
+ Las parejas comparan una recta con un circuito rectangular de rectas largas y cuatro curvas suavizadas.
+ Esbozan cómo serían las barras de A,
+ D e I en cada caso y justifican qué orden predominaría.
+
+
+\end_layout
+
+\begin_layout Itemize
+Si el receptor sabe que el coche va a recorrer una recta,
+ puede anticipar que todas las órdenes de movimiento serán A.
+ Recibir la siguiente A no añade información sobre qué orden toca.
+ En el circuito rectangular,
+ recorrido en el sentido de las agujas del reloj,
+ cabe esperar sobre todo A,
+ después D para tomar las curvas y,
+ ocasionalmente,
+ I para iniciar un adelantamiento.
+ Se espera que el alumnado reconozca en este segundo caso un reparto parecido al del registro de la sesión 3.
+ Se compara con el diagrama del registro de la sesión 3.
+\end_layout
+
+\begin_layout Itemize
+Se pide que imaginen un trazado muy irregular.
+ ¿Qué tendría que ocurrir para que las tres órdenes fueran igual de probables?
+ Un recorrido puede ser sinuoso y acumular más giros en un sentido.
+ Para construir un caso equiprobable,
+ se invierte el procedimiento.
+ Primero se eligen las órdenes y,
+ a partir de ellas,
+ se imagina qué trayectoria dibujaría el coche.
+
+
+\end_layout
+
+\begin_layout Itemize
+Se considera un mando que elige A,
+ D o I al azar,
+ con la misma probabilidad en cada paso.
+ Las parejas pueden imaginar que sacan una de tres tarjetas y la devuelven antes de la siguiente elección.
+ Basta esbozar en la pizarra el efecto de unas pocas órdenes.
+ La trayectoria puede cruzarse o quedar abierta.
+\end_layout
+
+\begin_layout Itemize
+Se pregunta qué orden elegirían para darle el código más corto.
+ Si se mantiene un código de un bit y dos de dos bits,
+ el coste medio es el mismo se reserve el código corto para A,
+ D o I,
+ porque las tres órdenes son igual de probables.
+ En el registro de la sesión 3,
+ en cambio,
+ A era la orden más frecuente y asignarle el código más corto reducía más el coste.
+\end_layout
+
+\begin_layout Itemize
+Se recuerda que el primer bit del código del coche separaba ocho avances rectos de ocho giros.
+ Se plantea ahora un experimento mental para encontrar la manera más eficiente de comunicar cuál de cuatro tarjetas numeradas del 1 al 4 se ha elegido al azar.
+ El receptor puede hacer preguntas de sí o no y cada respuesta se transmite con un dígito binario,
+ 0 o 1.
+ Se busca garantizar que pueda identificar cualquier tarjeta con el menor número de respuestas posible.
+
+
+\end_layout
+
+\begin_layout Itemize
+Las parejas proponen una primera pregunta y comprueban qué opciones quedarían con cada respuesta.
+ Una posibilidad es 
+\begin_inset Quotes fld
+\end_inset
+
+¿La tarjeta es la 1 o la 2?
+\begin_inset Quotes frd
+\end_inset
+
+.
+ Si la respuesta es sí,
+ quedan la 1 y la 2.
+ Si es no,
+ quedan la 3 y la 4.
+ En cualquiera de los dos casos,
+ una segunda pregunta identifica la tarjeta.
+\end_layout
+
+\begin_layout Itemize
+Se explica por qué la estrategia es óptima para ese objetivo.
+ Una sola respuesta ofrece dos resultados posibles.
+ Con dos respuestas podemos distinguir cuatro secuencias,
+ 00,
+ 01,
+ 10 y 11.
+ Repartir las candidatas en dos grupos de dos permite aprovechar las cuatro secuencias.
+ Si la primera pregunta separara una tarjeta de las otras tres,
+ todavía quedaría una rama con tres candidatas que una sola respuesta no podría distinguir.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
 
 \series default
- Representación de la media con áreas,
+ La ficha completada se añade al portafolio.
+ En concreto,
+ recoge:
+\end_layout
+
+\begin_layout Itemize
+Dos esbozos y una explicación de por qué cambiaría el reparto de órdenes.
+\end_layout
+
+\begin_layout Itemize
+Una justificación de cuándo importa qué orden recibe el código más corto.
+\end_layout
+
+\begin_layout Itemize
+Un código para las cuatro tarjetas y una explicación de por qué dos respuestas son suficientes y una sola no basta.
+\end_layout
+
+\begin_layout Itemize
+Los tres valores de información y una justificación visual de por qué el de D cae entre 1 y 2.
+\end_layout
+
+\begin_layout Itemize
+Representación de la media con áreas,
  cálculo de 
 \begin_inset Formula $H$
 \end_inset

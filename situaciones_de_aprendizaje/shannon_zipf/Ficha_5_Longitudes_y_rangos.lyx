@@ -129,20 +129,18 @@ NUESTRO RETO
 \end_layout
 
 \begin_layout Subparagraph
-1.
- Del coche al texto
+Del coche al texto
 \end_layout
 
 \begin_layout Standard
 Recupera la relación p = (1/2)ⁿ de la sesión 4.
- Observa las gráficas que proyecta el docente:
+ Observa las dos gráficas:
  una relaciona probabilidad e información de las órdenes;
  la otra representa frecuencia relativa y rango de las palabras del texto A.
 \end_layout
 
 \begin_layout Standard
-1.
- ¿Qué ocurre con la probabilidad cuando la información aumenta un bit?
+¿Qué ocurre con la probabilidad cuando la información aumenta un bit?
 \end_layout
 
 \begin_layout Standard
@@ -153,8 +151,7 @@ Recupera la relación p = (1/2)ⁿ de la sesión 4.
 \end_layout
 
 \begin_layout Standard
-2.
- ¿Qué representa el eje horizontal en cada una de las dos gráficas?
+¿Qué representa el eje horizontal en cada una de las dos gráficas?
 \end_layout
 
 \begin_layout Standard
@@ -165,8 +162,7 @@ Recupera la relación p = (1/2)ⁿ de la sesión 4.
 \end_layout
 
 \begin_layout Standard
-3.
- Consulta la tabla del texto A.
+Consulta la tabla del texto A.
  ¿En qué rangos abundan palabras cortas?
  Busca también ejemplos que no sigan la tendencia.
 \end_layout
@@ -186,8 +182,7 @@ Recupera la relación p = (1/2)ⁿ de la sesión 4.
 \end_layout
 
 \begin_layout Subparagraph
-2.
- Un vocabulario binario ficticio
+Un vocabulario binario ficticio
 \end_layout
 
 \begin_layout Standard
@@ -435,9 +430,7 @@ Antes de calcular:
 \end_layout
 
 \begin_layout Subparagraph
-3.
- ¿Por qué aparece un 2 sumado al rango?
-
+¿Por qué aparece un 2 sumado al rango?
 \end_layout
 
 \begin_layout Standard
@@ -452,8 +445,7 @@ Ordena las 14 palabras por frecuencia.
 \end_layout
 
 \begin_layout Standard
-1.
- ¿Qué relación observas entre los rangos finales 2,
+¿Qué relación observas entre los rangos finales 2,
  6 y 14?
 \end_layout
 
@@ -465,8 +457,7 @@ Ordena las 14 palabras por frecuencia.
 \end_layout
 
 \begin_layout Standard
-2.
- Suma 2 a cada rango final.
+Suma 2 a cada rango final.
  ¿Qué números obtienes?
  ¿Qué ocurre con el recuento al duplicarse el rango desplazado?
 \end_layout
@@ -662,8 +653,7 @@ Recuento
 \end_layout
 
 \begin_layout Standard
-3.
- Escribe la fórmula deducida para los finales de los escalones:
+Escribe la fórmula deducida para los finales de los escalones:
 \end_layout
 
 \begin_layout Standard
@@ -675,8 +665,7 @@ Recuento =
 \end_layout
 
 \begin_layout Standard
-4.
- Compruébala en el rango 1.
+Compruébala en el rango 1.
  ¿Coincide exactamente con el recuento real?
  Explica dónde se cumple la igualdad.
 \end_layout
@@ -696,9 +685,7 @@ Recuento =
 \end_layout
 
 \begin_layout Subparagraph
-4.
- ¿Mejora el ajuste en un texto real?
-
+¿Mejora el ajuste en un texto real?
 \end_layout
 
 \begin_layout Standard
@@ -917,8 +904,7 @@ Error absoluto
 \end_layout
 
 \begin_layout Standard
-1.
- ¿En qué rango mejora el segundo modelo?
+¿En qué rango mejora el segundo modelo?
  ¿En cuál empeora?
 \end_layout
 
@@ -930,8 +916,7 @@ Error absoluto
 \end_layout
 
 \begin_layout Standard
-2.
- La ley de Zipf-Mandelbrot tiene la forma
+La ley de Zipf-Mandelbrot tiene la forma
 \begin_inset Formula $f(r)=C/(r+\beta)^{\gamma}$
 \end_inset
 .
@@ -1083,8 +1068,7 @@ _____________________
 \end_layout
 
 \begin_layout Standard
-3.
- ¿Qué valores de
+¿Qué valores de
 \begin_inset Formula $β$
 \end_inset
  y
@@ -1132,45 +1116,71 @@ Explica qué regla impusimos al vocabulario ficticio,
 
 \end_layout
 
-\begin_layout Standard
-Producto:
- gráfica y tabla del vocabulario,
- deducción y comprobación del modelo,
- comparación de errores y reflexión individual.
-\end_layout
 
 \begin_layout Subparagraph
 Notas para el docente
 \end_layout
 
 \begin_layout Standard
-Se representa gráficamente la relación 
-\begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
-\end_inset
 
- obtenida en la sesión 4 y se marcan las tres órdenes del coche.
- Las parejas explican qué pasa con la probabilidad cuando la información aumenta un bit.
- El eje horizontal mide información en bits.
- Al volver a la gráfica del texto,
- el eje horizontal indicará el rango de cada palabra.
-\begin_inset Foot
-status collapsed
+\series bold
+Hilo conductor.
 
-\begin_layout Plain Layout
-CE3,
- criterio 3.1,
- y CE6,
- criterio 6.2.
+\series default
+ Del coche de la sesión 4 al texto real:
+ se leen las gráficas de probabilidad e información de las órdenes y de rango y frecuencia del texto A,
+ se impone una regla en un vocabulario binario ficticio (cada posición añade un bit y divide la probabilidad a la mitad),
+ se deduce la ley recuento = 16/(r+2),
+ se contrasta con los modelos 87,6/r y 159,2/(r+2) calculando errores,
+ y se cierra con la forma general de Zipf–Mandelbrot y la reflexión individual del portafolio.
+ (Vinculación curricular:
+ CE2,
+ criterio 2.1;
+ CE3,
+ criterio 3.1;
+ CE6,
+ criterio 6.2;
+ CE7,
+ criterio 7.1;
+ CE8,
+ criterio 8.1;
+ saberes A.1,
  D.1,
- patrones,
- y E.1,
- lectura de representaciones.
- Se utilizan la gráfica exponencial y la tabla de palabras del texto A.
+ D.2,
+ D.5,
+ E.1 y E.2.)
 \end_layout
 
-\end_inset
+
+\begin_layout Enumerate
+Del coche al texto: leer las dos gráficas y consultar la tabla del texto A.
+\end_layout
 
 
+\begin_layout Enumerate
+Vocabulario binario ficticio: las palabras de una, dos y tres posiciones y su tabla.
+\end_layout
+
+
+\begin_layout Enumerate
+¿Por qué un 2 sumado al rango? Los escalones (2,4), (6,2) y (14,1) y la fórmula del recuento.
+\end_layout
+
+
+\begin_layout Enumerate
+¿Mejora el ajuste en un texto real? Comparar 87,6/r con 159,2/(r+2), calcular los errores y presentar Zipf–Mandelbrot.
+\end_layout
+
+
+\begin_layout Standard
+
+\series bold
+Modelos de frecuencia: de Zipf a Zipf–Mandelbrot.
+
+\series default
+ En el vocabulario ficticio cada posición adicional reduce la probabilidad a la mitad,
+ lo que produce la ley recuento = 16/(r+2);
+ sobre el texto A se ajustan 87,6/r y 159,2/(r+2) y se comparan sus errores.
 \end_layout
 
 
@@ -1185,77 +1195,11 @@ CE3,
 
 \end_layout
 
-
 \begin_layout Standard
 Cada punto de la gráfica del texto representa una forma distinta.
  Se han dibujado los quince primeros rangos,
  con frecuencias relativas calculadas sobre las 800 palabras del fragmento.
 \end_layout
-
-
-\begin_layout Standard
-Se recupera la decisión de asignar el código más corto a la orden más frecuente.
- Las parejas consultan la tabla del texto A para identificar las palabras de los primeros rangos y de algunos rangos más alejados y comparar sus longitudes.
- ¿Dónde abundan las palabras cortas?
- ¿Dónde empiezan a aparecer más palabras largas?
- Se ponen en común ejemplos de la tendencia y casos que muestran sus límites.
- 
-\begin_inset Quotes fld
-\end_inset
-
-De
-\begin_inset Quotes frd
-\end_inset
-
- y 
-\begin_inset Quotes fld
-\end_inset
-
-el
-\begin_inset Quotes frd
-\end_inset
-
-,
- por ejemplo,
- tienen dos letras y aparecen 61 y 18 veces,
- respectivamente.
-\end_layout
-
-
-\begin_layout Standard
-
-\series bold
-Producto.
-
-\series default
- Una lectura de las mitades en la gráfica del coche y una observación sobre longitud y frecuencia apoyada en ejemplos del texto.
-\end_layout
-
-
-\begin_layout Standard
-Se pregunta qué gráfica obtendríamos si la longitud determinara la frecuencia en un vocabulario ficticio.
- Se usan los signos 0 y 1 para escribir todas las palabras de una,
- dos o tres posiciones,
- separadas por espacios.
- Las parejas escriben las palabras de una y dos posiciones y explican cómo obtener las ocho de tres añadiendo un signo al final de cada palabra de dos posiciones.
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-CE3,
- criterio 3.1.
- D.1,
- pautas y regularidades,
- y E.2,
- recuento.
- Se construye un vocabulario ficticio a partir de sus reglas.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
 
 \begin_layout Standard
 Se propone una hipótesis para el modelo.
@@ -1265,16 +1209,6 @@ Se propone una hipótesis para el modelo.
  Se representa esta regla con un texto ficticio de 24 apariciones en el que cada palabra de una posición aparece cuatro veces,
  cada palabra de dos aparece dos veces y cada palabra de tres aparece una vez.
 \end_layout
-
-
-\begin_layout Standard
-Antes de completar la tabla,
- se pregunta qué grupo aportará más apariciones al texto.
- Cada palabra larga aparece menos veces,
- pero hay más palabras largas distintas.
- La tabla permite comprobar cómo se compensan ambos efectos.
-\end_layout
-
 
 \begin_layout Standard
 \begin_inset Tabular
@@ -1443,17 +1377,6 @@ Recuento del grupo
 
 \end_layout
 
-
-\begin_layout Standard
-
-\series bold
-Producto.
-
-\series default
- Tabla del vocabulario y explicación de por qué los tres grupos aportan el mismo número de apariciones.
-\end_layout
-
-
 \begin_layout Standard
 Se ordenan las catorce palabras por frecuencia y se representan los pares rango–recuento.
  Aparecen dos puntos de altura 4,
@@ -1473,24 +1396,9 @@ Se ordenan las catorce palabras por frecuencia y se representan los pares rango�
 \end_inset
 
 .
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-CE3,
- criterio 3.1,
- y CE7,
- criterio 7.1.
- D.2 y D.5,
- deducción y representación de modelos.
- Se comprueba dónde vale la igualdad.
-\end_layout
-
-\end_inset
 
 
 \end_layout
-
 
 \begin_layout Standard
 Se observa que los recuentos se reducen a la mitad,
@@ -1502,26 +1410,6 @@ Se observa que los recuentos se reducen a la mitad,
  Aquí los rangos van de 2 a 6 y de 6 a 14.
  Se pregunta qué operación permite pasar de un rango final al siguiente.
 \end_layout
-
-
-\begin_layout Standard
-Las parejas recuperan de dónde salen esos números.
- Hasta dos posiciones hay 
-\begin_inset Formula $2+4=6$
-\end_inset
-
- palabras.
- Al duplicar ese total se obtiene 
-\begin_inset Formula $4+8=12$
-\end_inset
-
-,
- que cuenta las palabras de dos y tres posiciones.
- Para llegar a las 14 palabras de hasta tres posiciones todavía hay que incluir las dos palabras de una posición.
- Por eso,
- cada rango final es el doble del anterior más 2.
-\end_layout
-
 
 \begin_layout Standard
 Se busca una manera de escribir esa relación como una duplicación exacta.
@@ -1562,7 +1450,6 @@ Se busca una manera de escribir esa relación como una duplicación exacta.
  Así se obtiene la relación para los finales de los escalones.
 \end_layout
 
-
 \begin_layout Standard
 \begin_inset Formula 
 \[
@@ -1573,32 +1460,6 @@ Se busca una manera de escribir esa relación como una duplicación exacta.
 
 
 \end_layout
-
-
-\begin_layout Standard
-Las parejas prueban la fórmula en otro punto.
- En el rango 1,
- por ejemplo,
- el recuento es 4 y la fórmula da 
-\begin_inset Formula $\nicefrac{16}{3}\approx5{,}33$
-\end_inset
-
-.
- Se pide señalar en el dibujo dónde vale la igualdad y cómo se leen los demás puntos.
-\end_layout
-
-
-\begin_layout Standard
-
-\series bold
-Producto.
-
-\series default
- Gráfica del vocabulario,
- explicación del origen del 2,
- deducción de la fórmula y comprobación en un rango intermedio.
-\end_layout
-
 
 \begin_layout Standard
 Se recupera la gráfica rango–frecuencia del fragmento A,
@@ -1627,26 +1488,9 @@ Se recupera la gráfica rango–frecuencia del fragmento A,
 
 .
  Después se comprueban dos rangos que quedaron fuera del ajuste.
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-CE2,
- criterio 2.1,
- y CE8,
- criterio 8.1.
- A.1,
- análisis de errores,
- y D.2,
- conclusiones a partir de un modelo.
- Se conserva la conclusión individual.
-\end_layout
-
-\end_inset
 
 
 \end_layout
-
 
 \begin_layout Standard
 \begin_inset Tabular
@@ -1783,7 +1627,6 @@ Recuento observado
 
 \end_layout
 
-
 \begin_layout Standard
 Las parejas calculan los errores y explican en qué rango mejora la aproximación y en cuál empeora.
  Al terminar se presenta la ley de Zipf para la regularidad que exploraron con 
@@ -1818,7 +1661,6 @@ key "Mandelbrot1953"
 
 \end_layout
 
-
 \begin_layout Standard
 \begin_inset Formula 
 \[
@@ -1829,7 +1671,6 @@ f(r)=\frac{C}{(r+\beta)^{\gamma}}.
 
 
 \end_layout
-
 
 \begin_layout Standard
 \begin_inset Tabular
@@ -1979,7 +1820,6 @@ Ritmo de descenso de la función
 
 \end_layout
 
-
 \begin_layout Standard
 El modelo 
 \begin_inset Formula $\nicefrac{C}{r}$
@@ -2006,8 +1846,103 @@ El modelo
 .
 \end_layout
 
-
 \begin_layout Standard
+
+\series bold
+Pistas para avanzar:
+\end_layout
+
+\begin_layout Itemize
+Se representa gráficamente la relación 
+\begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
+\end_inset
+
+ obtenida en la sesión 4 y se marcan las tres órdenes del coche.
+ Las parejas explican qué pasa con la probabilidad cuando la información aumenta un bit.
+ El eje horizontal mide información en bits.
+ Al volver a la gráfica del texto,
+ el eje horizontal indicará el rango de cada palabra.
+
+
+\end_layout
+
+\begin_layout Itemize
+Se recupera la decisión de asignar el código más corto a la orden más frecuente.
+ Las parejas consultan la tabla del texto A para identificar las palabras de los primeros rangos y de algunos rangos más alejados y comparar sus longitudes.
+ ¿Dónde abundan las palabras cortas?
+ ¿Dónde empiezan a aparecer más palabras largas?
+ Se ponen en común ejemplos de la tendencia y casos que muestran sus límites.
+ 
+\begin_inset Quotes fld
+\end_inset
+
+De
+\begin_inset Quotes frd
+\end_inset
+
+ y 
+\begin_inset Quotes fld
+\end_inset
+
+el
+\begin_inset Quotes frd
+\end_inset
+
+,
+ por ejemplo,
+ tienen dos letras y aparecen 61 y 18 veces,
+ respectivamente.
+\end_layout
+
+\begin_layout Itemize
+Se pregunta qué gráfica obtendríamos si la longitud determinara la frecuencia en un vocabulario ficticio.
+ Se usan los signos 0 y 1 para escribir todas las palabras de una,
+ dos o tres posiciones,
+ separadas por espacios.
+ Las parejas escriben las palabras de una y dos posiciones y explican cómo obtener las ocho de tres añadiendo un signo al final de cada palabra de dos posiciones.
+
+
+\end_layout
+
+\begin_layout Itemize
+Antes de completar la tabla,
+ se pregunta qué grupo aportará más apariciones al texto.
+ Cada palabra larga aparece menos veces,
+ pero hay más palabras largas distintas.
+ La tabla permite comprobar cómo se compensan ambos efectos.
+\end_layout
+
+\begin_layout Itemize
+Las parejas recuperan de dónde salen esos números.
+ Hasta dos posiciones hay 
+\begin_inset Formula $2+4=6$
+\end_inset
+
+ palabras.
+ Al duplicar ese total se obtiene 
+\begin_inset Formula $4+8=12$
+\end_inset
+
+,
+ que cuenta las palabras de dos y tres posiciones.
+ Para llegar a las 14 palabras de hasta tres posiciones todavía hay que incluir las dos palabras de una posición.
+ Por eso,
+ cada rango final es el doble del anterior más 2.
+\end_layout
+
+\begin_layout Itemize
+Las parejas prueban la fórmula en otro punto.
+ En el rango 1,
+ por ejemplo,
+ el recuento es 4 y la fórmula da 
+\begin_inset Formula $\nicefrac{16}{3}\approx5{,}33$
+\end_inset
+
+.
+ Se pide señalar en el dibujo dónde vale la igualdad y cómo se leen los demás puntos.
+\end_layout
+
+\begin_layout Itemize
 Se puede preguntar qué exponente haría falta si,
  con el mismo vocabulario,
  cada posición adicional redujera el recuento a la cuarta parte.
@@ -2025,8 +1960,7 @@ Se puede preguntar qué exponente haría falta si,
  El desplazamiento sigue siendo 2 porque se cuentan las mismas palabras.
 \end_layout
 
-
-\begin_layout Standard
+\begin_layout Itemize
 Como cierre del portafolio,
  cada estudiante escribe qué regla se impuso en el vocabulario,
  qué relación se dedujo de ella y qué ocurrió al probar una función de esa forma con el texto real.
@@ -2035,20 +1969,38 @@ Como cierre del portafolio,
  el modelo o la codificación le ayudó a confirmar o revisar.
 \end_layout
 
-
 \begin_layout Standard
 
 \series bold
-Producto.
+Producto:
 
 \series default
- Comparación de errores y reflexión individual que distinga hipótesis,
+ La ficha completada se añade al portafolio.
+ En concreto,
+ recoge:
+\end_layout
+
+\begin_layout Itemize
+Una lectura de las mitades en la gráfica del coche y una observación sobre longitud y frecuencia apoyada en ejemplos del texto.
+\end_layout
+
+\begin_layout Itemize
+Tabla del vocabulario y explicación de por qué los tres grupos aportan el mismo número de apariciones.
+\end_layout
+
+\begin_layout Itemize
+Gráfica del vocabulario,
+ explicación del origen del 2,
+ deducción de la fórmula y comprobación en un rango intermedio.
+\end_layout
+
+\begin_layout Itemize
+Comparación de errores y reflexión individual que distinga hipótesis,
  deducción y contraste y justifique,
  con un dato,
  una gráfica o un cálculo de su portafolio,
  una idea confirmada o revisada.
 \end_layout
-
 
 \end_body
 \end_document
