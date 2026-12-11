@@ -1484,8 +1484,14 @@ Buscan de dónde sale el 2 sumado al rango para ver que los finales de los escal
 .
  El +2 sale de contar las palabras de longitudes menores:
  si un grupo tiene m palabras de su longitud,
- antes hay
-\begin_inset Formula $2+4+dots+2^{k-1}=m-2$
+ antes hay 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$2+4+...+2^{k-1} = m-2$
+\end_layout
+
 \end_inset
 
  palabras,
