@@ -835,7 +835,7 @@ status open
 \begin_layout Plain Layout
 $
 \backslash
-hat(n) = C/r,
+hat{n}(r) = C/r,
  C 
 \backslash
 in 
@@ -1286,9 +1286,11 @@ Explica qué regla impusimos al vocabulario ficticio,
 ¿Existe un modelo «mejor» entre 
 \begin_inset Formula $\nicefrac{87{,}6}{r}$
 \end_inset
+
  y 
 \begin_inset Formula $\nicefrac{159{,}2}{r+2}$
 \end_inset
+
 ?
  ¿Qué fórmula general los reúne a ambos?
 \end_layout
@@ -1480,6 +1482,15 @@ Buscan de dónde sale el 2 sumado al rango para ver que los finales de los escal
 \end_inset
 
 .
+ El +2 sale de contar las palabras de longitudes menores:
+ si un grupo tiene m palabras de su longitud,
+ antes hay
+\begin_inset Formula $2+4+dots+2^{k-1}=m-2$
+\end_inset
+
+ palabras,
+ así que su último rango es (m-2)+m = 2m-2 y r+2 = 2m:
+ el rango desplazado es el doble del número de palabras del grupo.
  Aquí también guiamos con una tabla.
 \end_layout
 
@@ -1498,17 +1509,21 @@ Contrastamos
  o que comprueben con los mismos rangos usados para ajustar.
  Si ocurre:
  sacar C promediando los productos recuento·(r+2) (sale 159,2) y comprobar en rangos fuera del ajuste (6 y 20).
- Aclarar que no hay un modelo «mejor»: C/(r+2) ajusta mejor al principio del ranking y C/r en la cola;
+ Aclarar que no hay un modelo «mejor»:
+ C/(r+2) ajusta mejor al principio del ranking y C/r en la cola;
  Zipf–Mandelbrot
 \begin_inset Formula $f(r)=\frac{C}{(r+\beta)^{\gamma}}$
 \end_inset
+
  generaliza ambos (Zipf es
 \begin_inset Formula $\beta=0,\ \gamma=1$
 \end_inset
+
 ;
  el del vocabulario ficticio,
 \begin_inset Formula $\beta=2,\ \gamma=1$
 \end_inset
+
 ).
 \end_layout
 
