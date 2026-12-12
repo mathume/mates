@@ -1,0 +1,241 @@
+% informe_lectura_libro.tex — PLANTILLA del informe de lectura de una obra narrativa
+% con contenido matemático (formato APA 7, 7.ª edición)
+% Enunciado: informes/Lectura libro.pdf
+% Para compilar:
+%   pdflatex -interaction=nonstopmode informe_lectura_libro.tex   (dos veces, por el índice)
+%
+% Citas en el texto (APA 7): (Apellido, año) para paráfrasis; (Apellido, año, p. xx)
+% para cita textual; mismo autor, varios años: (Apellido, año a, año b).
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{mathptmx}                 % Times New Roman (APA 7)
+\usepackage[margin=2.54cm,headheight=16pt]{geometry}  % márgenes de 1 pulgada (APA 7)
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{setspace}
+\PassOptionsToPackage{hyphens}{url}    % las URL largas pueden partirse
+\usepackage[hidelinks,bookmarks=true]{hyperref}
+
+\doublespacing                        % interlineado doble (APA 7)
+\setlength{\parindent}{1.27cm}        % sangría de primera línea de 0.5" (APA 7)
+\emergencystretch=3em                 % evita que las URL desborden la margen
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\MakeUppercase{Análisis de una obra narrativa}}  % running head (APA 7: título abreviado en mayúsculas, máx. 50 caracteres)
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+% APA 7: nivel 1 centrado y en negrita; nivel 2 a la izquierda en negrita
+\titleformat{\section}{\Large\bfseries\centering}{}{0pt}{}
+\titlespacing{\section}{0pt}{14pt}{6pt}
+\titleformat{\subsection}{\large\bfseries}{}{0pt}{}
+
+% sangría francesa para las referencias (APA 7)
+\newenvironment{refsapa}{\begin{list}{}{\setlength{\leftmargin}{1.27cm}\setlength{\itemindent}{-1.27cm}}}{\end{list}}
+
+\begin{document}
+
+% ================= PORTADA (APA 7, trabajo de estudiante) =================
+\begin{titlepage}
+\thispagestyle{fancy}
+\centering
+\vspace*{3cm}
+{\Large\bfseries Análisis de una obra narrativa con contenido matemático:\\[0.3cm]
+potencial didáctico para la enseñanza de las matemáticas}\\[2cm]
+Sebastian Mitterle\\
+sebastian.mitterle1@alu.uclm.es\\[1cm]
+Departamento de Educación, Universidad de Castilla-La Mancha\\[1cm]
+\textbf{Diseño y Desarrollo Curricular de Matemáticas I}\\
+Docente: José Luis González Fernández\\[1cm]
+Curso 2026/2027\\[1cm]
+[Fecha de entrega: dd/mm/aaaa]
+\end{titlepage}
+
+% ================= ÍNDICE =================
+\newpage
+\tableofcontents
+\newpage
+
+% ================= 1. FICHA BIBLIOGRÁFICA =================
+\section{Ficha bibliográfica}
+% Datos de la obra elegida. Título, autor/a, año y editorial deben coincidir
+% con la referencia de la obra en el apartado de Referencias.
+\begin{center}
+\begin{tabular}{@{}p{4.2cm}p{10.3cm}@{}}
+\toprule
+\textbf{Campo} & \textbf{Dato} \\
+\midrule
+Título              & \emph{La medición del mundo} \\
+Título original     & \emph{Die Vermessung der Welt} \\
+Autor/a             & Kehlmann, Daniel \\
+Año de publicación  & 2024 \\
+Editorial           & Random House \\
+ISBN                & 8439743017 \\
+% verifica la edición real de la obra que manejas
+Edición             & 1.ª ed. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+% Figura opcional: portada de la edición utilizada
+% \begin{figure}[H]
+%   \centering
+%   \includegraphics[width=0.35\textwidth]{assets/portada_libro.png}
+%   \caption{Portada de la edición utilizada de la obra.}
+% \end{figure}
+
+% ================= 2. BIOGRAFÍA DEL AUTOR/A =================
+\section{Biografía del autor}
+Daniel Kehlmann nació en Múnich en 1975, hijo de un director de televisión y una
+actriz. Vive en Viena, Berlín y Nueva York.
+Sus obras traducidas al castellano incluyen \emph{La medición del mundo} (Kehlmann,
+2024), \emph{Deberías haberte ido} y \emph{El director}. \emph{La medición del mundo}
+se ha traducido a más de 40 idiomas y es uno de los éxitos más grandes de la
+literatura alemana posguerra (Kehlmann, s. f.).
+
+
+
+% ================= 3. SINOPSIS =================
+\section{Sinopsis}
+% Máximo 200 palabras. Debe captar la esencia de la obra y su tono narrativo,
+% sin entrar en detalles irrelevantes ni destripar el final si no es necesario
+% para el análisis matemático.
+[La obra narra... Contexto, personajes principales, conflicto central y resolución.
+Menciona de pasada los elementos matemáticos que aparecen, sin analizarlos todavía.]
+
+% ================= 4. ANÁLISIS CURRICULAR Y MATEMÁTICO =================
+\section{Análisis curricular y matemático de la obra}
+
+\subsection{Elementos matemáticos identificados en la obra}
+% Describe los conceptos, situaciones o referencias matemáticas que aparecen en la
+% narración: explícitos (operaciones, fórmulas, problemas) e implícitos (patrones,
+% razonamientos, contextos numéricos). Céntrate en su posible aprovechamiento
+% didáctico. Cita capítulos o páginas: (Apellido, año, p. xx) o (p. xx) si ya se citó.
+\begin{itemize}
+  \item \textbf{[Elemento 1]:} [qué es, en qué capítulo/página aparece (p. xx) y cómo se presenta en la narración].
+  \item \textbf{[Elemento 2]:} [idem].
+  \item \textbf{[Elemento 3]:} [idem].
+\end{itemize}
+
+\subsection{Saberes básicos que se pueden trabajar}
+% Selecciona los saberes básicos del currículo de Matemáticas del curso propuesto:
+% ESO (RD 217/2022) o Bachillerato (RD 243/2022), junto con el decreto de currículo
+% de la comunidad autónoma. Organízalos por sentidos (numérico, de la medida,
+% algebraico, estocástico y socioafectivo) e indica el código del saber (p. ej.,
+% «A.2. Potencias, raíces y logaritmos»).
+\begin{itemize}
+  \item [Sentido numérico: saber básico X.Y — relación con el elemento matemático de la obra].
+  \item [Sentido algebraico: saber básico — idem].
+  \item [Sentido de la medida / estocástico: saber básico — idem].
+\end{itemize}
+
+\subsection{Competencias específicas asociadas}
+% Indica una o varias competencias específicas de la materia de Matemáticas (CE.M.x)
+% que se desarrollan al trabajar esta obra, y por qué.
+\begin{itemize}
+  \item \textbf{CE.M.[número]:} [nombre de la competencia] — [cómo la fomenta la obra].
+\end{itemize}
+
+\subsection{Curso o etapa educativa en que se puede abordar}
+% Propón un curso concreto (p. ej., 1.º ESO, 4.º ESO, 1.º de Bachillerato) y justifica
+% la elección en función de la complejidad matemática, el nivel lector y la madurez
+% del alumnado. Si la obra admite adaptaciones a otros niveles, indícalo.
+[Curso propuesto: ... Justificación: ...]
+
+\subsection{Justificación curricular}
+% Articula la propuesta con el currículo oficial vigente, citando la normativa:
+% LOMLOE (Ley Orgánica 3/2020), el real decreto de enseñanzas mínimas que corresponda
+% (RD 217/2022 para ESO / RD 243/2022 para Bachillerato), el decreto de currículo de
+% la comunidad autónoma y, en su caso, la programación del departamento.
+% Este apartado debe cerrar el análisis mostrando el valor didáctico y la viabilidad
+% de la propuesta en el aula.
+[La propuesta se articula con... (Apellido, año) o con la normativa citada: Real Decreto
+217/2022, art. x; Decreto 82/2022 de Castilla-La Mancha...]
+
+% ================= 5. JUSTIFICACIÓN DIDÁCTICA =================
+\section{Justificación didáctica}
+% Responde a estas preguntas:
+%  - ¿Por qué esta obra puede ser útil para enseñar matemáticas?
+%  - ¿Qué aporta en términos de motivación, contextualización, transversalidad o inclusión?
+%  - ¿Qué tipo de aprendizaje favorece (modelización, resolución de problemas,
+%    pensamiento crítico, trabajo cooperativo, etc.)?
+[La obra permite... porque... Favorece el aprendizaje mediante...]
+
+% ================= 6. PROPUESTA DE USO EN EL AULA =================
+\section{Propuesta de uso en el aula}
+
+\subsection{Modalidad de trabajo}
+% Lectura completa de la obra, lectura de fragmentos seleccionados, trabajo por
+% escenas o capítulos, lectura guiada en clase, club de lectura matemática...
+[Modalidad elegida y organización temporal (n.º de sesiones, lectura en casa vs. en clase).]
+
+\subsection{Actividades diseñadas}
+% Problemas contextualizados, debates, proyectos, dramatizaciones, bitácora de lectura
+% matemática, exposiciones... Para cada actividad indica: objetivo, desarrollo,
+% agrupamiento, duración y producto esperado.
+\begin{itemize}
+  \item \textbf{Actividad 1 — [nombre]:} [descripción, duración, agrupamiento, producto].
+  \item \textbf{Actividad 2 — [nombre]:} [idem].
+  \item \textbf{Actividad 3 — [nombre]:} [idem].
+\end{itemize}
+
+\subsection{Recursos y apoyos necesarios}
+% Edición de la obra (ejemplares suficientes), cuadernillo de actividades, calculadora
+% o GeoGebra, rúbrica de evaluación, apoyos DUA (ampliación de texto, versión en
+% lectura fácil, apoyos visuales...), temporalización...
+[Recursos materiales, digitales y de apoyo a la diversidad.]
+
+\subsection{Vinculación con saberes básicos y competencias}
+% Haz explícita la relación entre cada actividad y los saberes básicos y competencias
+% del apartado 4, por ejemplo con una tabla:
+% \begin{center}
+% \begin{tabular}{@{}p{4.5cm}p{5cm}p{5cm}@{}}
+% \toprule
+% \textbf{Actividad} & \textbf{Saberes básicos} & \textbf{Competencias} \\
+% \midrule
+% Actividad 1 & ... & ... \\
+% \bottomrule
+% \end{tabular}
+% \end{center}
+[Tabla o lista explícita de la vinculación.]
+
+% ================= 7. REFERENCIAS =================
+\section{Referencias}
+% Todas las fuentes citadas en el texto deben aparecer aquí, en orden alfabético,
+% con sangría francesa (APA 7). La obra analizada, la legislación curricular y
+% cualquier otra fuente consultada. Formatos habituales:
+%
+% Libro (la obra analizada):
+%   Apellido, I. (Año). \emph{Título de la obra}. Editorial.
+%
+% Ley / real decreto:
+%   Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y
+%   las enseñanzas mínimas de la Educación Secundaria Obligatoria. \emph{Boletín Oficial
+%   del Estado}, 76, 45510--45601. \url{https://www.boe.es/eli/es/rd/2022/03/29/217}
+%
+% Artículo de revista:
+%   Apellido, I. (Año). Título del artículo. \emph{Nombre de la Revista},
+%   \emph{volumen}(n.º), xx--xx. \url{https://doi.org/...}
+%
+% Recurso web / recurso educativo:
+%   Autor. (Año). \emph{Título}. Sitio web. \url{https://...}
+\begin{refsapa}
+% APA 7: mismo autor → "s. f." (sin fecha) primero, luego orden cronológico por año.
+% En un libro, la editorial va sin «Editorial» ni sufijos; el ISBN no se incluye en APA 7.
+\item Kehlmann, D. (s. f.). \emph{Daniel Kehlmann} [Perfil de autor]. Amazon. Recuperado el 12 de diciembre de 2026, de \url{https://www.amazon.es/stores/author/B001IR1K1M/about}
+\item Kehlmann, D. (2024). \emph{La medición del mundo}. Random House. % si la edición tiene traductor/a: (Nombre Apellido, Trad.) antes de la editorial
+\item [Legislación curricular vigente citada en el apartado 4]
+\item [Otras fuentes consultadas: artículos, recursos didácticos...]
+\end{refsapa}
+
+\end{document}
