@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>La medición del mundo: temas de clase</title>
+<style>
+  :root { font-family: Georgia, "Times New Roman", serif; color: #111; background: #fff; }
+  body { max-width: 900px; margin: 0 auto; padding: 24px 16px 80px; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #333; padding-bottom: 8px; }
+  h2 { font-size: 1.25em; margin-top: 48px; border-bottom: 2px solid #333; padding-bottom: 4px; }
+  p.intro { color: #444; }
+  .card { border: 2px solid #333; border-radius: 6px; margin: 26px 0; page-break-inside: avoid; background: #fff; }
+  .card-head { background: #e8e8e8; border-bottom: 2px solid #333; padding: 8px 12px; font-weight: bold; }
+  .card-head .loc { display: block; font-weight: normal; font-size: 0.85em; color: #555; margin-top: 2px; }
+  .row2 { display: flex; border-bottom: 2px solid #333; }
+  .row2 > div { flex: 1 1 50%; padding: 10px 12px; }
+  .row2 > div:first-child { border-right: 2px solid #333; }
+  .lbl { font-weight: bold; font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.05em; color: #666; display: block; margin-bottom: 4px; }
+  .formula { font-family: "Courier New", monospace; background: #f4f4f4; }
+  .notes { background: #fff; padding: 10px 12px 14px; }
+  .notes-lines { height: 16em; border: 1px dashed #999; border-radius: 4px;
+    background: repeating-linear-gradient(#fff 0px, #fff 27px, #cfd8dc 28px);
+    margin-top: 6px; }
+  .notes-small .notes-lines { height: 7em; margin-top: 4px; }
+  table.tbl { border-collapse: collapse; width: 100%; margin: 26px 0; }
+  table.tbl th, table.tbl td { border: 2px solid #333; padding: 8px 10px; vertical-align: top; text-align: left; }
+  table.tbl th { background: #e8e8e8; }
+  td.sp { min-width: 90px; }
+  td.sp div.l { height: 8em; border: 1px dashed #999; border-radius: 4px;
+    background: repeating-linear-gradient(#fff 0px, #fff 25px, #cfd8dc 26px); }
+  .aviso { color: #8a5300; }
+  em.term { font-style: italic; }
+  @media print { body { padding: 0; } .card, table.tbl { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<h1>La medición del mundo (Kehlmann): temas de clase</h1>
+<p class="intro">Cuaderno de trabajo a partir de los resaltados de lectura. Ubicaciones: capítulo · página (exportación Kindle). Cada ficha de la sección de matemáticas tiene resumen y detalle arriba y un espacio grande abajo para apuntes; el resto de áreas van en tablas con su espacio. Notación matemática en texto (sin LaTeX), lista para imprimir.</p>
+
+<!-- ================= MATEMÁTICAS ================= -->
+<h2>1. Matemáticas</h2>
+
+<div class="card">
+  <div class="card-head">Suma de Gauss (1 a 100)
+    <span class="loc">El maestro, p. 47</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Büttner manda sumar todas las cifras de uno a cien para tener callada a la clase; Gauss resuelve al instante. Idóneo para estrategias vs. cálculo mecánico.</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Pareo de extremos: 1+100, 2+99, ... son 50 pares de 101. En general S = n·(n+1)/2, con n = 100 → 5050.</span></div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Concepto de número
+    <span class="loc">Los números, p. 73</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Gauss quiere "solucionar la cuestión de qué era un número. La base de la aritmética". Filosofía de la matemática asequible incluso en primaria.</div>
+    <div><span class="lbl">Detalle / fórmula</span>Preguntas de clase: ¿el 5 existe sin objetos?, ¿qué cuenta una manada?, ¿qué es "tres" en "tres piedras", "tres hojas", "tres ideas"? Cardinal vs. ordinal.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Números primos
+    <span class="loc">p. 56, 70 y 75</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Gauss cuenta primos cuando está nervioso; intuye "un método con el que se podría continuar"; el "enigma de la frecuencia de los primos".</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Distribución asintótica: π(x) ≈ x / ln(x) para x grande (conjetura del joven Gauss, demostrada un siglo después).</span> Criba de Eratóstenes como tarea previa.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Números triangulares
+    <span class="loc">Los números, p. 77</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Gauss piensa en cómo se puede representar cada número como suma de tres números triangulares.</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">T_k = k·(k+1)/2: 1, 3, 6, 10, 15... Teorema (Gauss, 1796, su "Eureka"): todo entero es suma de 3 triangulares. Enlace: todo cuadrado es suma de dos triangulares consecutivos, k² = T_k + T_(k−1).</span></div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Heptadecágono regular (17 lados)
+    <span class="loc">Los números, p. 72</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Zimmermann presenta "el método más novedoso para construir un heptadecágono regular", la hazaña adolescente de Gauss.</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Constructible con regla y compás porque 17 = 2⁴ + 1 es primo de Fermat.</span> La clave algebraica que descubrió Gauss: las raíces 17-ésimas se reducen a raíces cuadradas anidadas; cos(2π/17) se escribe solo con √√ y √.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Ley de Bode de las distancias planetarias
+    <span class="loc">El maestro, p. 53</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Gauss adolescente la deduce por su cuenta; con la aritmética del calendario y dos teoremas de Euler impresiona al duque.</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Serie en UA: 0.4, 0.7, 1.0, 1.6, 2.8, 5.2, 10.0... Términos: (4 + 3·2^n)/10, con 0.4 = 4/10 el arranque.</span> Tarea: ¿predice Urano? ¿y el hueco en 2.8 (Ceres)?</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Aritmética del calendario: fecha de Pascua
+    <span class="loc">El maestro, p. 53</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Su fórmula para calcular la fecha de Pascua se usa ya en toda Alemania. Matemática discreta ligada a cultura y rituales.</div>
+    <div><span class="lbl">Detalle / fórmula</span>Algoritmo de Gauss (1800): con el año a, calcular módulos de 19, 4 y 7, y después dos correcciones. Pascua = primer domingo tras el primer plenilunio de primavera. Buen ejemplo de aritmética modular concreta.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Ley de reciprocidad cuadrática
+    <span class="loc">Los números, p. 75</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Entre los resultados que Gauss piensa publicar en sus <em>Disquisitiones arithmeticae</em>.</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Si p, q primos impares: (p/q)·(q/p) = (−1)^((p−1)(q−1)/4).</span> El símbolo (p/q) indica si p es resto cuadrático módulo q. El "teorema de oro" de la teoría de números de bachillerato avanzado.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Triangulación
+    <span class="loc">Los números, p. 75-76</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Gauss explica la técnica de la triangulación: conociendo un lado y dos ángulos se determina todo el triángulo. Núcleo del libro.</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Ley de senos: a/sen A = b/sen B = c/sen C. Con la base b medida a mano y los ángulos α, β observados con teodolito: d = b·sen α·sen β / sen(α+β).</span> De triángulo en triángulo se cubre todo el país ("red de triángulos").</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Triangulación sobre la esfera
+    <span class="loc">Los números, p. 76-77</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Alguien le pregunta si funciona igual de bien; "no era una superficie plana, ¿verdad?", "pero no sobre una esfera", y Gauss responde que "aquello era válido si se suponía el triángulo infinitamente pequeño". <span class="aviso">⚠ Duda: quién lanza exactamente esa pregunta (¿Johanna?), a verificar.</span></div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">La suma de ángulos de un triángulo esférico supera 180°: A + B + C = 180° + E, con E = área/R² (exceso esférico).</span> Para triángulos del tamaño de un país, E ya no es despreciable; de ahí la respuesta de Gauss: solo en el límite pequeño se comporta como plano. Sesión ideal de contraste euclidiana/esférica.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Geometría no euclidiana
+    <span class="loc">El viaje, p. 12 · El maestro, p. 57 · Los números, p. 81 · El éter, p. 208 · La estepa, p. 230</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Desde niño Gauss "sabe" que las paralelas se tocan; luego el espacio "parecía no ser euclidiano" y un matemático ruso (Lobachevski) defiende que las paralelas se rozan. La idea que abre la relatividad.</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Sobre la esfera dos meridianos se cortan en los polos. Curvatura K: K &gt; 0 (esfera), K = 0 (plano), K &lt; 0 (silla, Lobachevski).</span> Tarea de aula: triángulo sobre un balón, medir la suma de ángulos. Nota: "Geometría astral" del texto es vacilación del título/traducción ("geometría del espacio").</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Errores de medición: ¿cuándo importan?
+    <span class="loc">El hijo, p. 188 · El jardín, p. 161 · Las estrellas, p. 126</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Humboldt: "errores en el quinto decimal... totalmente indiferentes". Gauss busca métodos para compensar inexactitudes porque "los errores diminutos contribuían poco a poco a la catástrofe".</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Error absoluto vs. relativo: e_rel = |Δx| / |x|.</span> En una red de triángulos los errores no se promedian, se propagan: al cerrar la red, el error de cierre acumula el de cada estación. Idea precursora de mínimos cuadrados (Gauss y Legendre). Debate de clase: ¿cuándo un error es despreciable? Depende de lo que multiplique después.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Curva de campana y probabilidad
+    <span class="loc">El hijo, p. 184 · La estepa, p. 237</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>La curva de campana "no cambiaba un ápice la simple verdad de que nadie adivinaba la hora de su muerte; el dado siempre caía por primera vez".</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">f(x) = 1/(σ·√(2π)) · e^(−(x−μ)²/(2σ²)).</span> Idea para clase: la estadística describe poblaciones, no destinos individuales. Conexión con las estadísticas de mortalidad (también Gauss, p. 184).</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Magnitud y medición imperfecta
+    <span class="loc">El río, p. 97</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>"Dos minutos de arco en el instrumento de La Condamine habían sido tres en el de Bouguer... tres piedras y tres hojas todavía no eran la misma cantidad, ni quince gramos de guisantes y quince gramos de tierra pesaban lo mismo".</div>
+    <div><span class="lbl">Detalle / fórmula</span>Número vs. magnitud: 3 cuenta, pero el peso depende de la densidad. Error instrumental: cada aparato tiene su incertidumbre; 2' vs. 3' de arco es una discrepancia del 50 % en la medida angular. Anécdotas de sabotaje científico (La Condamine desajusta los aparatos de Bouguer) para hablar de integridad del dato.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Abstracción: las líneas
+    <span class="loc">El río, p. 97</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>"Líneas hay por doquier... Eran una abstracción. Donde había espacio, había líneas". Filosofía de la matemática en una frase.</div>
+    <div><span class="lbl">Detalle / fórmula</span>Pregunta de aula: ¿dónde está "la recta" de pizarra cuando borras la tiza? Objeto matemático vs. dibujo: puntos, rectas y planos como idealizaciones (sin grosor, sin fin).</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Alfabeto diádico (binario)
+    <span class="loc">La estepa, p. 237 · El árbol, p. 250</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Weber y Gauss conversan sobre un alfabeto diádico, base 2 (aplicación para telégrafos). Con Giordano Bruno y su método de memoria forma un eje de codificación y memoria.</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Base 2: 1101₂ = 8+4+0+1 = 13.</span> Todo mensaje puede escribirse con señales sí/no. Tarea: codificar el propio nombre, como en las tarjetas perforadas o la transmisión digital actual.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">Elipse aproxima al círculo (Tierra achatada)
+    <span class="loc">Los números, p. 82 · El río, p. 97-98</span></div>
+  <div class="row2">
+    <div><span class="lbl">Resumen</span>Gauss critica a los académicos franceses: bastaba "suponer que era elipsoidal en lugar de circular en el proceso de aproximación". La expedición al ecuador pierde: Newton tenía razón, la rotación achata a la Tierra.</div>
+    <div><span class="lbl">Detalle / fórmula</span><span class="formula">Elipse: x²/a² + y²/b² = 1, con a &gt; b. Aplanamiento f = (a − b)/a ≈ 1/300 (valor moderno 1/298).</span> Efecto de la rotación: la fuerza centrífuga reduce el peso efectivo en el ecuador.</div>
+  </div>
+  <div class="notes notes-big"><span class="lbl">Mis apuntes</span><div class="notes-lines"></div></div>
+</div>
+
+<!-- ================= FÍSICA ================= -->
+<h2>2. Física</h2>
+<table class="tbl">
+<tr><th style="width:22%">Tema y ubicación</th><th style="width:30%">Resumen</th><th style="width:28%">Matemáticas que usa</th><th>Espacio</th></tr>
+<tr><td>Combustión: muerte del flogisto · El maestro, p. 52</td><td>Gauss, mirando velas, comprende que lo que arde "no era una materia luminosa, sino el aire mismo". Choque de modelos científicos (Lichtenberg defendía el flogisto).</td><td>Estequiometría de la combustión: proporciones de masas en la reacción. Proporcionalidad entre aire consumido y vela consumida; conteo y proporción más que álgebra.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Electricidad: Galvani y la botella de Leyden · El mar, p. 27-28, 32 · El jardín, p. 152</td><td>Humboldt se experimenta a sí mismo con descargas; la botella de Leyden almacena cargas; "señales galvánicas" miden distancias por caída de intensidad. Abre el debate ético con animales.</td><td>Carga Q = intensidad · tiempo; decrecimiento de la señal con la distancia (exponencial o 1/r² según el montaje; idea de proporcionalidad inversa).</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Pararrayos de Franklin · El mar, p. 18 · La capital, p. 179</td><td>Alexander, con 9 años, copia el invento y lo instala en el tejado. Franklin reaparece con sus lentes bifocales. Reconstrucción escolar posible.</td><td>Camino de la descarga: el objeto más alto y puntiagudo concentra el campo eléctrico. Concepto proporcional: altura / radio de protección. Proyecto directo para clase.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Luz: lámpara minera, luz polarizada, helióstato · El mar, p. 33 · El jardín, p. 156, 162</td><td>Lámpara para estudiar plantas en la mina de Freiberg; instrumental óptico con luz polarizada; el helióstato manda señales ópticas entre estaciones. <span class="aviso">⚠ Duda despejada parcialmente: la polarización parece pertenecer al instrumental óptico (ver a través de reflejos), al margen del helióstato; confirmar en el pasaje.</span></td><td>Reflexión (ángulo de incidencia = ángulo de reflexión) y polarización (la luz reflejada se polariza parcialmente: filtro de reflejos). Trigonometría de ángulos.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Óptica, telescopios y el debate Goethe-Newton · Las estrellas, p. 133, 138</td><td>Gauss llama "asno" a quien "osaba corregir la teoría newtoniana sobre la luz" (Goethe y su teoría de los colores). ¿Ciencia por autoridad o por evidencia?</td><td>Descomposición de la luz (prisma, espectro). Epistemología: qué exige una teoría para ser científica.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Comunicación Tierra-Luna · El jardín, p. 156</td><td>"Con él por primera vez era posible comunicarse entre la Tierra y la Luna": entusiasmo por el telégrafo óptico/eléctrico.</td><td>Geometría de distancias: d = velocidad · tiempo; fiabilidad de la señal (enlaza con el código binario).</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Magnetismo terrestre · El mar, p. 32 · El hijo, p. 188 · La estepa, p. 225, 229-230</td><td>Declinómetro, brújula de inclinación, aguja magnética: "el observador de esa aguja veía el interior del mundo". Gauss corrige el error por "la extensión del hilo del que pendía la aguja". <span class="aviso">⚠ "Principio de mínima ligadura" pendiente de contexto.</span></td><td>Ángulos de declinación e inclinación (trigonometría en 3D); corrección sistemática del instrumento. Nivel avanzado: período de oscilación T = 2π·√(I/(m·B)) proporcional a la intensidad del campo.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Punto de ebullición y altitud · La montaña, p. 144, 148</td><td>Humboldt deduce la altitud por el punto de ebullición al no fiarse del barómetro; "¿dónde empezaría a hervir la sangre en sus venas?".</td><td>Presión-temperatura: el agua hierve a ~100 °C al nivel del mar, ~70 °C a 5000 m (el Chimborazo: 5696 m, p. 149). Gráficas de decrecimiento de presión/altura. Concepto dramático: el cuerpo como sistema a presión.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Presión atmosférica · El mar, p. 33 · El río, p. 85 · La capital, p. 165</td><td>Barómetros en la expedición; "la presión del aire descendía al aumentar la altura"; un barómetro se rompe en el transporte. <span class="aviso">⚠ Duda sobre el "método de Pascal" del pasaje, a buscar.</span></td><td>Descenso aproximado de ~1 hPa cada 8 m cerca del nivel del mar (o decrecimiento exponencial más real). El experimento de Pascal en el Puy de Dôme como referencia histórica.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Globos aerostáticos y alturas · El jardín, p. 152 · El mar, p. 24</td><td>Volar en globo para medir; Pilâtre de Rozier, pionero (murió en accidente de globo).</td><td>Empuje de Arquímedes (F = peso del aire desalojado); densidad vs. altura. Historia de la aeronáutica.</td><td class="sp"><div class="l"></div></td></tr>
+</table>
+
+<!-- ================= ASTRONOMÍA ================= -->
+<h2>3. Astronomía</h2>
+<table class="tbl">
+<tr><th style="width:22%">Tema y ubicación</th><th style="width:30%">Resumen</th><th style="width:28%">Matemáticas que usa</th><th>Espacio</th></tr>
+<tr><td>El meridiano y el nacimiento del metro · El mar, p. 33</td><td>Se mide el último segmento del meridiano París-polo: "una diezmillonésima parte de la distancia, reproducida en una barra de metal", será la unidad de longitud futura.</td><td>1 metro = 1/10 000 000 del cuadrante París-polo. Tarea: ¿por qué falló esa definición y se cambió por la velocidad de la luz? Proporcionalidad y potencias de 10.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Eclipse de sol para fijar posición geográfica · La cueva, p. 65-67</td><td>El eclipse permite la "exacta determinación de la situación geográfica de la ciudad costera"; Humboldt solo ve la proyección por vigilar sextante y reloj.</td><td>Longitud = diferencia horaria × 15°/hora; latitud por altura del sol. Contraste entre la precisión geométrica y el coste humano del dato.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>La naturaleza habla el mismo idioma en todas partes · La cueva, p. 66 · El mar, p. 42</td><td>Las constelaciones del hemisferio sur ("la otra mitad del cielo") no están en los atlas europeos. La naturaleza usa las mismas reglas allá donde vayas.</td><td>Coordenadas celestes: declinación y ascensión recta como proyección de latitud/longitud.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Ceres: la órbita del nuevo planeta · La capital, p. 165 · Las estrellas, p. 123</td><td>Gauss calcula la órbita de un planeta nuevo a partir de pocos datos; la "probabilidad asintótica de su aparición" ayuda a encontrarlo.</td><td>Algoritmo de Gauss para órbitas: con 3 observaciones (ángulo-tiempo) se resuelve la elipse. Conexión con "Funciones esféricas" (El hijo, p. 189). Idea para clase: predecir dónde mirar.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Astronomía y cultura · El éter, p. 199 · La capital, p. 169, 174</td><td>"Cualquier cultura humana empezaba con la observación de las órbitas de los cuerpos celestes"; el calendario azteca, "la ciudad entera era un calendario".</td><td>Ciclos: 365.25 días ≈ 365 + bisiestos; mes lunar 29.5 días ≈ 12.4 lunas/año. Por qué todas las culturas inventan calendarios con aritmética de fracciones y ajustes.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>"Cuando a uno le asustaban las cosas, medirlas era buena idea" · El mar, p. 20</td><td>La frase-eje del libro, ideal para abrir cualquier unidad de medida.</td><td>Motivación: la medición como forma de dominar el miedo (dimensión socioemocional de la matemática).</td><td class="sp"><div class="l"></div></td></tr>
+</table>
+
+<!-- ================= GEOGRAFÍA Y GEOLOGÍA ================= -->
+<h2>4. Geografía y geología</h2>
+<table class="tbl">
+<tr><th style="width:22%">Tema y ubicación</th><th style="width:30%">Resumen</th><th style="width:28%">Matemáticas que usa</th><th>Espacio</th></tr>
+<tr><td>Neptunismo vs. plutonismo · El mar, p. 25-26, 32 · La capital, p. 176</td><td>Werner: la Tierra fría, montañas por precipitados de océanos primigenios; defendido por ambas iglesias y Goethe. Humboldt mide temperatura en minas: más calor al ahondar. El neptunismo queda "enterrado" ante los volcanes.</td><td>Gradiente geotérmico: ~3 °C cada 100 m de profundidad. Lectura de gráficas temperatura/profundidad. Caso completo de cambio de paradigma.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>La forma de la Tierra: expediciones al meridiano · El río, p. 97-98</td><td>La Condamine mide el meridiano del ecuador para desmentir a Newton; el resultado le da la razón: la rotación achata a la Tierra.</td><td>Triangulación de países enteros; aplanamiento (ver matemáticas). Precioso caso de "el experimento que no dio lo que se buscaba, pero sí la verdad".</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Corrientes oceánicas y clima · El río, p. 53 · El éter, p. 199-200</td><td>Nadie había medido bien las corrientes; Humboldt describe la corriente del Golfo y las "líneas curvas isotérmicas". La corriente de Humboldt lleva su nombre.</td><td>Mapas con isolíneas (isotermas); lectura de gráficas latitud-temperatura. Interdisciplinar con geografía.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Cartografía y exactitud de los mapas · El mar, p. 36, 49 · La cueva, p. 68 · La estepa, p. 226, 236</td><td>Los mapas de España no son exactos; desconocer la altura de una colina "ofendía la razón"; una red de perpendiculares y ángulos cubre Rusia; las distancias del imperio "se disolvían en abstracciones matemáticas".</td><td>Escalas (proporcionalidad); proyección de la esfera al plano (por qué todo mapa miente); alturas por triangulación. Sesión práctica con mapas locales.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>El arsenal de instrumentos · El mar, p. 32-33 · El río, p. 90</td><td>Barómetro, hipsómetro, teodolito, sextante, declinómetro, higrómetro, eudiómetro, botella de Leyden, cianómetro ("para medir el azul del cielo"), cronómetros. Un catálogo para el aula.</td><td>Clasificar por magnitud medida; construir un barómetro/higrómetro casero. El cianómetro abre conversación: ¿qué se puede medir y qué no (el azul)?</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Zonas de vegetación y altitud · La capital, p. 165 · La montaña, p. 139, 149</td><td>La subida al Chimborazo (5696 m) recorre pisos climáticos a pie; hay que clavar "clavos hacia fuera a través de las suelas"; el aire se agota.</td><td>Gráficas de variación de temperatura/vegetación con la altura; comparar como "viajar al polo en vertical". Intersección con biología.</td><td class="sp"><div class="l"></div></td></tr>
+</table>
+
+<!-- ================= BIOLOGÍA Y QUÍMICA ================= -->
+<h2>5. Biología y química</h2>
+<table class="tbl">
+<tr><th style="width:22%">Tema y ubicación</th><th style="width:30%">Resumen</th><th style="width:28%">Matemáticas que usa</th><th>Espacio</th></tr>
+<tr><td>Experimentos con animales y ética · El mar, p. 27-29</td><td>Humboldt repite los experimentos de Galvani y usa ranas como sensores; el criado coloca "cuatro ranas muertas y perfectamente limpias sobre la espalda sangrienta de Humboldt".</td><td>Conteo y electrofisiología más que mecánica; el dilema no es numérico: sirve para debatir qué costes acepta la ciencia.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>La lámpara minera y las plantas de Freiberg · El mar, p. 33</td><td>Humboldt desarrolla la lámpara minera para estudiar plantas en la oscuridad de la mina.</td><td>Fotoperiodo: horas de luz/día; concepto de variable controlada en un experimento (luz constante).</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>La grasa del guácharo · La cueva, p. 63</td><td>La grasa "carente de olor, tardaba más de un año en enranciarse": ideal para velas. Los pájaros navegan la cueva oscura "como sistema en una noche sin luna o debajo del agua". <span class="aviso">⚠ Resonancia con la ecolocalización; pendiente de contexto.</span></td><td>Química del enranciamiento (oxidación, tiempo); las aves de cueva como sistema natural de navegación sin luz.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Quina del Amazonas y farmacología · El mar, p. 37</td><td>Humboldt receta corteza de quina (origen de la quinina contra la malaria) al ministro de Estado.</td><td>Dosificación y proporciones (mg por kg); historia de la medicina tropical.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Fotografía: yoduro de plata · El éter, p. 198, 202</td><td>Gauss explica que el yoduro de plata "podía fijarse con una solución salina corriente": la fotografía nace de la química. Daguerre aún tardaría años.</td><td>Reacción fotoquímica; exposición (intensidad × tiempo). Desmonta la idea de "genio solitario": el dato llega antes que la práctica.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Evolución y origen humano · El mar, p. 41 · El éter, p. 200</td><td>Debaten si la persona es un animal; más tarde la "segunda mayor injuria" es "descendía del mono" (primera: la esclavitud). Antes de Darwin pero ya en el aire.</td><td>Genealogías y binomios de Linneo: clasificación como pensamiento matemático elemental (conjuntos, jerarquías). Debate científico-social.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Salud pública primitiva · El río, p. 19 · Los números, p. 70</td><td>Raticidas y remedios caseros; "pronto el mundo se negaría a albergar tantos desdentados, tampoco gente picada de viruela": inventario de la esperanza en la higiene y las vacunas.</td><td>Estadísticas de mortalidad (enlaza con Gauss, p. 184). Datos históricos de viruela en gráfica.</td><td class="sp"><div class="l"></div></td></tr>
+</table>
+
+<!-- ================= HISTORIA, FILOSOFÍA Y PEDAGOGÍA ================= -->
+<h2>6. Historia, filosofía y pedagogía</h2>
+<table class="tbl">
+<tr><th style="width:22%">Tema y ubicación</th><th style="width:34%">Resumen</th><th style="width:30%">Competencias clave y socioemocional</th><th>Espacio</th></tr>
+<tr><td>La España de Carlos IV · El mar, p. 35-38</td><td>Humboldt visita Madrid, Urquijo, Aranjuez; "el rey era un calzonazos"; mapas inexactos. Buena ventana al tramo español para un aula española.</td><td>CC (conciencia ciudadana del contexto histórico propio); CCL al leer novela histórica. Dimensión emocional: la extrañeza de mirar el propio país con ojos extranjeros.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Napoleón y el mundo en guerra · Los números, p. 82 · El jardín, p. 156-157 · El hijo, p. 184</td><td>Napoleón renuncia a cañonear Gotinga "por su causa" (Gauss como escudo); Jérôme Bonaparte.</td><td>CC y STEM: la ciencia y sus relaciones con el poder; dimensión afectiva de la fidelidad a la verdad bajo presión.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>La esclavitud y la ideología liberal · El hijo, p. 184-186 · La capital, p. 178-179</td><td>Humboldt habla a Jefferson de "la pesadilla de la esclavitud"; "predicando la libertad... la libertad ya no era tan solo una palabra schilleriana". Bolívar ligado a Humboldt.</td><td>CC (compromiso ético, derechos humanos); CCEC (arte y revolución, Schiller); dimensión emocional: la indignación como motor de la ciencia social.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>La universidad de Humboldt · El padre, p. 192 · El éter, p. 204</td><td>"La mejor del mundo... El Estado la temía más que al diablo"; el pedagogo prusiano que regala a Alemania su universidad y al mundo la teoría del lenguaje.</td><td>CPSAA (aprender a aprender, autonomía); dimensión emocional: pedagogía del miedo vs. pedagogía de la confianza (tema transversal del libro entero).</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Kant, La Mettrie y filosofía · El mar, p. 20-21 · La cueva, p. 66, 167 · El hijo, p. 185</td><td>Marcus Herz, discípulo de Kant, forma a los hermanos Humboldt; L'homme machine en discusión; "el viejo disparate kantiano" según Gauss; "¿había leído a Kant?".</td><td>CCL y pensamiento crítico; idóneo para filosofía de bachillerato; dimensión emocional: el miedo metafísico como parte del crecimiento (p. 19-20).</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Büttner y la pedagogía del palo · El maestro, p. 47-50, 134</td><td>"A Büttner le gustaba castigar"; Gauss quiere "volver a su sitio y sumar como los demás" y recibe palos por replicar; Bartels le salva con clases tres veces por semana; Gauss pide "reformar la instrucción pública de cabo a rabo".</td><td>CPSAA: motivación, autorregulación; formación del profesorado; dim. emocional: el genio florece a pesar del maestro, no gracias a él. Ideal para analizar conducta docente y castigo.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Épica del trabajo (tu nota) · El río, p. 108</td><td>Tu resaltado: "no por famosos o listos no trabajan duro. Idea de un alemán" (nota al pasaje "Trabajó", p. 1428). <span class="aviso">⚠ Aclarar si apunta a Humboldt o a Gauss.</span></td><td>CPSAA: constancia, motivación de logro frente al mito del talento; dim. emocional: el esfuerzo invisible detrás del "príncipe de los matemáticos".</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Ser alemán, la Liga de la Virtud · El mar, p. 20 · La cueva, p. 68 · El padre, p. 193-195</td><td>¿"Bastaba con eso para ser alemán?", la Liga de la Virtud, la Gimnasia alemana, "quien aspire a pensar en profundidad... tiene que endurecer el cuerpo": romanticismo nacional en construcción.</td><td>CC (identidades y nacionalismos); CCEC (romanticismo); dim. emocional: identidad mediante rituales; crítica al esencialismo ("¿había que ser siempre tan alemán?", p. 68).</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Ética del cuerpo y del mando · El mar, p. 29 · El jardín, p. 162 · El padre, p. 194</td><td>"Obligaciones morales con su propio cuerpo, pues no era un objeto más": experimentar con uno mismo; el pedagogo que golpea a su hijo sin quedar en ridículo.</td><td>Cuidado personal como competencia socioemocional; análisis del gesto autoritario (dimensión afectiva del poder, incluso parental).</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>La estepa rusa y el poder zarista · La montaña, p. 150 · La estepa, p. 224-236</td><td>Viaje por Rusia (1829): "Se había ordenado no pensar"; el zar decide qué puede estudiarse y se excluyen "las clases sociales más bajas"; Pushkin; el país "tan vasto que las distancias se disolvían en abstracciones matemáticas".</td><td>CC y CD (usos políticos de la ciencia y la estadística); dim. emocional: autocensura y ansia de universalidad frente al control; comparación muy valiosa entre los dos imperios del libro.</td><td class="sp"><div class="l"></div></td></tr>
+</table>
+
+<!-- ================= LENGUA, TECNOLOGÍA Y OTROS ================= -->
+<h2>7. Lengua, tecnología y otros</h2>
+<table class="tbl">
+<tr><th style="width:22%">Tema y ubicación</th><th style="width:34%">Resumen</th><th style="width:30%">Competencias / matemáticas</th><th>Espacio</th></tr>
+<tr><td>Traducción y estilo · Las estrellas, p. 133</td><td>"La traducción era bella y melodiosa, pero Gauss habría preferido leerla": la función de teatro en versión extranjera frente al original. Puerta a hablar de la propia lectura traducida de Kehlmann.</td><td>CCL: ironía, narrador omnisciente, original/traducción. En clave matemática: ¿hay "traducción" entre registros (cotidiano ↔ matemático)?</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Teoría del lenguaje y lingüística · Las estrellas, p. 134 · El éter, p. 204 · La capital, p. 170</td><td>Humboldt, padre de la lingüística comparada; "interés por las lenguas de los pueblos antiguos".</td><td>CCL; enlaza directamente con el proyecto lenguaje-matemática: el lenguaje como sistema productivo y creativo.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Memoria: Giordano Bruno, Gauss y el olvido · El árbol, p. 250 · El viaje, p. 16</td><td>Eugen recuerda cartas "según el método de Giordano Bruno" (palacios de memoria); Gauss "lo había olvidado, como todo lo que le había salido mal alguna vez".</td><td>Sistemas de memoria como codificación (enlaza con el alfabeto diádico); dim. emocional: memoria selectiva del éxito, olvido protector del fracaso.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Tecnología emergente · Los espíritus, p. 220 · El éter, p. 198, 202</td><td>Farolas que "pronto funcionarían con gas", la fotografía, el telégrafo: la novela como catálogo del nacimiento de la vida moderna.</td><td>CD (alfabetización digital, historia de la tecnología); matemática subyacente: codificación, físicas del gas, tiempos de exposición.</td><td class="sp"><div class="l"></div></td></tr>
+<tr><td>Trato con pueblos y con el error · El árbol, p. 251 · La capital, p. 177</td><td>"Había que ser amable y mostrar interés... ni negar su superioridad, ni dejar de enseñarles, pues complacerse en la ignorancia de otros era una suerte de desprecio". "¿Por qué el viaje del señor Von Humboldt y nunca el viaje de Humboldt y Bonpland?"</td><td>CC y CPSAA: reconocimiento del colaborador oculto (Bonpland), justicia en la atribución científica; dim. emocional: humildad, empatía, el ego como riesgo del investigador.</td><td class="sp"><div class="l"></div></td></tr>
+</table>
+
+<!-- ================= DUDAS ================= -->
+<h2>8. Dudas pendientes</h2>
+<table class="tbl">
+<tr><th style="width:40%">Duda</th><th>Estado</th></tr>
+<tr><td>Quién formula la pregunta sobre triangulación esférica (¿Johanna?) · Los números, p. 76-77</td><td>Tu recuerdo apunta a una escena de tertulia; pendiente de verificar contra el pasaje.</td></tr>
+<tr><td>"Luz polarizada" y su relación con el helióstato · El jardín, p. 156</td><td>Probablemente independientes: polarización como instrumento óptico, helióstato para señales; confirmar en el texto.</td></tr>
+<tr><td>"Método de Pascal" · El mar, p. 40</td><td>Pendiente buscar contexto (¿presión atmosférica?).</td></tr>
+<tr><td>"Principio de mínima ligadura" · La estepa, p. 225</td><td>Pendiente contexto (parece alusión a las restricciones del zar a la expedición).</td></tr>
+<tr><td>Tu nota "Idea de un aleman" · El río, p. 108</td><td>Aclarar si apunta a Humboldt o a una lectura en clave alemana del esfuerzo.</td></tr>
+<tr><td>"Geometría astral" · El éter, p. 208</td><td>Vacilación del original/traducción por "geometría del espacio"; sin impacto didáctico.</td></tr>
+</table>
+
+</body>
+</html>
