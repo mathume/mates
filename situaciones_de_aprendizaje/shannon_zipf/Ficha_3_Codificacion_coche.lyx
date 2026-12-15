@@ -771,9 +771,11 @@ Calculad la longitud media por orden de ambos códigos.
 \end_layout
 
 \begin_layout Standard
-Elegimos al azar una posición del registro.
+Imaginad que elegimos al azar una de las 16 posiciones del registro: todas son equiprobables.
+ ¿Qué probabilidad hay de que en esa posición aparezca A,
+ D o I?
  Calculad P(A),
- P(D) y P(I) a partir de las frecuencias relativas.
+ P(D) y P(I) a partir de las frecuencias relativas (regla de Laplace: casos favorables entre casos posibles).
 \end_layout
 
 \begin_layout Standard
@@ -1902,6 +1904,11 @@ Para comparar ambos códigos,
 \begin_layout Itemize
 Si es necesario,
  recordar cómo construir un diagrama de barras para representar las tres probabilidades.
+\end_layout
+
+\begin_layout Itemize
+Si cuesta ver por qué P(orden) coincide con su frecuencia relativa,
+ recordar la regla de Laplace: casos favorables (las posiciones del registro con esa orden) entre casos posibles (las 16 posiciones).
 \end_layout
 
 \begin_layout Itemize
