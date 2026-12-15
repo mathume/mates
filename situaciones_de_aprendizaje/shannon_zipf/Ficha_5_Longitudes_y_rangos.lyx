@@ -353,6 +353,7 @@ Para conseguir que nuestro vocabulario siga la regla de que cada bit divida la p
  2 veces;
  cada palabra de tres,
  1 vez.
+ (La frecuencia absoluta de una palabra es su número de apariciones en el texto.)
  Contesta estas preguntas y luego completa la tabla.
 \end_layout
 
@@ -413,7 +414,7 @@ Palabras distintas
 \begin_layout Plain Layout
 
 \series bold
-Recuento por palabra
+Frecuencia absoluta por palabra
 \end_layout
 
 \end_inset
@@ -557,7 +558,7 @@ Total del grupo
 
 \begin_layout Standard
 Ordena las 14 palabras por frecuencia en el texto de 24 apariciones en una gráfica.
- Representa rango (horizontal) y recuento (vertical).
+ Representa rango (horizontal) y frecuencia absoluta (vertical).
 \end_layout
 
 \begin_layout Standard
@@ -575,7 +576,7 @@ Ordena las 14 palabras por frecuencia en el texto de 24 apariciones en una gráf
 \begin_layout Standard
 Suma 2 a cada rango final.
  ¿Qué números obtienes?
- ¿Qué ocurre con el recuento al duplicarse el rango desplazado?
+ ¿Qué ocurre con la frecuencia absoluta al duplicarse el rango desplazado?
 \end_layout
 
 \begin_layout Standard
@@ -622,7 +623,7 @@ r + 2
 \begin_layout Plain Layout
 
 \series bold
-Recuento n(r)
+Frecuencia absoluta n(r)
 \end_layout
 
 \end_inset
@@ -633,7 +634,7 @@ Recuento n(r)
 \begin_layout Plain Layout
 
 \series bold
-(r + 2) × recuento
+(r + 2) × n(r)
 \end_layout
 
 \end_inset
@@ -761,7 +762,7 @@ Recuento n(r)
 \end_layout
 
 \begin_layout Standard
-Rellena la tabla y deduce la fórmula para los finales el recuento del rango final 
+Rellena la tabla y deduce la fórmula para la frecuencia absoluta del rango final 
 \begin_inset ERT
 status open
 
@@ -793,7 +794,7 @@ $n(r)$
 
 \begin_layout Standard
 Compruébala en el rango 1.
- ¿Coincide exactamente con el recuento real?
+ ¿Coincide exactamente con la frecuencia absoluta real?
  Explica dónde se cumple la igualdad.
 \end_layout
 
@@ -1328,7 +1329,7 @@ Hilo conductor.
 \series default
  Aplicamos lo aprendido sobre medida de información y longitud al lenguaje natural para justificar la ley de Zipf-Mandelbrot:
  se leen las gráficas de probabilidad e información de las órdenes y de rango y frecuencia del texto A para buscar similitudes.
- Para deducir una fórmula que relacione rango y recuento,
+ Para deducir una fórmula que relacione rango y frecuencia absoluta,
  trabajaremos un modelo más simple,
  un vocabulario binario ficticio;
  después deducir la fórmula (el model) se contrasta con la de la segunda sesión (la empirica) calculando errores.
@@ -1364,7 +1365,7 @@ Vocabulario binario ficticio:
 
 \begin_layout Enumerate
 ¿Por qué un 2 sumado al rango?
- Los escalones en los recuentos por rango y la fórmula del recuento.
+ Los escalones en las frecuencias absolutas por rango y la fórmula de la frecuencia absoluta.
 \end_layout
 
 \begin_layout Enumerate
@@ -1382,13 +1383,13 @@ Modelos de frecuencia:
  En el vocabulario ficticio y se impone la regla de la sesión 4 (cada posición añade un bit y divide la probabilidad a la mitad):
  con 2,
  4 y 8 palabras de una,
- dos y tres posiciones y recuentos 4,
- 2 y 1 y se observan las relaciones de rango y recuento en una gráfica.
+ dos y tres posiciones y frecuencias absolutas 4,
+ 2 y 1 y se observan las relaciones de rango y frecuencia absoluta en una gráfica.
  Al sumar 2 al rango pasan a 4,
  8 y 16,
  que se duplican,
  así que 
-\begin_inset Formula $\text{recuento}=\nicefrac{16}{r+2}$
+\begin_inset Formula $n(r)=\nicefrac{16}{r+2}$
 \end_inset
 
 .
@@ -1478,7 +1479,7 @@ Buscan de dónde sale el 2 sumado al rango para ver que los finales de los escal
  8 y 16,
  que se duplican:
  
-\begin_inset Formula $\text{recuento}=\nicefrac{16}{r+2}$
+\begin_inset Formula $n(r)=\nicefrac{16}{r+2}$
 \end_inset
 
 .
@@ -1514,7 +1515,7 @@ Contrastamos
  que ajusten C a ojo,
  o que comprueben con los mismos rangos usados para ajustar.
  Si ocurre:
- sacar C promediando los productos recuento·(r+2) (sale 159,2) y comprobar en rangos fuera del ajuste (6 y 20).
+ sacar C promediando los productos n(r)·(r+2) (sale 159,2) y comprobar en rangos fuera del ajuste (6 y 20).
  Aclarar que no hay un modelo «mejor»:
  C/(r+2) ajusta mejor al principio del ranking y C/r en la cola;
  Zipf–Mandelbrot
@@ -1536,7 +1537,7 @@ Contrastamos
 \begin_layout Itemize
 Como cierre de la sesión hacemos un resumen de los pasos que hemos tomado:
  creamos el vocabulario ficticio como modelo y deducimos 
-\begin_inset Formula $\text{recuento}=\nicefrac{16}{r+2}$
+\begin_inset Formula $n(r)=\nicefrac{16}{r+2}$
 \end_inset
 
 ;
