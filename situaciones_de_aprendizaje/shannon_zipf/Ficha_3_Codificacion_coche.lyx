@@ -125,14 +125,18 @@ NUESTRO RETO
 ¿Podemos aprovechar que algunas instrucciones se repiten más que otras para enviar un mensaje más corto?
 \end_layout
 
-\end_layout
-
 \begin_layout Subparagraph
 ¿Qué instrucciones necesita el coche?
-
 \end_layout
 
 \begin_layout Standard
+\begin_layout Standard
+\align center
+\begin_inset Graphics
+	filename circuito.png
+	width 32text%
+\end_inset
+
 Imaginad un coche teledirigido que debe recorrer un circuito.
  Todas las órdenes duran el mismo intervalo de tiempo.
 \end_layout
@@ -162,8 +166,6 @@ Acordamos tres instrucciones para este recorrido:
 
 \series bold
 Registro del circuito (16 órdenes):
-\series default
-
 \end_layout
 
 \begin_layout Standard
@@ -202,8 +204,6 @@ Comprobadlo contando las órdenes y completad la tabla.
 
 \series bold
 Orden
-\series default
-
 \end_layout
 
 \end_inset
@@ -215,8 +215,6 @@ Orden
 
 \series bold
 Frecuencia absoluta
-\series default
-
 \end_layout
 
 \end_inset
@@ -228,8 +226,6 @@ Frecuencia absoluta
 
 \series bold
 Frecuencia relativa
-\series default
-
 \end_layout
 
 \end_inset
@@ -373,7 +369,6 @@ TOTAL
 
 \begin_layout Subparagraph
 ¿Cómo comunicar esas instrucciones?
-
 \end_layout
 
 \begin_layout Standard
@@ -398,8 +393,6 @@ El receptor solo puede recibir ceros y unos.
 
 \series bold
 Orden
-\series default
-
 \end_layout
 
 \end_inset
@@ -411,8 +404,6 @@ Orden
 
 \series bold
 Nuestro código
-\series default
-
 \end_layout
 
 \end_inset
@@ -424,8 +415,6 @@ Nuestro código
 
 \series bold
 Código fijo
-\series default
-
 \end_layout
 
 \end_inset
@@ -437,8 +426,6 @@ Código fijo
 
 \series bold
 Código variable
-\series default
-
 \end_layout
 
 \end_inset
@@ -618,7 +605,6 @@ En el código variable,
 
 \begin_layout Subparagraph
 ¿Cuál de los dos mensajes ocupa menos?
-
 \end_layout
 
 \begin_layout Standard
@@ -641,8 +627,6 @@ Sin escribir los 16 códigos uno a uno,
 
 \series bold
 Código
-\series default
-
 \end_layout
 
 \end_inset
@@ -654,8 +638,6 @@ Código
 
 \series bold
 Cálculo del total de bits
-\series default
-
 \end_layout
 
 \end_inset
@@ -667,8 +649,6 @@ Cálculo del total de bits
 
 \series bold
 Total
-\series default
-
 \end_layout
 
 \end_inset
@@ -771,11 +751,13 @@ Calculad la longitud media por orden de ambos códigos.
 \end_layout
 
 \begin_layout Standard
-Imaginad que elegimos al azar una de las 16 posiciones del registro: todas son equiprobables.
+Imaginad que elegimos al azar una de las 16 posiciones del registro:
+ todas son equiprobables.
  ¿Qué probabilidad hay de que en esa posición aparezca A,
  D o I?
  Calculad P(A),
- P(D) y P(I) a partir de las frecuencias relativas (regla de Laplace: casos favorables entre casos posibles).
+ P(D) y P(I) a partir de las frecuencias relativas (regla de Laplace:
+ casos favorables entre casos posibles).
 \end_layout
 
 \begin_layout Standard
@@ -793,8 +775,6 @@ Imaginad que elegimos al azar una de las 16 posiciones del registro: todas son e
 
 \series bold
 P(A)
-\series default
-
 \end_layout
 
 \end_inset
@@ -806,8 +786,6 @@ P(A)
 
 \series bold
 P(D)
-\series default
-
 \end_layout
 
 \end_inset
@@ -819,8 +797,6 @@ P(D)
 
 \series bold
 P(I)
-\series default
-
 \end_layout
 
 \end_inset
@@ -1672,7 +1648,6 @@ Escribid debajo de la gráfica qué orden es más probable y cómo influye en el
 
 \begin_layout Subparagraph
 ¿Y en otro circuito?
-
 \end_layout
 
 \begin_layout Standard
@@ -1751,24 +1726,26 @@ Notas para el docente
 Hilo conductor.
 
 \series default
- Se recupera el proyecto de Tecnología anunciado en la primera sesión: de las frecuencias de palabras se pasa a
+ Se recupera el proyecto de Tecnología anunciado en la primera sesión:
+ de las frecuencias de palabras se pasa a
 \series bold
-aprovechar las diferencias de frecuencia para acortar el mensaje del coche
+ aprovechar las diferencias de frecuencia para acortar el mensaje del coche
 \series default
-: se acuerda un modelo de tres órdenes y se interpreta el registro del circuito,
+:
+ se acuerda un modelo de tres órdenes y se interpreta el registro del circuito,
  se proponen códigos binarios de longitud fija y variable y se leen mensajes sin separadores,
- se comparan ambos códigos usando las frecuencias (32 frente a 24 bits; longitud media 2 frente a 1,5 bits/orden)
- y se formulan hipótesis para otros circuitos.
+ se comparan ambos códigos usando las frecuencias (32 frente a 24 bits;
+ longitud media 2 frente a 1,5 bits/orden) y se formulan hipótesis para otros circuitos.
  (Vinculación curricular:
-CE6,
+ CE6,
  criterio 6.2;
-CE4,
+ CE4,
  criterio 4.2;
-CE1,
+ CE1,
  criterio 1.2;
-CE3,
+ CE3,
  criterio 3.1;
-saberes D.2,
+ saberes D.2,
  D.6,
  A.2 y D.1.)
 \end_layout
@@ -1795,17 +1772,17 @@ Formular hipótesis sobre otros circuitos.
 Códigos de longitud fija y variable.
 
 \series default
- Un código de longitud fija asigna la misma cantidad de bits a todas las órdenes (A = 00,
-D = 10,
-I = 01): el registro de 16 órdenes ocupa 16 × 2 = 32 bits y se lee sin ambigüedad porque cada orden ocupa siempre lo mismo.
- Un código de longitud variable reserva menos bits para la orden más frecuente (A = 0,
-D = 10,
-I = 11): el mismo registro ocupa 8·1 + 6·2 + 2·2 = 24 bits,
+ Un código de longitud fija asigna la misma cantidad de bits a todas las órdenes (A = 00,D = 10,I = 01):
+ el registro de 16 órdenes ocupa 16 × 2 = 32 bits y se lee sin ambigüedad porque cada orden ocupa siempre lo mismo.
+ Un código de longitud variable reserva menos bits para la orden más frecuente (A = 0,D = 10,I = 11):
+ el mismo registro ocupa 8·1 + 6·2 + 2·2 = 24 bits,
  un ahorro del 25 %,
  y la longitud media por orden baja de 2 a 1,5 bits.
- Para leer el código variable sin separadores hace falta una regla: al leer el primer bit,
+ Para leer el código variable sin separadores hace falta una regla:
+ al leer el primer bit,
  0 identifica A y 1 indica que viene un giro;
- el segundo bit distingue esas dos órdenes de giro (en el registro hay ocho A y ocho giros; si ya se sabe que la orden es un giro,
+ el segundo bit distingue esas dos órdenes de giro (en el registro hay ocho A y ocho giros;
+ si ya se sabe que la orden es un giro,
  quedan seis D frente a dos I).
  Si se elige al azar una de las 16 posiciones del registro,
  todas tienen la misma probabilidad y,
@@ -1819,31 +1796,21 @@ status collapsed
 
 \begin_layout Plain Layout
 CE6,
- criterio 6.2.
-D.2,
- modelización de una situación vinculada a Tecnología.
-Se utiliza una secuencia de 16 órdenes preparada para la actividad.
-CE4,
- criterio 4.2.
-D.6,
- interpretación y creación de algoritmos.
-Se explica y comprueba el procedimiento para leer los códigos.
-Adaptación de
+ criterio 6.2.D.2,
+ modelización de una situación vinculada a Tecnología.Se utiliza una secuencia de 16 órdenes preparada para la actividad.CE4,
+ criterio 4.2.D.6,
+ interpretación y creación de algoritmos.Se explica y comprueba el procedimiento para leer los códigos.Adaptación de
 \begin_inset CommandInset citation
 LatexCommand cite
 key "3Blue1Brown"
+
 \end_inset
-.
-CE1,
- criterio 1.2.
-A.2,
- operaciones en situaciones contextualizadas.
-Se comparan longitudes medias y se justifican los ahorros.
-CE3,
- criterio 3.1.
-D.1,
- pautas y regularidades.
-Se formulan conjeturas para otros circuitos.
+
+.CE1,
+ criterio 1.2.A.2,
+ operaciones en situaciones contextualizadas.Se comparan longitudes medias y se justifican los ahorros.CE3,
+ criterio 3.1.D.1,
+ pautas y regularidades.Se formulan conjeturas para otros circuitos.
 \end_layout
 
 \end_inset
@@ -1858,7 +1825,8 @@ Pistas para avanzar:
 \end_layout
 
 \begin_layout Itemize
-Se recupera el proyecto de Tecnología: se pregunta qué instrucciones tendría que recibir el coche para recorrer un circuito y se recogen las propuestas pidiendo que se concreten (¿basta con avanzar?,
+Se recupera el proyecto de Tecnología:
+ se pregunta qué instrucciones tendría que recibir el coche para recorrer un circuito y se recogen las propuestas pidiendo que se concreten (¿basta con avanzar?,
  ¿cómo tomaría una curva?,
  ¿cómo cambiaría de trayectoria para adelantar?).
 \end_layout
@@ -1866,37 +1834,43 @@ Se recupera el proyecto de Tecnología: se pregunta qué instrucciones tendría 
 \begin_layout Itemize
 La discusión conduce a acordar un primer modelo con tres órdenes (avanzar recto,
  girar a la derecha,
- girar a la izquierda) que se ejecutan durante el mismo intervalo; la elección de letras (A,
+ girar a la izquierda) que se ejecutan durante el mismo intervalo;
+ la elección de letras (A,
  D e I) viene después.
  Conviene señalar que es un modelo simplificado (
 \emph on
 toy model
 \emph default
-): un mando real también tendría que permitir frenar,
+):
+ un mando real también tendría que permitir frenar,
  detener el coche o hacerlo retroceder.
 \end_layout
 
 \begin_layout Itemize
-Dejar aparecer observaciones del registro (A A D A D A D I A D D A A I D A) antes de pedir cálculos; conviene distinguir que la mitad de las órdenes son avances rectos,
+Dejar aparecer observaciones del registro (A A D A D A D I A D D A A I D A) antes de pedir cálculos;
+ conviene distinguir que la mitad de las órdenes son avances rectos,
  mientras que las dieciséis implican avanzar,
  incluyendo los giros.
 \end_layout
 
 \begin_layout Itemize
 Si nadie propone códigos de distinta longitud,
- introducir uno de longitud fija para discutirlo junto a uno variable: representar la misma secuencia (por ejemplo A D I A) con ambos códigos y comprobar que se recuperan las mismas órdenes,
+ introducir uno de longitud fija para discutirlo junto a uno variable:
+ representar la misma secuencia (por ejemplo A D I A) con ambos códigos y comprobar que se recuperan las mismas órdenes,
  en el mismo orden y sin ambigüedad.
 \end_layout
 
 \begin_layout Itemize
 Al leer un mensaje con el código variable sin separadores,
- contrastar con la regla de lectura: el primer bit da 0 = A y 1 = giro;
+ contrastar con la regla de lectura:
+ el primer bit da 0 = A y 1 = giro;
  el segundo bit distingue D de I aunque una sea más esperable que la otra.
 \end_layout
 
 \begin_layout Itemize
 Para comparar ambos códigos,
- aprovechar las frecuencias ya calculadas en lugar de escribir los 16 códigos uno a uno: el código fijo necesita 32 bits y el variable 24.
+ aprovechar las frecuencias ya calculadas en lugar de escribir los 16 códigos uno a uno:
+ el código fijo necesita 32 bits y el variable 24.
  La discusión se centra en explicar cómo puede disminuir el total al reservar el código más corto para la orden más frecuente,
  porque ese ahorro se repite más veces en la secuencia.
 \end_layout
@@ -1908,7 +1882,8 @@ Si es necesario,
 
 \begin_layout Itemize
 Si cuesta ver por qué P(orden) coincide con su frecuencia relativa,
- recordar la regla de Laplace: casos favorables (las posiciones del registro con esa orden) entre casos posibles (las 16 posiciones).
+ recordar la regla de Laplace:
+ casos favorables (las posiciones del registro con esa orden) entre casos posibles (las 16 posiciones).
 \end_layout
 
 \begin_layout Itemize
@@ -1920,7 +1895,9 @@ Para abrir la pregunta de otro circuito,
 
 \begin_layout Itemize
 Cierre de la sesión:
- el docente hace un breve resumen final: asignar el código más corto a la orden más frecuente reduce el total del mensaje (24 frente a 32 bits; 1,5 frente a 2 bits/orden de media),
+ el docente hace un breve resumen final:
+ asignar el código más corto a la orden más frecuente reduce el total del mensaje (24 frente a 32 bits;
+ 1,5 frente a 2 bits/orden de media),
  con p(A) = 1/2,
  p(D) = 3/8 y p(I) = 1/8,
  y se abre la cuestión de si el mismo código seguiría conviniendo en otro recorrido.
