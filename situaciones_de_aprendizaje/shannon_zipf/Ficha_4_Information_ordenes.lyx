@@ -1,0 +1,1182 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Subsubsection*
+¿CUÁNTA INFORMACIÓN APORTA UNA ORDEN?
+\end_layout
+
+\begin_layout Standard
+FICHA 4 · Medir la información
+\end_layout
+
+\begin_layout Standard
+Matemáticas B · 4.º ESO     |     Sesión 4
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Standard
+Equipo:
+ _______________________________   Fecha:
+ _______________________
+\end_layout
+
+\begin_layout Subparagraph
+NUESTRO RETO
+\end_layout
+
+\begin_layout Standard
+¿Una orden frecuente nos dice tanto como una orden inesperada?
+\end_layout
+
+\begin_layout Subparagraph
+¿Y en otro circuito?
+\end_layout
+
+\begin_layout Standard
+Compara dos recorridos:
+ una recta y un circuito rectangular con tramos largos y cuatro curvas suaves.
+ Imagina qué órdenes enviaría el coche (A:
+ avanzar,
+ D:
+ girar a la derecha,
+ I:
+ girar a la izquierda).
+\end_layout
+
+\begin_layout Standard
+¿Qué orden predominaría en cada recorrido?
+ Justifica tu respuesta.
+\end_layout
+
+\begin_layout Standard
+_______________________________________________
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="4">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recorrido
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+A (barra)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+D (barra)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+I (barra)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recta
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Rectángulo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Dibuja en el espacio de tu cuaderno dos diagramas de barras y compara el segundo con el de la sesión 3.
+\end_layout
+
+\begin_layout Subparagraph
+Un mando que elige al azar
+\end_layout
+
+\begin_layout Standard
+Imagina un mando que elige A,
+ D o I con igual probabilidad en cada paso.
+ Tras cada elección,
+ las tres opciones siguen disponibles.
+\end_layout
+
+\begin_layout Standard
+¿Cuál sería la probabilidad de cada orden?
+  P(A) = ______  P(D) = ______  P(I) = ______
+\end_layout
+
+\begin_layout Standard
+Si un código asigna 1 bit a una orden y 2 bits a cada una de las otras,
+ ¿importa cuál recibe el código más corto?
+ ¿Por qué?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Subparagraph
+Cuatro tarjetas y preguntas de sí/no
+\end_layout
+
+\begin_layout Standard
+Se elige al azar una tarjeta entre 1,
+ 2,
+ 3 y 4.
+ Cada respuesta sí/no se transmite como un bit.
+ Queremos identificar cualquier tarjeta con el menor número de respuestas posible.
+\end_layout
+
+\begin_layout Standard
+Escribe una primera pregunta que divida las cuatro tarjetas en dos grupos iguales.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+¿Qué segunda pregunta harías según la primera respuesta?
+ Dibuja un pequeño árbol de decisiones.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+¿Por qué una sola pregunta no es suficiente?
+ ¿Por qué dos sí pueden bastar?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Preguntas necesarias
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Tarjetas distinguibles
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probabilidad de cada tarjeta
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1/2
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1/4
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Completa la regularidad:
+ p = (1/2)ⁿ.
+ ¿Qué representa n?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Subparagraph
+Medir la información de las órdenes
+\end_layout
+
+\begin_layout Standard
+En la sesión 3 encontramos P(A)=1/2,
+ P(D)=3/8 y P(I)=1/8.
+ Queremos saber cuántas reducciones a la mitad corresponden a cada probabilidad.
+\end_layout
+
+\begin_layout Standard
+Completa la tabla.
+ Recuerda que (1/2)ⁿ = p y que 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$I(p) = log_(1/2)(p) = n$
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Orden
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probabilidad p
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Información I(p),
+ en bits
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+A
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1/2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+D
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3/8
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+I
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1/8
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para D,
+ ¿por qué el valor de n está entre 1 y 2?
+ Razona usando 1/2,
+ 3/8 y 1/4.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+Si sabes con certeza que el coche seguirá recto,
+ P(A)=1.
+ ¿Cuánta información aporta recibir A?
+ ¿Por qué?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Subparagraph
+5.
+ Información media de una orden
+\end_layout
+
+\begin_layout Standard
+En nuestro registro había 16 órdenes:
+ 8 A,
+ 6 D y 2 I.
+ Cada orden tiene una probabilidad y una cantidad de información.
+\end_layout
+
+\begin_layout Standard
+Imagina una tira de 16 casillas.
+ Divide la tira en tres partes (8,
+ 6 y 2 casillas).
+ Sobre cada parte dibuja un rectángulo de altura I(p).
+ ¿Qué representa su área?
+\end_layout
+
+\begin_layout Standard
+Espacio para la representación:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="1">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Calcula la información media o entropía (H):
+ Interpretamos las probabilidades como pesos da la información y calculamos de media ponderada.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$H = (8/16) · I(A) + (6/16) · I(D) + (2/16) · I(I) = $
+\end_layout
+
+\end_inset
+
+__________ bits/orden
+\end_layout
+
+\begin_layout Standard
+El código variable de la sesión 3 necesitaba 24 bits para 16 órdenes:
+ 24/16 = 1,5 bits por orden,
+ es decir,
+ su 
+\series bold
+longitud media era 1,5 bits/orden
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+¿Es lo mismo la información media H que la longitud media de ese código?
+ Explícalo.
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Subparagraph
+CONCLUSIÓN DE LA INVESTIGACIÓN
+\end_layout
+
+\begin_layout Standard
+¿Por qué conocer una orden muy frecuente puede aportar menos información que conocer una orden poco probable?
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Standard
+________________________________________________________________________________
+\end_layout
+
+\begin_layout Subparagraph
+Notas para el docente
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Hilo conductor.
+
+\series default
+ De los recorridos del coche se pasa a 
+\series bold
+medir cuánta información aporta cada orden
+\series default
+:
+ se comparan una recta y un circuito,
+ se prueba un mando equiprobable y el juego de las cuatro tarjetas,
+ se deduce p = (1/2)ⁿ y la información en bits de A,
+ D e I,
+ y se cierra con 
+\series bold
+la información media H
+\series default
+ y en qué se distingue de 
+\series bold
+la longitud media del código
+\series default
+ de la sesión 3.
+ (Vinculación curricular:
+ CE2,
+ criterio 2.1;
+ CE3,
+ criterio 3.1;
+ CE7,
+ criterio 7.1;
+ saberes A.2,
+ E.1 y E.2.)
+\end_layout
+
+\begin_layout Enumerate
+Comparar recorridos:
+ esbozar las barras de A,
+ D e I en una recta y en un circuito rectangular.
+\end_layout
+
+\begin_layout Enumerate
+Un mando equiprobable:
+ cuándo importa qué orden recibe el código más corto.
+\end_layout
+
+\begin_layout Enumerate
+Cuatro tarjetas y preguntas de sí/no:
+ deducir la regularidad p = (1/2)ⁿ.
+\end_layout
+
+\begin_layout Enumerate
+Medir la información de las órdenes:
+ la tabla de I(p) y el exponente n = log de p en base 1/2.
+\end_layout
+
+\begin_layout Enumerate
+Información media de una orden:
+ la tira de 16 casillas,
+ el cálculo de H y la comparación con los 1,5 bits/orden del código.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Información y probabilidad.
+
+\series default
+ Un bit es una unidad de información:
+ lo averiguamos con una pregunta de sí/no bien hecha,
+ que divide las posibilidades a la mitad.
+ Si un resultado tiene probabilidad 
+\begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
+\end_inset
+
+,
+ para identificarlo hacen falta n preguntas,
+ así que su información es 
+\begin_inset Formula $I(p)=n=\log_{1/2}p$
+\end_inset
+
+.
+ En el juego de las cuatro tarjetas (1:
+ 11,
+ 2:
+ 10,
+ 3:
+ 01,
+ 4:
+ 00) cada una pesa 1/4 y aporta 2 bits.
+ Aplicado al coche:
+ 
+\begin_inset Formula $I(A)=\log_{1/2}\nicefrac{1}{2}=1$
+\end_inset
+
+,
+ 
+\begin_inset Formula $I(D)=\log_{1/2}\nicefrac{3}{8}\approx1{,}42$
+\end_inset
+
+ e 
+\begin_inset Formula $I(I)=\log_{1/2}\nicefrac{1}{8}=3$
+\end_inset
+
+ bits;
+ la orden más frecuente aporta menos información.
+ Por eso el código más corto debe asignarse a la orden más frecuente:
+ con A = 0,
+ D = 10,
+ I = 11 el coste medio es 
+\begin_inset Formula $L=1\cdot\nicefrac{1}{2}+2\cdot\nicefrac{3}{8}+2\cdot\nicefrac{1}{8}=1{,}5$
+\end_inset
+
+ bits/orden,
+ mientras que códigos largos para todas las órdenes (p.
+ ej.
+ A = 00000,
+ D = 0000010,
+ I = 000011) añaden preguntas innecesarias.
+ La entropía 
+\begin_inset Formula $H=\sum p\,I(p)\approx1{,}41$
+\end_inset
+
+ bits/orden es la media ponderada de las informaciones y el límite teórico mínimo:
+ la longitud media de cualquier código cumple L < H + 1.
+ Sobre la tira de 16 casillas (8 A,
+ 6 D,
+ 2 I),
+ cada rectángulo de anchura p y altura I(p) aporta su área p·I(p) a la media.
+ Distinguimos:
+ entropía
+\begin_inset Formula $H$
+\end_inset
+
+ (límite teórico mínimo),
+ longitud media
+\begin_inset Formula $L$
+\end_inset
+
+ (lo que gasta el código),
+ eficiencia
+\begin_inset Formula $H/L\approx0{,}94$
+\end_inset
+
+ y redundancia
+\begin_inset Formula $L-H\approx0{,}09$
+\end_inset
+
+ bits/orden.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Shannon1948"
+
+\end_inset
+
+,
+ introducción.
+ Shannon atribuye el término a J.
+ W.
+ Tukey.
+\end_layout
+
+\end_inset
+
+
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Referencia visual para las barras y las áreas.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "3Blue1Brown"
+
+\end_inset
+
+,
+ 14:47–16:57 y 26:28–26:53.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Graphics
+	filename arbol_tarjetas.png
+	width 32text%
+
+\end_inset
+
+
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset Graphics
+	filename barras_información.png
+	width 32text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Pistas para avanzar:
+\end_layout
+
+\begin_layout Itemize
+Se comparan dos recorridos (recta y circuito) para ver que la información de una orden depende de lo esperable que sea en ese contexto,
+ no de la orden en sí.
+ Para guiar a los alumnos,
+ observar y preguntar qué sabían antes de recibir la orden en cada recorrido y comparar los esbozos con el diagrama previo del registro de órdenes:
+\begin_inset Graphics
+	filename diagrama_registro_sesion3.pdf
+	width 30text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Se construye un caso equiprobable para mostrar que,
+ cuando las tres órdenes pesan igual,
+ da igual a cuál le toque el código corto (el coste medio no cambia);
+ en el diagrama arriba,
+ con A muy frecuente,
+ sí importaba.
+ Sin embargo,
+ puede que los alumnos crean que asignar el código corto "siempre mejora".
+ Si observamos eso,
+ que calculen el coste medio con el código corto en cada orden,
+ comprueben que da igual y lo contrasten el diagrama.
+\end_layout
+
+\begin_layout Itemize
+Hacemos el juego de las cuatro tarjetas para deducir 
+\begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
+\end_inset
+
+ con preguntas de sí/no que dividen las posibilidades a la mitad (sí es 1,
+ no es 0 - 1:
+ 11,
+ 2:
+ 10,
+ 3:
+ 01,
+ 4:
+ 00).
+ Si los alumnos no diseñan el diagrama como equiparable (por ejemplo '¿Es 1?') que cuenten las secuencias de dos respuestas y vean que solo repartiendo en dos grupos de dos se aprovechan las cuatro.
+\end_layout
+
+\begin_layout Itemize
+Pasamos del diagrama de barras a la tabla de información medida para obtener los bits de cada orden,
+ 
+\begin_inset Formula $I(p)=\log_{1/2}p$
+\end_inset
+
+ (A:
+ 1 bit,
+ D:
+ entre 1 y 2,
+ aproximadamente 1,42,
+ I:
+ 3 bits),
+ y ver que la orden más frecuente aporta menos información.
+ Tener un ojo en que no confundan probabilidad con información.
+ También es facilitar n = 1,415 o recordar el cambio de base 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$log_b(a) = log_c(a)/log_c(b)$
+\end_layout
+
+\end_inset
+
+,
+ es decir,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$log_{1/2} (p(D)) = log_{10}(p(D))/log_{10}(1/2)$
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Pedimos que dibujen la información con 16 casillas para que vean la entropía (media ponderada) 
+\begin_inset Formula $H=\sum p\,I(p)$
+\end_inset
+
+ como suma de áreas (anchura p,
+ altura I(p)).
+ Si los alumnos se confunden,
+ se puede recordar como calcular la media ponderada de una urna con 3 bolas blancas y 2 bolas negras.
+\end_layout
+
+\begin_layout Itemize
+Cierre de la sesión:
+ el docente hace un pequeño resumen final sobre información,
+ longitud,
+ eficiencia y redundancia:
+ la información de una orden es 
+\begin_inset Formula $I(p)$
+\end_inset
+
+ (la más frecuente aporta menos),
+ la entropía 
+\begin_inset Formula $H\approx1{,}41$
+\end_inset
+
+ bits/orden es el límite teórico mínimo,
+ la longitud media del código es 
+\begin_inset Formula $L=1{,}5$
+\end_inset
+
+ bits/orden,
+ la eficiencia es 
+\begin_inset Formula $H/L\approx0{,}94$
+\end_inset
+
+ y la redundancia 
+\begin_inset Formula $L-H\approx0{,}09$
+\end_inset
+
+ bits/orden.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ La ficha completada se añade al portafolio.
+ En concreto,
+ recoge:
+\end_layout
+
+\begin_layout Itemize
+Dos esbozos y una explicación de por qué cambiaría el reparto de órdenes.
+\end_layout
+
+\begin_layout Itemize
+Una justificación de cuándo importa qué orden recibe el código más corto.
+\end_layout
+
+\begin_layout Itemize
+Un código para las cuatro tarjetas y una explicación de por qué dos respuestas son suficientes y una sola no basta.
+\end_layout
+
+\begin_layout Itemize
+Los tres valores de información y una justificación visual de por qué el de D cae entre 1 y 2.
+\end_layout
+
+\begin_layout Itemize
+Representación de la media con áreas,
+ cálculo de 
+\begin_inset Formula $H$
+\end_inset
+
+ y una frase que la distinga del coste medio del código.
+\end_layout
+
+\end_body
+\end_document

@@ -1,0 +1,1600 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Subsubsection*
+¿POR QUÉ ALGUNAS PALABRAS APARECEN MUCHO MÁS QUE OTRAS?
+\end_layout
+
+\begin_layout Standard
+FICHA 5 · Frecuencias y rangos en un texto real
+\end_layout
+
+\begin_layout Standard
+Matemáticas B · 4.º ESO     |     Sesión 5
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Standard
+Equipo:
+ _______________________________   Fecha:
+ _______________________
+\end_layout
+
+\begin_layout Subparagraph
+NUESTRO RETO
+\end_layout
+
+\begin_layout Standard
+¿Qué relación existe entre la frecuencia,
+ la longitud de los mensajes y los modelos matemáticos?
+\end_layout
+
+\begin_layout Subparagraph
+Del código de vuelta al texto
+\end_layout
+
+\begin_layout Standard
+Mira la siguiente gráfica y compárala con la del ranking de la sesión 1.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Graphics
+	filename Graficas_actividad_5_1.pdf
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+¿Qué ocurre con la probabilidad cuando la información aumenta un bit?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Recuerda que cuánto más probable un código menos información aporta.
+ ¿Qué representa el eje horizontal en cada una de las dos gráficas?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+¿En qué rangos abundan palabras cortas?
+ Busca también ejemplos que no sigan la tendencia.
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+Un vocabulario binario ficticio
+\end_layout
+
+\begin_layout Standard
+El texto de Cervantes está sometido a muchas cosas,
+ como gramática,
+ significado y otras,
+ que determinan sus palabras.
+\end_layout
+
+\begin_layout Standard
+Vamos a trabajar con un modelo más simple para 
+\series bold
+ver si podemos relacionar los datos de información con las frecuencias de las palabras
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+En el modelo queremos que valga lo que vimos en la sesión sobre la información:
+ si una orden necesita n bits (n preguntas sí/no),
+ su probabilidad es p = (1/2)ⁿ:
+ cada bit de más divide la probabilidad a la mitad.
+\end_layout
+
+\begin_layout Standard
+Por eso usaremos como modelo un alfabeto de solo dos símbolos:
+ 
+\series bold
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$a$
+\end_layout
+
+\end_inset
+
+
+\series default
+ y 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$b$
+\end_layout
+
+\end_inset
+
+.
+ Una palabra de longitud 1,
+ es decir,
+ de una posición sería por ejemplo 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$a$
+\end_layout
+
+\end_inset
+
+,
+ una de 2 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$ab$
+\end_layout
+
+\end_inset
+
+,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$aa$
+\end_layout
+
+\end_inset
+
+,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$ba$
+\end_layout
+
+\end_inset
+
+ y otras.
+\end_layout
+
+\begin_layout Standard
+Construye todas las palabras posibles con 
+\series bold
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$a$
+\end_layout
+
+\end_inset
+
+
+\series default
+ y 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$b$
+\end_layout
+
+\end_inset
+
+ que tengan una,
+ dos o tres posiciones.
+ Escribe las de una y dos posiciones y explica cómo obtener las de tres.
+\end_layout
+
+\begin_layout Standard
+Una posición:
+ 
+\begin_inset space \hrulefill{}
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Dos posiciones:
+ 
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+¿Cómo obtenemos las ocho palabras de tres posiciones?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para conseguir que nuestro vocabulario siga la regla de que cada bit divida la probabilidad (aquí frecuencia) a la mitad,
+ imaginamos un texto de 24 apariciones:
+ cada palabra de una posición aparece 4 veces;
+ cada palabra de dos,
+ 2 veces;
+ cada palabra de tres,
+ 1 vez.
+ (La frecuencia absoluta de una palabra es su número de apariciones en el texto.)
+ Contesta estas preguntas y luego completa la tabla.
+\end_layout
+
+\begin_layout Standard
+Antes de calcular:
+ ¿qué grupo crees que aportará más apariciones?
+ ¿Qué observas después?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="4">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Posiciones
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Palabras distintas
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Frecuencia absoluta por palabra
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Total del grupo
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+¿Qué rangos tienen las palabras ficticias?
+\end_layout
+
+\begin_layout Standard
+Ordena las 14 palabras por frecuencia en el texto de 24 apariciones en una gráfica.
+ Representa rango (horizontal) y frecuencia absoluta (vertical).
+\end_layout
+
+\begin_layout Standard
+¿Qué relación observas entre los rangos finales 2,
+ 6 y 14?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Suma 2 a cada rango final.
+ ¿Qué números obtienes?
+ ¿Qué ocurre con la frecuencia absoluta al duplicarse el rango desplazado?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="4">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Rango final r
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+r + 2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Frecuencia absoluta n(r)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+(r + 2) × n(r)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+14
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Rellena la tabla y deduce la fórmula para la frecuencia absoluta del rango final 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$n(r)$
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$n(r)$
+\end_layout
+
+\end_inset
+
+ = 
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Compruébala en el rango 1.
+ ¿Coincide exactamente con la frecuencia absoluta real?
+ Explica dónde se cumple la igualdad.
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+¿Mejora el ajuste en un texto real?
+\end_layout
+
+\begin_layout Standard
+Volvemos al texto A.
+ En sesión 2 determinamos una aproximación para el valor de 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$C$
+\end_layout
+
+\end_inset
+
+ para la relación entre rango y frecuencia:
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$
+\backslash
+hat{n}(r) = C/r,
+ C 
+\backslash
+in 
+\backslash
+{87,6
+\backslash
+}$.
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Vamos a comparar los modelos uno con 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$87,6/r$
+\end_layout
+
+\end_inset
+
+y el otro de esta sesión con 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$159,2/(r + 2)$
+\end_layout
+
+\end_inset
+
+ con los datos observados.
+ ¿Qué error tiene la predicción?
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="6">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Rango
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Observado
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+87,6/r
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Error absoluto
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+159,2/(r + 2)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Error absoluto
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+18
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+14,60
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+19,90
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+20
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4,38
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+7,24
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+¿En qué rango mejora el segundo modelo?
+ ¿En cuál empeora?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+La ley ajustada
+\end_layout
+
+\begin_layout Standard
+La ley de Zipf-Mandelbrot tiene la forma
+\begin_inset Formula $f(r)=C/(r+\beta)^{\gamma}$
+\end_inset
+
+.
+ Relaciona los parámetros con su función.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Parámetro
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+¿Qué modifica?
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+En el vocabulario ficticio
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+C
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+_____________________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+16
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $β$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+_____________________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $γ$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+_____________________
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+¿Qué valores de
+\begin_inset Formula $β$
+\end_inset
+
+ y
+\begin_inset Formula $γ$
+\end_inset
+
+ recuperan el modelo sencillo C/r?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+¿Cómo hemos llegado al primer modelo y cómo al segundo?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+Conclusión individual para el portafolio
+\end_layout
+
+\begin_layout Standard
+Explica qué regla impusimos al vocabulario ficticio,
+ qué relación dedujimos y qué ocurrió al probar un modelo parecido con el texto real.
+ Apoya tu conclusión en un dato,
+ gráfico o cálculo.
+\end_layout
+
+\begin_layout Subparagraph*
+
+\series bold
+¿Existe un modelo «mejor» entre 
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
+\end_inset
+
+ y 
+\begin_inset Formula $\nicefrac{159{,}2}{r+2}$
+\end_inset
+
+?
+ ¿Qué fórmula general los reúne a ambos?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+Notas para el docente
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Hilo conductor.
+
+\series default
+ Aplicamos lo aprendido sobre medida de información y longitud al lenguaje natural para justificar la ley de Zipf-Mandelbrot:
+ se leen las gráficas de probabilidad e información de las órdenes y de rango y frecuencia del texto A para buscar similitudes.
+ Para deducir una fórmula que relacione rango y frecuencia absoluta,
+ trabajaremos un modelo más simple,
+ un vocabulario binario ficticio;
+ después deducir la fórmula (el model) se contrasta con la de la segunda sesión (la empirica) calculando errores.
+ Se cierra con la forma general de Zipf–Mandelbrot y la reflexión individual del portafolio.
+ (Vinculación curricular:
+ CE2,
+ criterio 2.1;
+ CE3,
+ criterio 3.1;
+ CE6,
+ criterio 6.2;
+ CE7,
+ criterio 7.1;
+ CE8,
+ criterio 8.1;
+ saberes A.1,
+ D.1,
+ D.2,
+ D.5,
+ E.1 y E.2.)
+\end_layout
+
+\begin_layout Enumerate
+Del coche al texto:
+ leer las dos gráficas y consultar la tabla del texto A.
+\end_layout
+
+\begin_layout Enumerate
+Vocabulario binario ficticio:
+ las palabras de una,
+ dos y tres posiciones y su tabla.
+\end_layout
+
+\begin_layout Enumerate
+¿Por qué un 2 sumado al rango?
+ Los escalones en las frecuencias absolutas por rango y la fórmula de la frecuencia absoluta.
+\end_layout
+
+\begin_layout Enumerate
+¿Mejora el ajuste en un texto real?
+ Comparar los dos modelos (empírico y deducido) y presentar Zipf–Mandelbrot.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Modelos de frecuencia:
+ de Zipf a Zipf–Mandelbrot.
+
+\series default
+ En el vocabulario ficticio y se impone la regla de la sesión 4 (cada posición añade un bit y divide la probabilidad a la mitad):
+ con 2,
+ 4 y 8 palabras de una,
+ dos y tres posiciones y frecuencias absolutas 4,
+ 2 y 1 y se observan las relaciones de rango y frecuencia absoluta en una gráfica.
+ Al sumar 2 al rango pasan a 4,
+ 8 y 16,
+ que se duplican,
+ así que 
+\begin_inset Formula $n(r)=\nicefrac{16}{r+2}$
+\end_inset
+
+.
+ Sobre el texto real (800 palabras del fragmento) se ajustan 
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
+\end_inset
+
+ y 
+\begin_inset Formula $\nicefrac{159{,}2}{r+2}$
+\end_inset
+
+ y se comparan sus errores absolutos;
+ la forma general es 
+\begin_inset Formula $f(r)=\frac{C}{(r+\beta)^{\gamma}}$
+\end_inset
+
+ (Zipf es 
+\begin_inset Formula $\beta=0,\ \gamma=1$
+\end_inset
+
+).
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Nota docente.
+ En uno de los criterios de 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Mandelbrot1953"
+
+\end_inset
+
+,
+ pp.
+ 492–496,
+ se minimiza el coste medio manteniendo fija la información media.
+ Así se obtiene una probabilidad que decrece exponencialmente con el coste de la palabra.
+ Al aproximar dicho coste por una función logarítmica del rango desplazado,
+ se obtiene una potencia inversa.
+ En el modelo del aula se parte de una hipótesis explícita sobre la caída al aumentar la longitud.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Graphics
+	filename diagrama_vocabulario_ley.pdf
+	width 32text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Pistas para avanzar:
+\end_layout
+
+\begin_layout Itemize
+Vuelven a mirar las gráficas del coche y del texto porque queremos unir la información de la sesión 4 (
+\begin_inset Formula $p=(\nicefrac{1}{2})^{n}$
+\end_inset
+
+) con el rango y la frecuencia de las palabras del texto A.
+ Reforzamos la memoria y volvemos a explicar las gráficas si observamos que les cuesta.
+\end_layout
+
+\begin_layout Itemize
+Creamos un modelo más simple con el vocabulario binario ficticio porque el texto real depende de muchas cosas (gramática,
+ significado...) y así podemos imponer una regla clara —
+cada posición suma un bit y divide la probabilidad a la mitad—
+ para deducir qué ley de frecuencias produce.
+ Dirigimos aquí la construcción del modelo al pedirles que rellenen la tabla.
+\end_layout
+
+\begin_layout Itemize
+Buscan de dónde sale el 2 sumado al rango para ver que los finales de los escalones son 2,
+ 6 y 14 (el doble más 2),
+ y al sumar 2 pasan a 4,
+ 8 y 16,
+ que se duplican:
+ 
+\begin_inset Formula $n(r)=\nicefrac{16}{r+2}$
+\end_inset
+
+.
+ El +2 sale de contar las palabras de longitudes menores:
+ si un grupo tiene m palabras de su longitud,
+ antes hay 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$2+4+...+2^{k-1} = m-2$
+\end_layout
+
+\end_inset
+
+ palabras,
+ así que su último rango es (m-2)+m = 2m-2 y r+2 = 2m:
+ el rango desplazado es el doble del número de palabras del grupo.
+ Aquí también guiamos con una tabla.
+\end_layout
+
+\begin_layout Itemize
+Contrastamos 
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
+\end_inset
+
+ y 
+\begin_inset Formula $\nicefrac{159{,}2}{r+2}$
+\end_inset
+
+ calculando el error absoluto.
+ Anticipar:
+ que ajusten C a ojo,
+ o que comprueben con los mismos rangos usados para ajustar.
+ Si ocurre:
+ sacar C promediando los productos n(r)·(r+2) (sale 159,2) y comprobar en rangos fuera del ajuste (6 y 20).
+ Aclarar que no hay un modelo «mejor»:
+ C/(r+2) ajusta mejor al principio del ranking y C/r en la cola;
+ Zipf–Mandelbrot
+\begin_inset Formula $f(r)=\frac{C}{(r+\beta)^{\gamma}}$
+\end_inset
+
+ generaliza ambos (Zipf es
+\begin_inset Formula $\beta=0,\ \gamma=1$
+\end_inset
+
+;
+ el del vocabulario ficticio,
+\begin_inset Formula $\beta=2,\ \gamma=1$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+Como cierre de la sesión hacemos un resumen de los pasos que hemos tomado:
+ creamos el vocabulario ficticio como modelo y deducimos 
+\begin_inset Formula $n(r)=\nicefrac{16}{r+2}$
+\end_inset
+
+;
+ contrastamos en el texto real 
+\begin_inset Formula $\nicefrac{87{,}6}{r}$
+\end_inset
+
+ con 
+\begin_inset Formula $\nicefrac{159{,}2}{r+2}$
+\end_inset
+
+ calculando errores;
+ y presentamos la forma general de Zipf–Mandelbrot 
+\begin_inset Formula $f(r)=\frac{C}{(r+\beta)^{\gamma}}$
+\end_inset
+
+ (Zipf es 
+\begin_inset Formula $\beta=0,\ \gamma=1$
+\end_inset
+
+).
+ Después,
+ la reflexión individual para el portafolio.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ La ficha completada se añade al portafolio.
+ En concreto,
+ recoge:
+\end_layout
+
+\begin_layout Itemize
+Una lectura de las mitades en la gráfica del coche y una observación sobre longitud y frecuencia apoyada en ejemplos del texto.
+\end_layout
+
+\begin_layout Itemize
+Tabla del vocabulario y explicación de por qué los tres grupos aportan el mismo número de apariciones.
+\end_layout
+
+\begin_layout Itemize
+Gráfica del vocabulario,
+ explicación del origen del 2,
+ deducción de la fórmula y comprobación en un rango intermedio.
+\end_layout
+
+\begin_layout Itemize
+Comparación de errores y reflexión individual que distinga hipótesis,
+ deducción y contraste y justifique,
+ con un dato,
+ una gráfica o un cálculo de su portafolio,
+ una idea confirmada o revisada.
+\end_layout
+
+\end_body
+\end_document

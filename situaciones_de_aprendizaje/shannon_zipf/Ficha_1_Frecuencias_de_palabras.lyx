@@ -1,0 +1,778 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\begin_preamble
+\RedeclareSectionCommand[runin=false,afterskip=.5\baselineskip]{subparagraph}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Subsubsection*
+¿QUÉ ESCONDEN LAS PALABRAS?
+\end_layout
+
+\begin_layout Standard
+FICHA 1 · De un texto a una gráfica
+\end_layout
+
+\begin_layout Standard
+Matemáticas B · 4.º ESO     |     Sesión 1
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Standard
+Equipo:
+ _______________________________   Fecha:
+ _______________________
+\end_layout
+
+\begin_layout Subparagraph
+NUESTRO RETO
+\end_layout
+
+\begin_layout Standard
+¿Todas las palabras aparecen con la misma frecuencia?
+ ¿Podemos encontrar algún patrón matemático en un texto?
+\end_layout
+
+\begin_layout Subsubsection*
+ANTES DE CONTAR
+\end_layout
+
+\begin_layout Subparagraph
+¿Qué pensamos?
+\end_layout
+
+\begin_layout Standard
+Observa el fragmento del comienzo de Don Quijote de la Mancha (texto A).
+ Sin contar,
+ intenta anticipar cuáles se repiten más.
+\end_layout
+
+\begin_layout Subparagraph
+¿Qué tres palabras crees que aparecerán más veces?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph*
+
+\series bold
+¿Las palabras más repetidas son necesariamente las que mejor expresan el tema del texto?
+ ¿Por qué?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+¿Esperas encontrar muchas palabras que aparezcan una sola vez?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+¿Qué consideramos la misma palabra?
+\end_layout
+
+\begin_layout Standard
+Antes de contar,
+ necesitamos acordar una regla.
+ ¿Cuándo consideramos que dos formas escritas corresponden a la misma palabra?
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="2">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Ejemplos
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+¿Las contamos juntas?
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+que / Que
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Sí / No:
+ __________________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+que / qué
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Sí / No:
+ __________________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+caballero / caballeros
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Sí / No:
+ __________________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+más / mas
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Sí / No:
+ __________________
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+¿Qué criterio utilizarías para decidir cuándo dos formas cuentan como la misma palabra?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection*
+DE LAS PALABRAS A LOS DATOS
+\end_layout
+
+\begin_layout Standard
+Vamos a revisar nuestra hipótesis sobre la frecuencia de las palabras.
+ Para esto vamos a utilizar la aplicación web.
+\end_layout
+
+\begin_layout Subparagraph
+¿Coinciden los resultados con vuestras predicciones?
+\end_layout
+
+\begin_layout Standard
+Usad la aplicación 'colorear' para comprobar vuestras hipótesis.
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph*
+
+\series bold
+¿Es fácil contar todas las repeticiones cuando hay muchas palabras?
+ ¿Serviría el mismo procedimiento para analizar un texto de 800 palabras?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+¿Cómo podríamos localizar más fácilmente las palabras que aparecen más veces?
+\end_layout
+
+\begin_layout Standard
+Ahora,
+ usad la aplicación 'contar' para comprobar vuestras hipótesis.
+ Os permite exportar el conteo a un CSV que podéis importar a la hoja de cálcuo.
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+Definimos N como el total de aparciciones y V como el número de formas distintas.
+ ¿Qué valores tienen?
+ ¿Qué otra información podemos obtener de la tabla sin volver a contar el texto?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+Calculad la frecuencia relativa de algunas palabras.
+ Si una palabra aparece n veces:
+\end_layout
+
+\begin_layout Standard
+Recuerda que la frecuencia relativa es la absoluta entre el número total de apariciones:
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+$fr = n/N$
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph*
+
+\series bold
+¿Qué información nos proporciona la frecuencia relativa que no nos ofrece directamente el recuento absoluto?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection*
+DEL RANKING A UNA GRÁFICA
+\end_layout
+
+\begin_layout Standard
+La tabla ordenada nos permite construir un ranking:
+ primera palabra más frecuente,
+ segunda,
+ tercera,
+ etc.
+ Llamaremos 
+\series bold
+rango
+\series default
+ a la posición que ocupa una palabra en esa clasificación.
+ Eso quiere decir que la palabra más frecuente tiene rango 1,
+ la segunda 2 y así seguido.
+\end_layout
+
+\begin_layout Subparagraph*
+
+\series bold
+Antes de dibujar,
+ observad la tabla:
+ ¿qué patrón veis?
+ ¿Qué representación podría ayudarnos a verlo mejor?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+A dibujar:
+ construid una gráfica de dispersión en la hoja de cálculo
+\end_layout
+
+\begin_layout Standard
+Para eso,
+ vais a usar el rango como abscisa y la frecuencia absoluta como ordenada.
+\end_layout
+
+\begin_layout Standard
+Añadid el gráfico a vuestro portafolio,
+ junto con esta ficha.
+\end_layout
+
+\begin_layout Standard
+Con este gráfico,
+ contestad las siguientes preguntas:
+\end_layout
+
+\begin_layout Subparagraph
+¿Qué ocurre con las frecuencias al avanzar en el ranking?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+¿El descenso mantiene aproximadamente el mismo ritmo o parece suavizarse?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph*
+
+\series bold
+Comparad dos tramos de igual longitud:
+ uno al principio y otro más adelante.
+ ¿Qué diferencias observáis?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+¿Alguna función conocida podría tener una forma parecida a la gráfica?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection*
+NUESTRAS CONCLUSIONES
+\end_layout
+
+\begin_layout Subparagraph*
+
+\series bold
+¿Qué hemos descubierto sobre la frecuencia de las palabras?
+ ¿Qué regularidad nos gustaría investigar con más detalle?
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hrulefill{}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subparagraph
+Notas para el docente
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Hilo conductor.
+
+\series default
+ De la curiosidad inicial se pasa a estimar,
+ acordar un criterio de recuento,
+ contar con la aplicación y representar el ranking en una gráfica;
+ el resultado es la regularidad de que pocas palabras son muy frecuentes y muchas muy poco frecuentes.
+ (Vinculación curricular:
+ CE3,
+ criterio 3.1;
+ CE7,
+ criterio 7.1;
+ saberes E.1,
+ E.3 y D.1.)
+\end_layout
+
+\begin_layout Enumerate
+Estimar las palabras más frecuentes.
+\end_layout
+
+\begin_layout Enumerate
+Acordar un criterio de recuento.
+\end_layout
+
+\begin_layout Enumerate
+Explorar y organizar el recuento con el contador.
+\end_layout
+
+\begin_layout Enumerate
+Del ranking a la gráfica.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Criterio de recuento y la aplicación.
+
+\series default
+ Conviene observar qué método de conteo proponen las parejas (que/Que,
+ qué,
+ caballero/caballeros,
+ más/mas) antes de acordar el protocolo.
+ La aplicación aplica exactamente el siguiente criterio:
+ pasa las palabras a minúsculas,
+ conserva las tildes y la ñ y mantiene separadas las formas flexionadas;
+ toma cada secuencia de letras como una palabra,
+ incluye 
+\begin_inset Quotes fld
+\end_inset
+
+de
+\begin_inset Quotes frd
+\end_inset
+
+ e 
+\begin_inset Quotes fld
+\end_inset
+
+y
+\begin_inset Quotes frd
+\end_inset
+
+,
+ y la puntuación y los números separan palabras.
+ Al usarla conviene decirlo en clase:
+ la aplicación está definida con un criterio fijo y común.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Pistas para avanzar:
+\end_layout
+
+\begin_layout Itemize
+Dejar tiempo para ojear el pasaje (las primeras 66 palabras) antes de contar y anotar las predicciones para contrastarlas después;
+ preguntar si creen que las palabras más repetidas serán las que mejor expresan el tema.
+\end_layout
+
+\begin_layout Itemize
+Si nadie propone cómo localizar las palabras más frecuentes,
+ preguntar si reordenar las filas de la tabla ayuda (
+\begin_inset Quotes fld
+\end_inset
+
+Mayor frecuencia primero
+\begin_inset Quotes frd
+\end_inset
+
+;
+ los empates se ordenan alfabéticamente).
+\end_layout
+
+\begin_layout Itemize
+Para deducir 
+\begin_inset Formula $N$
+\end_inset
+
+ y 
+\begin_inset Formula $V$
+\end_inset
+
+:
+ sumar los recuentos da el total de apariciones y contar las filas,
+ las formas distintas;
+ se comprueban los resultados del texto A (800 apariciones y 382 formas) sin anunciarlos de partida.
+\end_layout
+
+\begin_layout Itemize
+La frecuencia relativa se calcula con la hoja de cálculo:
+ 
+\begin_inset Formula $fr=n/N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Antes de dibujar,
+ preguntar qué patrón se ve en la tabla y qué representación puede ayudar a verlo;
+ al leer la gráfica se recuperan los criterios habituales de lectura (valores y significado de las variables,
+ signo,
+ crecimiento o decrecimiento,
+ máximos y mínimos,
+ y si el descenso se suaviza comparando dos tramos de igual longitud).
+\end_layout
+
+\begin_layout Itemize
+No atribuir continuidad ni asíntotas a la nube de puntos;
+ cada equipo anota las funciones conocidas que se parecen para la siguiente sesión.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Producto:
+
+\series default
+ La ficha completada se añade al portafolio.
+ En concreto,
+ recoge:
+\end_layout
+
+\begin_layout Itemize
+Predicciones iniciales sobre las palabras del texto.
+\end_layout
+
+\begin_layout Itemize
+Protocolo breve y ejemplos de su aplicación.
+\end_layout
+
+\begin_layout Itemize
+Tabla ordenada,
+ totales deducidos y frecuencias relativas interpretadas.
+\end_layout
+
+\begin_layout Itemize
+Gráfica,
+ comparación de dos tramos y primeras propuestas de funciones.
+\end_layout
+
+\end_body
+\end_document
