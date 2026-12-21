@@ -40,6 +40,12 @@
 \titleformat{\section}{\Large\bfseries\centering}{}{0pt}{}
 \titlespacing{\section}{0pt}{14pt}{6pt}
 \titleformat{\subsection}{\large\bfseries}{}{0pt}{}
+% Las situaciones llegan hasta subsubsection; sus apartados internos usan paragraph,
+% con encabezado propio, sin numeración y fuera del índice.
+\setcounter{tocdepth}{3}
+\setcounter{secnumdepth}{3}
+\titleformat{\paragraph}[block]{\normalsize\bfseries\itshape}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{10pt}{4pt}
 
 % sangría francesa para las referencias (APA 7)
 \newenvironment{refsapa}{\begin{list}{}{\setlength{\leftmargin}{1.27cm}\setlength{\itemindent}{-1.27cm}}}{\end{list}}
@@ -348,72 +354,60 @@ el enfoque didáctico consiste en usarla para formular problemas, modelizar, con
 fuentes, comunicar resultados y establecer conexiones entre materias.
 
 A continuación se esbozan dos situaciones de aprendizaje como ejemplos de uso y la
-posible integración en un plan de lectura.
+posible integración en un plan de lectura. Se omiten detalles de agrupamentos y evaluación dentro
+del marco de este informe de lectura.
 
 \subsubsection{Situación 1 — Medir el mundo: triangulación, aproximación y error}
 
-\textbf{Fragmento y propósito.} Se leerá «Los números», pp. 75--76 de la edición
-Kindle, desde «Así que de improviso se encontró caminando a trompicones por un
-paraje lluvioso» hasta «Cuando levantó la vista, se había quedado solo». Los límites
-literales se cotejarán con la edición impresa antes de preparar la ficha. La escena
-permite plantear una medida indirecta, construir un instrumento sencillo y discutir
-después por qué un modelo plano puede ser útil aunque la superficie real sea curva.
+\paragraph{Fragmento y propósito}
+Leerán un fragmento del capítulo «Los números», pp. 75--76 de la edición
+Kindle («Así que de improviso se encontró caminando a trompicones por un
+paraje lluvioso [...] Cuando levantó la vista, se había quedado solo.») En este fragmento
+leemos sobre el primer empleo de Gauss en la agrimensura y en la que una mujer cuestiona
+el método de triangulación con la geometría esférica.
 % PENDIENTE: no usar como cierre la variante «trozo del mantel» sin comprobar que
 % pertenece a esta misma escena y a esta edición.
 
-\textbf{Desarrollo orientativo.} Se prevén tres sesiones de 50--60 minutos, cuya
-colocación definitiva dependerá de la programación del grupo:
+\paragraph{Desarrollo orientativo}
+Se prevén tres sesiones de 55 minutos.
 \begin{enumerate}
-  \item Lectura del fragmento, formulación de la pregunta «¿cómo medir una altura o
+  \item Lectura del fragmento con trabajo en clase, «¿cómo medir una altura o
   una distancia sin acceder directamente a ella?» y diseño por equipos de un
   clinómetro sencillo y de un plano de medición con base, ángulos y roles.
-  \item Medición en el patio o, como alternativa, durante una visita. Cada equipo
-  repetirá las observaciones, registrará datos e incertidumbres y conservará un
+  \item Medición en el patio o, mejor, durante una excursión (v. abajo). Cada grupo registrará
+  las observaciones y datos y conservará un
   diagrama de la configuración concreta utilizada.
-  \item Cálculos, comparación de resultados, estimación del error y elaboración de
-  un informe con plano a escala, tabla de datos, procedimiento y conclusiones. La
-  exposición será grupal, con una explicación individual breve para hacer visible el
-  aprendizaje de cada estudiante.
+  \item De vuelta en el aula, se trabajan los datos recogidos: cálculo, estimación del error
+  y elaboración de un informe con plano a escala, tabla de datos, procedimiento y conclusiones.
 \end{enumerate}
 
-\textbf{Diferenciación entre 4.º A y 4.º B.} El producto y las preguntas son comunes.
-En \textbf{4.º A} la medida se resolverá principalmente con proporcionalidad,
-semejanza, relación pitagórica y representaciones a escala, con apoyos gráficos y
-datos guiados; no se exigirán razones trigonométricas. En \textbf{4.º B} se utilizarán
-las razones trigonométricas de un ángulo agudo, especialmente la tangente en una
-configuración de triángulo rectángulo. La ley de senos y una red de triángulos no
-rectángulos quedarán como ampliación. En ambos casos se compararán medidas
+\paragraph{Diferenciación entre 4.º A y 4.º B}
+El producto y las preguntas son comunes. En \textbf{4.º A} la medida se resolverá
+principalmente con proporcionalidad, semejanza, relación pitagórica y representaciones
+a escala, con apoyos gráficos y datos guiados. En \textbf{4.º B} se utilizarán las
+razones trigonométricas de un ángulo agudo. En ambos casos se compararán medidas
 independientes y se acotará el error con la precisión adecuada.
 
-\textbf{Ampliación opcional y \emph{addendum} de error.} Para el alumnado que termine
-antes o como ampliación de alta capacidad, la objeción sobre la superficie esférica
-permitirá preguntar cuándo se puede aproximar una porción curva por un plano y qué
-ocurre al aumentar el tamaño del triángulo. Se trabajará de forma intuitiva, sin
-exigir la formalización del límite; la idea de asíntota solo se utilizará si el grupo
-ya la ha trabajado. Como cierre breve, no como situación independiente, puede leerse
-el contraste sobre errores «indiferentes» y medición responsable de «El hijo», p. 188,
-y relacionarlo con las discrepancias obtenidas por los equipos.
+\paragraph{Ampliación opcional}
+La objeción sobre la superficie esférica permitirá preguntar cuándo se puede
+aproximar una porción curva por un plano y qué ocurre al aumentar el tamaño del
+triángulo. Se trabajará de forma intuitiva, sin exigir la formalización del límite;
+como herramientas de aproximación pueden servir el Teorema de Legendre o el método
+de mínimos cuadrados de Gauss.
 
-\textbf{Conexión transversal y visita.} Física puede proponer una comparación opcional
-entre la altura obtenida geométricamente —procedimiento asociado a Gauss— y una
-estimación barométrica de altitud asociada a Humboldt, mediante un sensor digital
-adecuado o datos proporcionados. No se hará depender la sesión de medir por ebullición
-ni de observar astros con sextante. Historia y Geografía puede ocuparse del contexto
-del viaje, la cartografía y el patrimonio; Lengua, de la lectura del fragmento y de la
-comunicación oral y escrita.
-
-Como destino posible se propone el \textbf{Parque Arqueológico de Recópolis} (Zorita de
-los Canes, Guadalajara), cuya muralla, torres y planificación urbana permiten combinar
-medida, plano a escala e interpretación histórica (Portal de Cultura de Castilla-La
-Mancha, s. f.). El \textbf{Parque Arqueológico de Segóbriga} (Saelices, Cuenca) es una
-alternativa con propuesta para secundaria (Viajes Escolares de Castilla-La Mancha,
-s. f.). En ambos casos deberán confirmarse visitas escolares, accesibilidad, autorizaciones
-y condiciones meteorológicas. La medición en el patio ofrecerá el mismo producto y la
-misma evaluación si la salida no es viable.
+\paragraph{Conexión transversal y excursión}
+Como ejemplo de colaboración, se puede pensar en Historia y Geografía para ocuparse
+del contexto del viaje, la cartografía y el patrimonio, y en Lengua para la lectura
+del capítulo más allá del fragmento, con reflexión literaria o sobre el rol de la
+mujer. Como destinos posibles, por sus posibilidades de medición y elaboración de
+esquemas, podrían servir el \textbf{Parque Arqueológico de Recópolis} (Zorita de los
+Canes, Guadalajara) y el \textbf{Parque Arqueológico de Segóbriga} (Saelices, Cuenca)
+(Viajes Escolares de Castilla-La Mancha, s. f.).
 
 \subsubsection{Situación 2 — Una audiencia, muchos descubrimientos: investigar y exponer}
 
-\textbf{Fragmento y pregunta común.} Se leerá «El maestro», pp. 52--53 de la edición
+\paragraph{Fragmento y pregunta común}
+Se leerá «El maestro», pp. 52--53 de la edición
 Kindle, desde «El duque, un señor amable con un tic en los párpados…» hasta
 «…Zimmermann y Gauss cruzaron la puerta de espaldas entre reverencias, tal como
 habían ensayado» (Kehlmann, 2024, pp. 52--53). Los límites literales se cotejarán con
@@ -421,7 +415,8 @@ la edición impresa. La lectura común servirá para plantearse «¿qué hace un
 matemático y cómo se valida lo que afirma?» y para identificar las menciones que
 cada equipo desea investigar.
 
-\textbf{Desarrollo orientativo.} Se prevén tres sesiones de 50--60 minutos:
+\paragraph{Desarrollo orientativo}
+Se prevén tres sesiones de 50--60 minutos:
 \begin{enumerate}
   \item Lectura compartida del fragmento, identificación de sus referencias y elección
   razonada de un informe por equipo. Se explicitan los criterios de selección y las
@@ -434,8 +429,8 @@ cada equipo desea investigar.
   investigación, debate común y reflexión individual escrita sobre la pregunta inicial.
 \end{enumerate}
 
-\textbf{Informes seleccionables.} Se prepararán cuatro opciones de extensión y
-dificultad comparables:
+\paragraph{Informes seleccionables}
+Se prepararán cuatro opciones de extensión y dificultad comparables:
 \begin{itemize}
   \item \textbf{Ley de Bode:} tabla de distancias, detección de regularidades,
   predicciones y debate entre ley empírica, demostración matemática y explicación
@@ -451,8 +446,9 @@ dificultad comparables:
 La mención a los teoremas de Euler se dejará como contexto, no como tarea, porque el
 fragmento no los identifica.
 
-\textbf{Elección guiada, fuentes y productos.} El profesorado proporcionará una o dos
-fichas por informe, con preguntas y fuentes seleccionadas. Wikipedia podrá utilizarse
+\paragraph{Elección guiada, fuentes y productos}
+El profesorado proporcionará una o dos fichas por informe, con preguntas y fuentes
+seleccionadas. Wikipedia podrá utilizarse
 como introducción, pero deberá contrastarse con una fuente institucional, universitaria
 o enciclopédica fiable. La elección favorece la autonomía y el interés sin perder
 objetivos comunes: todos los equipos entregarán una exposición de 4--5 minutos y un
@@ -461,8 +457,8 @@ La rúbrica común evaluará comprensión del fragmento, corrección matemática
 contraste de fuentes, distinción entre ficción e historia, comunicación y trabajo
 cooperativo.
 
-\textbf{Diferenciación entre 4.º A y 4.º B.} Los objetivos lectores, históricos y de
-comunicación son comunes. En \textbf{4.º A}, el trabajo matemático se apoyará en tablas,
+\paragraph{Diferenciación entre 4.º A y 4.º B}
+Los objetivos lectores, históricos y de comunicación son comunes. En \textbf{4.º A}, el trabajo matemático se apoyará en tablas,
 patrones guiados, proporcionalidad y aplicación de algoritmos; en \textbf{4.º B} se
 podrá exigir la generalización de regularidades, la comparación de modelos y una
 justificación más autónoma de las predicciones. En ambos cursos, la valoración de la
